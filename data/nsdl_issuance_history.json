@@ -1,6 +1,308 @@
 {
  "records": [
   {
+   "isin": "INE197P07516",
+   "issuer": "A. K. CAPITAL FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 40.0,
+   "coupon": 9.35,
+   "tenure_years": 2.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 257,
+   "ratings": [
+    "CareEdge AA-"
+   ]
+  },
+  {
+   "isin": "INE109C07154",
+   "issuer": "ARMAN FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 47.0,
+   "coupon": 10.75,
+   "tenure_years": 6.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 358,
+   "ratings": [
+    "CareEdge A-"
+   ]
+  },
+  {
+   "isin": "INE210Y07022",
+   "issuer": "ITI GOLD LOANS LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 75.0,
+   "coupon": 10.0,
+   "tenure_years": 2.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 322,
+   "ratings": [
+    "CRISIL A-"
+   ]
+  },
+  {
+   "isin": "INE403Q07HO7",
+   "issuer": "KOSAMATTAM FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 75.0,
+   "coupon": 10.24,
+   "tenure_years": 2.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 346,
+   "ratings": [
+    "IND-Ra A+"
+   ]
+  },
+  {
+   "isin": "INE01CYA7567",
+   "issuer": "ICL FINCORP LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 100.0,
+   "coupon": 12.0,
+   "tenure_years": 2.0,
+   "band": "BBB band",
+   "segment": "NBFC/HFC",
+   "spread_bps": 522,
+   "ratings": [
+    "CRISIL RATINGS LIMITED BBB-"
+   ]
+  },
+  {
+   "isin": "INE413U07509",
+   "issuer": "IIFL SAMASTA FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 100.0,
+   "coupon": 9.05,
+   "tenure_years": 1.7,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 227,
+   "ratings": [
+    "CRISIL AA-"
+   ]
+  },
+  {
+   "isin": "INE0E3P08151",
+   "issuer": "SHIVALIK SMALL FINANCE BANK LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 100.0,
+   "coupon": 10.9,
+   "tenure_years": 5.6,
+   "band": "A band (A+/A/A-)",
+   "segment": "Bank/FI",
+   "spread_bps": 373,
+   "ratings": [
+    "INDIA RATING AND RESEARCH PVT. LTD A-"
+   ]
+  },
+  {
+   "isin": "INE831R07706",
+   "issuer": "ADITYA BIRLA HOUSING FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 200.0,
+   "coupon": null,
+   "tenure_years": 4.8,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE831R07680",
+   "issuer": "ADITYA BIRLA HOUSING FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 250.0,
+   "coupon": 8.61,
+   "tenure_years": 3.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 163,
+   "ratings": [
+    "ICRA AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE0S3G07016",
+   "issuer": "PACE DIGITEK LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 250.0,
+   "coupon": 11.5,
+   "tenure_years": 2.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 472,
+   "ratings": [
+    "CRISIL A-"
+   ]
+  },
+  {
+   "isin": "INE831R07698",
+   "issuer": "ADITYA BIRLA HOUSING FINANCE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 500.0,
+   "coupon": 8.6,
+   "tenure_years": 5.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 143,
+   "ratings": [
+    "CRISIL AAA",
+    "ICRA AAA"
+   ]
+  },
+  {
+   "isin": "INE1JAR07044",
+   "issuer": "KNOWLEDGE REALTY TRUST",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 500.0,
+   "coupon": 7.75,
+   "tenure_years": 3.0,
+   "band": "AAA",
+   "segment": "Corporate",
+   "spread_bps": 77,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE976I08425",
+   "issuer": "TATA CAPITAL LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 675.0,
+   "coupon": 8.76,
+   "tenure_years": 10.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 147,
+   "ratings": [
+    "CareEdge AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE121E08096",
+   "issuer": "JSW ENERGY LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 750.0,
+   "coupon": null,
+   "tenure_years": 7.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": [
+    "IND-Ra AA",
+    "ICRA AA"
+   ]
+  },
+  {
+   "isin": "INE1JAR07051",
+   "issuer": "KNOWLEDGE REALTY TRUST",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 900.0,
+   "coupon": 7.75,
+   "tenure_years": 3.3,
+   "band": "AAA",
+   "segment": "Corporate",
+   "spread_bps": 77,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE115A07RM4",
+   "issuer": "LIC HOUSING FINANCE LTD",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 1000.0,
+   "coupon": 8.27,
+   "tenure_years": 4.9,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 110,
+   "ratings": [
+    "CareEdge AAA"
+   ]
+  },
+  {
+   "isin": "INE556F08LL1",
+   "issuer": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 1003.0,
+   "coupon": 8.4,
+   "tenure_years": 3.4,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 142,
+   "ratings": [
+    "CareEdge AAA"
+   ]
+  },
+  {
+   "isin": "INE0AY207079",
+   "issuer": "RENSERV GLOBAL PRIVATE LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 1500.0,
+   "coupon": 10.0,
+   "tenure_years": 3.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 302,
+   "ratings": [
+    "CareEdge A(CE)"
+   ]
+  },
+  {
+   "isin": "INE134E08OJ8",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 2513.0,
+   "coupon": 8.19,
+   "tenure_years": 2.9,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 121,
+   "ratings": [
+    "CareEdge AAA",
+    "ICRA AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE134E08OI0",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 3000.0,
+   "coupon": 7.95,
+   "tenure_years": 9.9,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 66,
+   "ratings": [
+    "CareEdge AAA",
+    "ICRA AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE556F08LK3",
+   "issuer": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA",
+   "allotment_date": "2026-11-27",
+   "amount_cr": 3888.0,
+   "coupon": 8.19,
+   "tenure_years": 3.4,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 121,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
    "isin": "INE04SE07194",
    "issuer": "CHOICE FINSERV PRIVATE LIMITED",
    "allotment_date": "2026-11-26",

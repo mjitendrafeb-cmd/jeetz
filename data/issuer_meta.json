@@ -5,7 +5,7 @@
  },
  "a k capital finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-01"
+  "updated": "2026-11-28"
  },
  "aadhyan residences": {
   "segment": "Corporate",
@@ -38,6 +38,10 @@
  "adani electricity mumbai": {
   "segment": "Corporate",
   "updated": "2026-09-28"
+ },
+ "aditya birla housing finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-11-28"
  },
  "akara capital advisors": {
   "segment": "NBFC/HFC",
@@ -74,6 +78,10 @@
  "apollo tyres": {
   "segment": "Corporate",
   "updated": "2026-10-01"
+ },
+ "arman financial services": {
+  "segment": "Corporate",
+  "updated": "2026-11-28"
  },
  "asirvad micro finance": {
   "segment": "NBFC/HFC",
@@ -425,11 +433,15 @@
  },
  "icl fincorp": {
   "segment": "NBFC/HFC",
-  "updated": "2026-08-26"
+  "updated": "2026-11-28"
  },
  "iifl finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-10-06"
+ },
+ "iifl samasta finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-11-28"
  },
  "incred financial services": {
   "segment": "Corporate",
@@ -465,7 +477,7 @@
  },
  "iti gold loans": {
   "segment": "NBFC/HFC",
-  "updated": "2026-08-28"
+  "updated": "2026-11-28"
  },
  "jaihind steel tubes": {
   "segment": "Corporate",
@@ -489,7 +501,7 @@
  },
  "jsw energy": {
   "segment": "Corporate",
-  "updated": "2026-09-29"
+  "updated": "2026-11-28"
  },
  "juniper green stellar": {
   "segment": "Corporate",
@@ -515,13 +527,17 @@
   "segment": "NBFC/HFC",
   "updated": "2026-09-04"
  },
+ "knowledge realty trust": {
+  "segment": "Corporate",
+  "updated": "2026-11-28"
+ },
  "kolors healthcare": {
   "segment": "Corporate",
   "updated": "2026-09-02"
  },
  "kosamattam finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-04"
+  "updated": "2026-11-28"
  },
  "kotak mahindra prime": {
   "segment": "NBFC/HFC",
@@ -553,7 +569,7 @@
  },
  "lic housing finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-17"
+  "updated": "2026-11-28"
  },
  "lokhandwala kataria construction": {
   "segment": "Corporate",
@@ -707,6 +723,10 @@
   "segment": "Corporate",
   "updated": "2026-09-16"
  },
+ "pace digitek": {
+  "segment": "Corporate",
+  "updated": "2026-11-28"
+ },
  "paisalo digital": {
   "segment": "Corporate",
   "updated": "2026-09-21"
@@ -749,7 +769,7 @@
  },
  "power finance": {
   "segment": "PSU",
-  "updated": "2026-10-01"
+  "updated": "2026-11-28"
  },
  "power grid of": {
   "segment": "PSU",
@@ -803,6 +823,10 @@
   "segment": "Corporate",
   "updated": "2026-10-03"
  },
+ "renserv global": {
+  "segment": "Corporate",
+  "updated": "2026-11-28"
+ },
  "rj": {
   "segment": "Corporate",
   "updated": "2026-09-25"
@@ -849,7 +873,7 @@
  },
  "shivalik small finance bank": {
   "segment": "Bank/FI",
-  "updated": "2026-09-25"
+  "updated": "2026-11-28"
  },
  "shree naman hospitality": {
   "segment": "Corporate",
@@ -873,7 +897,7 @@
  },
  "small industries development bank of": {
   "segment": "PSU",
-  "updated": "2026-10-17"
+  "updated": "2026-11-28"
  },
  "smc global securities": {
   "segment": "Corporate",
@@ -913,7 +937,7 @@
  },
  "tata capital": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-09"
+  "updated": "2026-11-28"
  },
  "tata capital housing finance": {
   "segment": "NBFC/HFC",
