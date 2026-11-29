@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-10",
-  "fetched": 1276,
-  "delivered_pool": 112,
-  "junk": 422,
-  "geo": 21,
-  "stale": 362,
-  "dup": 141,
-  "sections": {
-   "S1": 81,
-   "S2": 15,
-   "S3": 16
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 29,
-   "Watchlist (Google)": 982,
-   "BSE Financials": 0,
-   "Telegram": 45,
-   "Web Scraper": 349
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Release of attachment on immovable property under RC No",
-    "Read today's Mint e-paper here",
-    "#MintPremium | The letter, which bares the deep rift at the heart of Tata Trusts, also signals the balance of ",
-    "BA295 was not the first time British Airways encountered a crisis",
-    "#MintMarkets | Regarding stocks to buy today, Vaishali Parekh recommended these three shares.",
-    "The FDA has intensified food safety inspections in Maharashtra during the festive season, leading to the suspe",
-    "IndiGo Airlines on Monday announced a revision to fuel charges across its domestic and international routes, w",
-    "Protests against Chief Election Commissioner Gyanesh Kumar are intensifying, with thousands gathering in Delhi",
-    "#MintMarkets | Jio Platforms Ltd plans to launch its IPO on October 21, aiming to raise $3.8 billion, making i",
-    "Russia probes the mysterious death of a 28-year-old lab researcher in Siberia after severe pneumonia, as nearl",
-    "A nine-year-old pay dispute between employees of state-owned Bharat Sanchar Nigam Ltd (BSNL) and the Departmen",
-    "SEBI Registration No. INH100009327 FC WEALTH COMPOUNDERS STRATEGY SEPT\u201926 REVIEW WWW.FINTREKKCAPITAL.COM All d",
-    "Better decisions today create more options tomorrow.",
-    "Diversification doesn\u2019t prevent every loss",
-    "Listing of further issues of securities",
-    "Listing of further issue of AvenuesAI Limited",
-    "How that battle at The Tata Sons is testing how far a board can go",
-    "Artha Vichaar Capital Initiating Coverage on GMM Pfaudler Ltd- A record order book still looking for its profi",
-    "PL Capital sees 23% UPSIDE in HealthCare Global Enterprises- Structural levers to drive growth",
-    "Anthropic CEO Dario Amodei earned $18 million in 2025, with stock and other compensation making up most of his"
-   ],
-   "junk": [
-    "General Remittance Advice against: Surbhi Aggarwal [Defaulter] (PAN: BNIPA1542D) in the matter of Front runnin",
-    "Release Order for RC No. 4722 of 2022-Veera Kumar Das Surapanani in the matter of Venus Power Ventures (India)",
-    "Release Order dated September 30,2026 for RC No. 4723 of 2022-Veera Kumar Das Surapanani in the matter of Venu",
-    "Adjudication Order in the matter of SMC Global Securities Ltd",
-    "Appeal No. 7073 of 2026 filed by Ramesh B",
-    "Appeal No. 7072 of 2026 filed by Ardra K M",
-    "Appeal No. 7075 of 2026 filed by Vipan Kumar",
-    "Appeal No. 7071 of 2026 filed by Dhanashree Deshpande",
-    "Appeal No. 7069 of 2026 filed by Sundaresan Viswanathan",
-    "Appeal No. 7070 of 2026 filed by Swati Saini",
-    "Appeal No. 7074 of 2026 filed by Chandrashekar Palimar Shenoy",
-    "Completion of Recovery Certificate No",
-    "YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart",
-    "What Drives NYSE Composite Interest in Bright Horizons (NYSE:BFAM)?",
-    "BMO Capital Markets Issues Pessimistic Forecast for Bright Horizons Family Solutions (NYSE:BFAM) Stock Price",
-    "Canara Bank, Bank of India, Bank of Baroda: State-run lenders surge on reporting strong credit growth in Q2",
-    "Could Candidasa Be Bali\u2019s Best Kept Secret Beach Vacation Destination?",
-    "Buy Mahindra Lifespace Developers; target of Rs 500: Emkay Global Financial",
-    "Buy Mahindra Lifespace Developers; target of Rs 500: Emkay Global Financial",
-    "Buy HDFC Bank; target of Rs 1225: Emkay Global Financial"
-   ]
-  }
- },
- {
   "date": "2026-10-11",
   "fetched": 1437,
   "delivered_pool": 138,
@@ -2176,6 +2104,79 @@
     "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
     "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
     "Mantra Capital Limited Downgraded to Strong Sell Amid Technical and Fundamental Concerns"
+   ]
+  }
+ },
+ {
+  "date": "2026-11-29",
+  "fetched": 2194,
+  "delivered_pool": 154,
+  "junk": 738,
+  "geo": 35,
+  "stale": 486,
+  "dup": 614,
+  "sections": {
+   "S1": 110,
+   "S2": 25,
+   "S3": 19
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 26,
+   "Watchlist (Google)": 705,
+   "BSE Financials": 0,
+   "Telegram": 41,
+   "Web Scraper": 174,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Petrol and diesel prices today, November 25: Petrol and diesel prices have remained largely steady across majo",
+    "Read today's Mint e-paper here",
+    "Trump administration is preparing fresh tariffs on China, India and several other economies over industrial su",
+    "Nvidia co-founder Jensen Huang's multibillion-dollar fortune is not entirely under his individual control",
+    "Indian Institute of Technology (IIT) Bombay has begun replacing ceiling fans and fan rods in hostel rooms with",
+    "The Municipal Corporation of Gurugram (MCG) has declared all public places within its jurisdiction as no-smoki",
+    "Indian-origin billionaire venture capitalist Neil Mehta and his wife, Jash, have pledged approximately $6 mill",
+    "No stay for Tata Trusts: HC lets Tata Sons board meet, casting vote intact",
+    "#MintMarkets | 830% jump in five years",
+    "How could the AI boom impact gold prices",
+    "\u201cBeware of little expenses; a small leak will sink a great ship.\u201d - Benjamin Franklin The Way to Wealth, 1758 ",
+    "SC Agrotech Explores Rs.60 Crore Strategic Collaboration",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "LiveMint Editor Prashant V",
+    "Trump's willingness to discuss the idea represents an opening for negotiations, but it remains unclear whether",
+    "Air India and its low-cost subsidiary Air India Express are set to work more closely under a new structure cal",
+    "JioStar is reportedly planning to cut around 150 jobs across marketing, production and other teams as part of ",
+    "In Puttamma vs Shyla, a widow and her six daughters filed a case seeking their share of the ancestral property",
+    "#MintMarkets | Indian stock markets ended on a strong positive note today, with both benchmark indices witness",
+    "Two unsecured databases exposed over 3.5 billion records, including passwords, session tokens and 840 million "
+   ],
+   "junk": [
+    "Algoquant Fintech Share Price Target 2027: Review",
+    "EPL Limited (NSE:EPL): Has It Fully Redeemed Its Rs 60 Crore Commercial Paper?",
+    "Bank of India vs Union Bank live score, H2H and lineups",
+    "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price",
+    "IRFC Share Price",
+    "December F&O Series: Two new stocks enter the segment; IREDA, IEX to exit",
+    "Jana Small Finance Bank Ltd Forms Death Cross Signalling Bearish Trend",
+    "Kodagu artist Ganesh Rai receives Karnataka award",
+    "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
+    "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
+    "Buy Piramal Finance; target of Rs 2470: Motilal Oswal",
+    "Buy Piramal Finance Ltd For Target Rs.2,470 by Motilal Oswal Financial Services Ltd",
+    "Buy Piramal Finance; target of Rs 2470: Motilal Oswal",
+    "Piramal Finance Ltd. Share Price Today: Fundamental View",
+    "PFC Option Chain: Live NSE Option Chain Data, OI & Price",
+    "PNB Option Chain: Live NSE Option Chain Data, OI & Price",
+    "Punjab & Sind Bank Technical Momentum Shifts Amid Mixed Market Signals",
+    "Broad-Based Technical Strength Lifts SG Finserve Ltd to 52-Week High of Rs 875.1",
+    "TATACAP Share Price Today - Tata Capital on NSE/BSE",
+    "#MintMarket | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open higher on Wednesday, 25 No"
    ]
   }
  }
