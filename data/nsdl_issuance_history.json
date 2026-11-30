@@ -9,7 +9,7 @@
    "tenure_years": 2.0,
    "band": "AA band (AA+/AA/AA-)",
    "segment": "NBFC/HFC",
-   "spread_bps": 257,
+   "spread_bps": 244,
    "ratings": [
     "CareEdge AA-"
    ]
@@ -23,7 +23,7 @@
    "tenure_years": 6.0,
    "band": "A band (A+/A/A-)",
    "segment": "Corporate",
-   "spread_bps": 358,
+   "spread_bps": 357,
    "ratings": [
     "CareEdge A-"
    ]
@@ -37,7 +37,7 @@
    "tenure_years": 2.0,
    "band": "A band (A+/A/A-)",
    "segment": "NBFC/HFC",
-   "spread_bps": 322,
+   "spread_bps": 309,
    "ratings": [
     "CRISIL A-"
    ]
@@ -51,7 +51,7 @@
    "tenure_years": 2.5,
    "band": "A band (A+/A/A-)",
    "segment": "NBFC/HFC",
-   "spread_bps": 346,
+   "spread_bps": 333,
    "ratings": [
     "IND-Ra A+"
    ]
@@ -65,7 +65,7 @@
    "tenure_years": 2.0,
    "band": "BBB band",
    "segment": "NBFC/HFC",
-   "spread_bps": 522,
+   "spread_bps": 509,
    "ratings": [
     "CRISIL RATINGS LIMITED BBB-"
    ]
@@ -79,7 +79,7 @@
    "tenure_years": 1.7,
    "band": "AA band (AA+/AA/AA-)",
    "segment": "NBFC/HFC",
-   "spread_bps": 227,
+   "spread_bps": 214,
    "ratings": [
     "CRISIL AA-"
    ]
@@ -93,7 +93,7 @@
    "tenure_years": 5.6,
    "band": "A band (A+/A/A-)",
    "segment": "Bank/FI",
-   "spread_bps": 373,
+   "spread_bps": 372,
    "ratings": [
     "INDIA RATING AND RESEARCH PVT. LTD A-"
    ]
@@ -121,7 +121,7 @@
    "tenure_years": 3.0,
    "band": "AAA",
    "segment": "NBFC/HFC",
-   "spread_bps": 163,
+   "spread_bps": 162,
    "ratings": [
     "ICRA AAA",
     "CRISIL AAA"
@@ -136,7 +136,7 @@
    "tenure_years": 2.5,
    "band": "A band (A+/A/A-)",
    "segment": "Corporate",
-   "spread_bps": 472,
+   "spread_bps": 459,
    "ratings": [
     "CRISIL A-"
    ]
@@ -150,7 +150,7 @@
    "tenure_years": 5.0,
    "band": "AAA",
    "segment": "NBFC/HFC",
-   "spread_bps": 143,
+   "spread_bps": 142,
    "ratings": [
     "CRISIL AAA",
     "ICRA AAA"
@@ -165,7 +165,7 @@
    "tenure_years": 3.0,
    "band": "AAA",
    "segment": "Corporate",
-   "spread_bps": 77,
+   "spread_bps": 76,
    "ratings": [
     "CRISIL AAA"
    ]
@@ -179,7 +179,7 @@
    "tenure_years": 10.0,
    "band": "AAA",
    "segment": "NBFC/HFC",
-   "spread_bps": 147,
+   "spread_bps": 144,
    "ratings": [
     "CareEdge AAA",
     "CRISIL AAA"
@@ -209,7 +209,7 @@
    "tenure_years": 3.3,
    "band": "AAA",
    "segment": "Corporate",
-   "spread_bps": 77,
+   "spread_bps": 76,
    "ratings": [
     "CRISIL AAA"
    ]
@@ -223,7 +223,7 @@
    "tenure_years": 4.9,
    "band": "AAA",
    "segment": "NBFC/HFC",
-   "spread_bps": 110,
+   "spread_bps": 109,
    "ratings": [
     "CareEdge AAA"
    ]
@@ -237,7 +237,7 @@
    "tenure_years": 3.4,
    "band": "AAA",
    "segment": "PSU",
-   "spread_bps": 142,
+   "spread_bps": 141,
    "ratings": [
     "CareEdge AAA"
    ]
@@ -251,7 +251,7 @@
    "tenure_years": 3.0,
    "band": "A band (A+/A/A-)",
    "segment": "Corporate",
-   "spread_bps": 302,
+   "spread_bps": 301,
    "ratings": [
     "CareEdge A(CE)"
    ]
@@ -265,7 +265,7 @@
    "tenure_years": 2.9,
    "band": "AAA",
    "segment": "PSU",
-   "spread_bps": 121,
+   "spread_bps": 120,
    "ratings": [
     "CareEdge AAA",
     "ICRA AAA",
@@ -281,7 +281,7 @@
    "tenure_years": 9.9,
    "band": "AAA",
    "segment": "PSU",
-   "spread_bps": 66,
+   "spread_bps": 63,
    "ratings": [
     "CareEdge AAA",
     "ICRA AAA",
@@ -297,7 +297,7 @@
    "tenure_years": 3.4,
    "band": "AAA",
    "segment": "PSU",
-   "spread_bps": 121,
+   "spread_bps": 120,
    "ratings": [
     "CRISIL AAA"
    ]
