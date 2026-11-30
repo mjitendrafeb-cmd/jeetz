@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-11",
-  "fetched": 1437,
-  "delivered_pool": 138,
-  "junk": 422,
-  "geo": 25,
-  "stale": 405,
-  "dup": 238,
-  "sections": {
-   "S1": 98,
-   "S2": 25,
-   "S3": 15
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 27,
-   "Watchlist (Google)": 762,
-   "BSE Financials": 0,
-   "Telegram": 45,
-   "Web Scraper": 180
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Release of attachment on immovable property under RC No",
-    "Artha Vichaar Capital Initiating Coverage on GMM Pfaudler Ltd- A record order book still looking for its profi",
-    "PL Capital sees 23% UPSIDE in HealthCare Global Enterprises- Structural levers to drive growth",
-    "Anthropic CEO Dario Amodei earned $18 million in 2025, with stock and other compensation making up most of his",
-    "Festive season is around the corner, and for almost everyone, it means increased spending",
-    "The Andhra Pradesh High Court (HC) has allowed the construction of the Google-Adani data centre to proceed at ",
-    "Air Marshal Ashutosh Dixit, a fighter pilot with more than 3,500 hours of flying experience, will take charge ",
-    "Elon Musk has confirmed that Taiwan Semiconductor Manufacturing Co",
-    "Novak Djokovic claimed a seventh China Open title in Beijing after Alex de Minaur retired with a groin injury ",
-    "Adani Green Energy H1 Update: Operational capacity rises 24% YoY to 20,763 MW, energy sales jump 32%",
-    "Francis Halzen receives the 2026 Nobel Prize in Physics for his pivotal contributions to the IceCube Neutrino ",
-    "Saurav Das, a leader of CJP, has called for a major youth mobilisation in Delhi from October 10, urging Gen-Z ",
-    "WATCH | INDIA bloc MPs raise slogans of \"Vote Chor, Gaddi Chhod\" during their protest march to the Election Co",
-    "Reliance Industries has sued FSSAI over restrictions preventing the company from marketing its Campa-brand pro",
-    "SEBI Registration No. INH100009327 FC WEALTH COMPOUNDERS STRATEGY SEPT\u201926 REVIEW WWW.FINTREKKCAPITAL.COM All d",
-    "Discipline today builds freedom tomorrow.",
-    "Fieldmarshal Launches Single Cylinder Diesel Engines",
-    "Better decisions today create more options tomorrow.",
-    "Listing of further issues of securities",
-    "Settlement calendar for November 2026 - Debt Segment"
-   ],
-   "junk": [
-    "General Remittance Order dated 05.10.2026 in Recovery Certificate No",
-    "General Remittance Order dated 05.10.2026 in Recovery Certificate No",
-    "General Remittance Advice against: Surbhi Aggarwal [Defaulter] (PAN: BNIPA1542D) in the matter of Front runnin",
-    "Release Order for RC No. 4722 of 2022-Veera Kumar Das Surapanani in the matter of Venus Power Ventures (India)",
-    "Release Order dated September 30,2026 for RC No. 4723 of 2022-Veera Kumar Das Surapanani in the matter of Venu",
-    "Adjudication Order in the matter of SMC Global Securities Ltd",
-    "Appeal No. 7073 of 2026 filed by Ramesh B",
-    "Appeal No. 7072 of 2026 filed by Ardra K M",
-    "Appeal No. 7075 of 2026 filed by Vipan Kumar",
-    "Appeal No. 7071 of 2026 filed by Dhanashree Deshpande",
-    "Appeal No. 7069 of 2026 filed by Sundaresan Viswanathan",
-    "Appeal No. 7070 of 2026 filed by Swati Saini",
-    "YES Bank Share Price - Live NSE: YESBANK Stock Price & Chart",
-    "VanEck Australian RMBS ETF (ASX:RMBS): Mortgage-Backed Securities Exposure and Income Profile",
-    "What Drives NYSE Composite Interest in Bright Horizons (NYSE:BFAM)?",
-    "BMO Capital Markets Issues Pessimistic Forecast for Bright Horizons Family Solutions (NYSE:BFAM) Stock Price",
-    "Canara Bank, Bank of India, Bank of Baroda: State-run lenders surge on reporting strong credit growth in Q2",
-    "Which Multi-Stop Bali Vacation Route Is Calling Your Name In 2026?",
-    "Stay here: Four Seasons Resort Bali at Sayan review",
-    "When Ancestral Burdens Linger, Turn to Sacred Narayan Bali Rituals for Pitru Shanti"
-   ]
-  }
- },
- {
   "date": "2026-10-12",
   "fetched": 1664,
   "delivered_pool": 222,
@@ -2177,6 +2105,79 @@
     "Broad-Based Technical Strength Lifts SG Finserve Ltd to 52-Week High of Rs 875.1",
     "TATACAP Share Price Today - Tata Capital on NSE/BSE",
     "#MintMarket | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open higher on Wednesday, 25 No"
+   ]
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "fetched": 3401,
+  "delivered_pool": 214,
+  "junk": 1801,
+  "geo": 22,
+  "stale": 44,
+  "dup": 1047,
+  "sections": {
+   "S1": 150,
+   "S2": 34,
+   "S3": 30
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 0,
+   "Watchlist (Google)": 934,
+   "BSE Financials": 20,
+   "Telegram": 87,
+   "Web Scraper": 885,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Release Order \u2013 Unickon Securities Pvt",
+    "Zee Business. . Why are MCX, BSE and NSE witnessing strong action",
+    "How interest rate changes affect debt funds: Short- vs long-duration funds",
+    "Bajaj Dominar 400 Update: TFT Display and TPMS Listed Online",
+    "29th Annual Tiger Run Returns Dec. 5",
+    "Opinion",
+    "SberBank introduces Indian languages for online transfers",
+    "Tata Nifty Capital Markets Index Fund Delivers 22.64% in 1 Year: Should Investors Consider This Fund?",
+    "#WATCH | Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in ",
+    "FSSAI sanctions prosecution against Bisleri in fresh case; bacteria found in Bengal sample",
+    "The Supreme Court has directed the food regulator to ensure the implementation of front-of-package nutrition l",
+    "MCX gold has fallen nearly \u20b922,000 per 10 grams in a month, easing costs for wedding-season buyers",
+    "Bhushan Thakare arrived in Mumbai with \u20b924 and, after a decade of trying, won \u20b91 crore on Kaun Banega Crorepat",
+    "#MintMarkets | Indian stock markets opened on a positive note, with both benchmark indices trading in the gree",
+    "D Gukesh's rise to the top of world chess has brought him significant financial rewards alongside sporting rec",
+    "From Byju\u2019s to BluSmart and Dunzo, there are enough examples of ventures once considered too big to fail event",
+    "An investigation found that Nvidia is selling some of its most advanced artificial intelligence (AI) chips to ",
+    "Please note : We post article links from the internet which may discuss stocks at times",
+    "Medi-assist BB opens from 27 Nov-3 Dec",
+    "\u201cA part of all you earn is yours to keep.\u201d - George S"
+   ],
+   "junk": [
+    "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+    "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
+    "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+    "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Init",
+    "Completion of Recovery Certificate No",
+    "Completion of Recovery Certificate No",
+    "Notices of Attachment of Bank accounts with AP No",
+    "Notices of Attachment of Bank accounts with AP No",
+    "Notices of Attachment of Bank accounts with AP No",
+    "Adjudication Order in the matter of Intelligent Money Managers Private Limited",
+    "SEBI Issues Warning on IPO Grey Market Premium (GMP); Cautions Investors Against Unregulated Trading",
+    "Grey market premium is akin to betting, SEBI seeks to choke revenue incentives for such platforms",
+    "HDFC Bank, ICICI Bank shares trade at a discount to global peers despite rally: Jefferies",
+    "8 \u2018Buy\u2019 stock recommendations by Jefferies with 22% to 51% upside potential",
+    "5Paisa Capital Ltd is Rated Sell by MarketsMOJO",
+    "Stock Of The Day Buy Axis Bank Futures: SL 1380 Tgt 1415, 1430, 1445 After correction Axis bank near strong su",
+    "Cricket Association of Nepal President Chatur Bahadur Chand Discusses NPL, ICC Recognition, and Future of Nepa",
+    "Cricket Association of Nepal President Chatur Bahadur Chand Discusses NPL, ICC Recognition, and Future of Nepa",
+    "Bajaj Finance Share Price Target 2027: 9.9% Upside, Bull Rs 1,504",
+    "Bajaj Finance Ltd Technical Momentum Shifts Amid Mixed Indicator Signals"
    ]
   }
  }
