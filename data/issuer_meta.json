@@ -221,7 +221,7 @@
  },
  "csa investments": {
   "segment": "Corporate",
-  "updated": "2026-09-17"
+  "updated": "2026-12-01"
  },
  "cube highways trust": {
   "segment": "Corporate",
@@ -306,6 +306,10 @@
  "emkay global financial services": {
   "segment": "Corporate",
   "updated": "2026-09-08"
+ },
+ "equirus securities": {
+  "segment": "Corporate",
+  "updated": "2026-12-01"
  },
  "equitas small finance bank": {
   "segment": "Bank/FI",
@@ -499,6 +503,10 @@
   "segment": "Corporate",
   "updated": "2026-10-09"
  },
+ "john deere financial": {
+  "segment": "Corporate",
+  "updated": "2026-12-01"
+ },
  "jsw energy": {
   "segment": "Corporate",
   "updated": "2026-11-30"
@@ -510,6 +518,10 @@
  "kaleidofin capital": {
   "segment": "NBFC/HFC",
   "updated": "2026-10-01"
+ },
+ "kashipur sitarganj highways": {
+  "segment": "Corporate",
+  "updated": "2026-12-01"
  },
  "keertana finserv": {
   "segment": "NBFC/HFC",
@@ -625,7 +637,7 @@
  },
  "monedo financial services": {
   "segment": "Corporate",
-  "updated": "2026-11-25"
+  "updated": "2026-12-01"
  },
  "moneyboxx finance": {
   "segment": "NBFC/HFC",
@@ -666,6 +678,10 @@
  "namdev finvest": {
   "segment": "NBFC/HFC",
   "updated": "2026-10-01"
+ },
+ "national bank for agriculture and rural development": {
+  "segment": "PSU",
+  "updated": "2026-12-01"
  },
  "national skill development": {
   "segment": "Corporate",
@@ -847,6 +863,10 @@
   "segment": "PSU",
   "updated": "2026-09-30"
  },
+ "salasar highways": {
+  "segment": "Corporate",
+  "updated": "2026-12-01"
+ },
  "sammaan capital": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-15"
@@ -874,6 +894,10 @@
  "shivalik small finance bank": {
   "segment": "Bank/FI",
   "updated": "2026-11-30"
+ },
+ "shree durgadi green energy": {
+  "segment": "Corporate",
+  "updated": "2026-12-01"
  },
  "shree naman hospitality": {
   "segment": "Corporate",
@@ -1002,6 +1026,10 @@
  "vedanta": {
   "segment": "Corporate",
   "updated": "2026-10-01"
+ },
+ "vedika credit capital": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-01"
  },
  "ventura securities": {
   "segment": "Corporate",

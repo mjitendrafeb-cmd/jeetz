@@ -1,6 +1,126 @@
 {
  "records": [
   {
+   "isin": "INE2ZRV07010",
+   "issuer": "SHREE DURGADI GREEN ENERGY PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 2.0,
+   "coupon": 4.0,
+   "tenure_years": 8.0,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": -329,
+   "ratings": []
+  },
+  {
+   "isin": "INE0LWH07179",
+   "issuer": "CSA INVESTMENTS PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 6.0,
+   "coupon": 14.2,
+   "tenure_years": 2.2,
+   "band": "Below investment grade",
+   "segment": "Corporate",
+   "spread_bps": 727,
+   "ratings": [
+    "CRISIL B-"
+   ]
+  },
+  {
+   "isin": "INE0I5X07117",
+   "issuer": "MONEDO FINANCIAL SERVICES PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 50.0,
+   "coupon": 12.6,
+   "tenure_years": 1.5,
+   "band": "BBB band",
+   "segment": "Corporate",
+   "spread_bps": 589,
+   "ratings": [
+    "IND-Ra BBB-"
+   ]
+  },
+  {
+   "isin": "INE04HY07427",
+   "issuer": "VEDIKA CREDIT CAPITAL LTD",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 50.0,
+   "coupon": 11.0,
+   "tenure_years": 2.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 407,
+   "ratings": [
+    "Infomerics Valuation and Rating Pvt. Ltd A-"
+   ]
+  },
+  {
+   "isin": "INE445P08020",
+   "issuer": "KASHIPUR SITARGANJ HIGHWAYS PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 96.0,
+   "coupon": 13.0,
+   "tenure_years": 12.6,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": 570,
+   "ratings": []
+  },
+  {
+   "isin": "INE0IFF07018",
+   "issuer": "EQUIRUS SECURITIES PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 100.0,
+   "coupon": 8.6,
+   "tenure_years": 1.1,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 189,
+   "ratings": [
+    "CRISIL A-"
+   ]
+  },
+  {
+   "isin": "INE446P08028",
+   "issuer": "SALASAR HIGHWAYS PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 120.0,
+   "coupon": 13.0,
+   "tenure_years": 20.1,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": 520,
+   "ratings": []
+  },
+  {
+   "isin": "INE00V208165",
+   "issuer": "JOHN DEERE FINANCIAL INDIA PRIVATE LIMITED",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 300.0,
+   "coupon": 8.85,
+   "tenure_years": 1.8,
+   "band": "AAA",
+   "segment": "Corporate",
+   "spread_bps": 192,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE261F08EY6",
+   "issuer": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT",
+   "allotment_date": "2026-12-01",
+   "amount_cr": 5536.0,
+   "coupon": 8.08,
+   "tenure_years": 10.2,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 78,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
    "isin": "INE197P07516",
    "issuer": "A. K. CAPITAL FINANCE LIMITED",
    "allotment_date": "2026-11-27",
