@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-12",
-  "fetched": 1664,
-  "delivered_pool": 222,
-  "junk": 462,
-  "geo": 27,
-  "stale": 146,
-  "dup": 491,
-  "sections": {
-   "S1": 147,
-   "S2": 38,
-   "S3": 37
-  },
-  "mails": 41,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 30,
-   "Watchlist (Google)": 1252,
-   "BSE Financials": 21,
-   "Telegram": 103,
-   "Web Scraper": 201
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Reserve Money for the fortnight ended on September 30, 2026",
-    "Governor\u2019s Statement, October 7, 2026",
-    "Liquidity Adjustment Facility - Change in rates",
-    "Standing Liquidity Facility for Primary Dealers",
-    "Introduction of Credit Risk-o-Meter as an additional disclosure mechanism for debt securities",
-    "Release of attachment on immovable property under RC No",
-    "Phu Quoc surpasses Bali, Boracay to be voted Asia's most beautiful island this year",
-    "Statehood Is Necessary, But Not Enough",
-    "LS Securities Channels KRW 434.4 Billion into MMFs for LS Group Affiliates",
-    "Minerva Capital Update on SAFE ENTERPRISES RETAIL FIXTURES LTD",
-    "Motilal Oswal\u2019s Morning India- Today\u2019s top research idea",
-    "#MintMarkets | Vaishali Parekh recommends three stocks to buy.",
-    "What happened on day 1 of the India Mobile Congress event in Delhi",
-    "Marking one year of TEPA, Rajesh Agrawal urged exporters to draft market-specific plans to tap the $500-billio",
-    "Rahul Gandhi on FIRs said he want 100 FIRs against him as every FIR is like a medal for him",
-    "A residential building collapsed near Idgah Machhli Mandi in New Seemapuri this afternoon",
-    "HubSpot is cutting around 660 jobs, or roughly 7% of its global workforce, as the software company reorganises",
-    "Something is brewing this Diwali",
-    "Small, consistent actions compound into exceptional results.",
-    "Indians continue to underestimate their retirement corpus needs"
-   ],
-   "junk": [
-    "General Remittance Advice against: Saurabh Gupta (PAN: BFEPG0692E) [Defaulter] in the matter of trading based ",
-    "General Remittance Advice against: Sulabh Dikshit (PAN: ANEPD9669B) [Defaulter] in the matter of trading based",
-    "General Remittance Advice against: Virtual Business Solution Pvt",
-    "General Remittance Advice against: Sadhna Bio Oils Pvt",
-    "General Remittance Advice against: Shreya Gupta (PAN: AIMPJ4419J) [Defaulter] in the matter of trading based s",
-    "Adjudication Order in the matter of Rashi Equisearch Private Limited",
-    "General Remittance Advice against: High Spirits Sales Agencies Pvt",
-    "General Remittance Order dated 05.10.2026 in Recovery Certificate No",
-    "General Remittance Order dated 05.10.2026 in Recovery Certificate No",
-    "General Remittance Advice against: Surbhi Aggarwal [Defaulter] (PAN: BNIPA1542D) in the matter of Front runnin",
-    "Release Order for RC No. 4722 of 2022-Veera Kumar Das Surapanani in the matter of Venus Power Ventures (India)",
-    "VanEck Australian RMBS ETF (ASX:RMBS): Mortgage-Backed Securities Exposure and Income Profile",
-    "Bajaj Finance raises FD rates by up to 40 bps; senior citizens can earn up to 8.15% on investments",
-    "Bajaj Finance raises FD rates by up to 40 bps; senior citizens can earn up to 8.15%",
-    "\u2708\ufe0f BOI to Nashville + Cassia-Garden Pathway Connection + Art contest",
-    "Bollywood Actress Nusrat Bharucha Injured in Bali Accident",
-    "Which Multi-Stop Bali Vacation Route Is Calling Your Name In 2026?",
-    "Stay here: Four Seasons Resort Bali at Sayan review",
-    "Groww Short Term Fund(G)-Direct Plan",
-    "Canara Bank (CANBK) 52 Week Low Streak: 4th Straight Weak Session"
-   ]
-  }
- },
- {
   "date": "2026-10-13",
   "fetched": 1157,
   "delivered_pool": 114,
@@ -2178,6 +2106,79 @@
     "Cricket Association of Nepal President Chatur Bahadur Chand Discusses NPL, ICC Recognition, and Future of Nepa",
     "Bajaj Finance Share Price Target 2027: 9.9% Upside, Bull Rs 1,504",
     "Bajaj Finance Ltd Technical Momentum Shifts Amid Mixed Indicator Signals"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "fetched": 1358,
+  "delivered_pool": 146,
+  "junk": 518,
+  "geo": 18,
+  "stale": 377,
+  "dup": 165,
+  "sections": {
+   "S1": 108,
+   "S2": 19,
+   "S3": 19
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 25,
+   "Watchlist (Google)": 765,
+   "BSE Financials": 0,
+   "Telegram": 45,
+   "Web Scraper": 871,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector ",
+    "A video shared by Delhi University Students' Union president Yash Dabas showed a grieving passenger pleading w",
+    "SAP is reportedly considering cutting around 10,000 jobs, or 9% of its workforce, as it restructures for the A",
+    "Swiggy's quick commerce arm Instamart is set to lay off around 340 employees as part of a restructuring exerci",
+    "Gold and silver prices rose in early domestic trading on Friday amid a strong dollar and bets on tighter Fed p",
+    "#MintMarkets | Indian benchmark equity indices opened in the red today",
+    "#WATCH | Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in ",
+    "FSSAI vs Bisleri: Through a social media post, FSSAI informed that it has sanctioned prosecution against Bisle",
+    "The Supreme Court has directed the food regulator to ensure the implementation of front-of-package nutrition l",
+    "MCX gold has fallen nearly \u20b922,000 per 10 grams in a month, easing costs for wedding-season buyers",
+    "Another 3 stocks from our high performance suggestions despite crazy market",
+    "\u201cA part of all you earn is yours to keep.\u201d - George S",
+    "Listing of further issues of Magson Retail and Distribution Limited and Veekayem Fashion and Apparels Limited",
+    "Listing of ZCZP Instruments of Friends Union for Energising Lives (FUEL)",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+    "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market ",
+    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
+    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
+    "Microsoft has not set a release date for Windows 12, focusing instead on improving Windows 11 and proving that"
+   ],
+   "junk": [
+    "Why Floating-Rate Securitised Credit Differentiates the VanEck Australian RMBS ETF (ASX:RMBS)?",
+    "Bajaj Finance Share Price Target 2027: 9.9% Upside, Bull Rs 1,504",
+    "Bajaj Finance - HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. See fu",
+    "Bank of Baroda Option Chain",
+    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Momentum",
+    "Bank Of India Sees Sharp Open Interest Surge Signalling Bullish Market Positioning",
+    "HDFC Group stocks: How are HDFC Bank, HDB Financial, AMC and Life Insurance shares performing?",
+    "Indian Bank is Rated Hold by MarketsMOJO",
+    "IL&FS Investment Managers Downgraded to Strong Sell Amid Technical and Fundamental Weakness",
+    "Radisson Blu takes over Pahalgam resort as group strengthens Kashmir presence",
+    "Stocks Under F&O Ban: Manappuram Finance, and Others",
+    "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
+    "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
+    "SG Finserve Ltd Technical Momentum Shifts Amid Volatile Price Action",
+    "SG Finserve Ltd Opens 7% Lower as Technicals Signal Continued Downside Pressure",
+    "Shriram Finance Sees Significant Open Interest Surge Amid Mixed Price Action",
+    "Tata Capital Ltd Upgraded to Hold by MarketsMOJO on Improving Technicals and Financials",
+    "Tata Capital Ltd Technical Momentum Shifts to Sideways; Hold Rating Affirmed",
+    "Sharjah Islamic Bank Wins MMA SMARTIES MENA Award for AI-Powered SIB Millionaire Campaign",
+    "Trustedge Capital Limited Share Price"
    ]
   }
  }
