@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-13",
-  "fetched": 1157,
-  "delivered_pool": 114,
-  "junk": 347,
-  "geo": 21,
-  "stale": 365,
-  "dup": 161,
-  "sections": {
-   "S1": 87,
-   "S2": 10,
-   "S3": 17
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 23,
-   "Watchlist (Google)": 720,
-   "BSE Financials": 0,
-   "Telegram": 53,
-   "Web Scraper": 968
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Securities and Exchange Board of India (Settlement of Administrative and Civil Proceedings) Regulations, 2026",
-    "PL Capital sees 15% UPSIDE in Tata Consultancy Services- Balancing growth at the cost of margins",
-    "Motilal Oswal\u2019s Morning India- Today\u2019s top research idea",
-    "Why police registered unnatural death case under Section 194 after Nana Patekar's demise in Goa",
-    "The Trump administration has suspended the PERM green card process for several major tech companies, including",
-    "As public confusion mounted over potential fees on general consumer shopping and peer-to-peer transfers, the g",
-    "#MintMarkets | Jio Platforms\u2019 much-awaited IPO is expected to open for subscription in October and close two d",
-    "#MintMarkets | The Indian stock market closed on a positive note today, with both benchmark indices recording ",
-    "India\u2019s Ministry of External Affairs said the US suspension of PERM applications does not by itself affect exi",
-    "Read today's Mint e-paper here",
-    "#WATCH | Big blow for Indian it workers as US suspends Infosys, TCS, Wipro, HCL from PERM Programme",
-    "1,692% at its recorded high",
-    "Patience in investing often outweighs impulse.",
-    "7 Small and Mid-Cap Stocks with Stronger Earnings Growth",
-    "Listing of further issues of securities",
-    "Listing of further issue of AvenuesAI Limited",
-    "Aadhaar deactivation after death: How to report a family member's death to UIDAI, documents needed and steps t",
-    "Expecting to receive festive bonus 2026? Where to invest for better returns",
-    "How that battle at The Tata Sons is testing how far a board can go",
-    "Nifty Outlook: Can bulls sustain recovery after 8-week losing streak?"
-   ],
-   "junk": [
-    "Exemption Order in the matter of NGL Fine-Chem Limited",
-    "Adjudication Order in the matter of inspection of Vineet Ashwinikumar Chawla - Research Analyst",
-    "Appeal No. 7083 of 2026 filed by Sunil Kumar",
-    "Revocation Order in the matter of LS Industries Limited",
-    "General Remittance dated 09.10.2026 against Kapil Wadhawan (PAN: AAOPW6145L) [Defaulter] in the matter of Dewa",
-    "Notice of Demand dated October 08, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: ",
-    "Adjudication Order in the matter of VCK Share and Stock Broking Services Limited",
-    "Appeal No. 7082 of 2026 filed by Subhash Chander",
-    ".Appeal No. 7081 of 2026 filed by Smita Shreenath Bhivandkar",
-    "Appeal No. 7080 of 2026 filed by Saurabh Kumar",
-    "Appeal No. 7079 of 2026 filed by Sandesh Ranjit Sakhalkar",
-    "Appeal No. 7078 of 2026 filed by Mukesh Arora and Sonia Narang",
-    "Appeal No. 7077 of 2026 filed by Mukesh Arora and Sonia Narang",
-    "Appeal No. 7076 of 2026 filed by Akshit Soni",
-    "General Remittance Advice against: Saurabh Gupta (PAN: BFEPG0692E) [Defaulter] in the matter of trading based ",
-    "General Remittance Advice against: Sulabh Dikshit (PAN: ANEPD9669B) [Defaulter] in the matter of trading based",
-    "General Remittance Advice against: Virtual Business Solution Pvt",
-    "General Remittance Advice against: Sadhna Bio Oils Pvt",
-    "General Remittance Advice against: Shreya Gupta (PAN: AIMPJ4419J) [Defaulter] in the matter of trading based s",
-    "Nomura becomes latest brokerage to cut PB Fintech share price target by 31%, lists 2 scenarios for fair pr"
-   ]
-  }
- },
- {
   "date": "2026-10-14",
   "fetched": 1009,
   "delivered_pool": 106,
@@ -2179,6 +2107,79 @@
     "Tata Capital Ltd Technical Momentum Shifts to Sideways; Hold Rating Affirmed",
     "Sharjah Islamic Bank Wins MMA SMARTIES MENA Award for AI-Powered SIB Millionaire Campaign",
     "Trustedge Capital Limited Share Price"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "fetched": 1210,
+  "delivered_pool": 97,
+  "junk": 546,
+  "geo": 19,
+  "stale": 280,
+  "dup": 105,
+  "sections": {
+   "S1": 79,
+   "S2": 9,
+   "S3": 9
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 23,
+   "Watchlist (Google)": 998,
+   "BSE Financials": 0,
+   "Telegram": 44,
+   "Web Scraper": 454,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+    "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market ",
+    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
+    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
+    "Swiggy's Instamart is laying off at least 340 employees as part of a business restructuring exercise amid grow",
+    "Microsoft has not set a release date for Windows 12, focusing instead on improving Windows 11 and proving that",
+    "India has reclaimed the top spot among emerging market economies, overtaking Vietnam in October",
+    "The proposed 50% Lok Sabha expansion aims to preserve each state's share of parliamentary seats",
+    "The CEA reportedly introduced the procedure to provide developers with a practical route to upgrade older site",
+    "As the US and China compete for AI dominance, Russia is seeking to strengthen its position in the technology r",
+    "5 recent Money Multiplier stocks",
+    "Another 3 stocks from our high performance suggestions despite crazy market",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "India ranked first among 39 countries in self-reported exercise frequency, with 73% saying they exercised ofte",
+    "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have jus",
+    "Best 3 jewellery stocks to buy: According to Sugandha Sachdeva, Founder of SS WealthStreet, the Indian jewelle",
+    "India\u2019s dairy sector is facing tightening supplies of butter, ghee, and fresh cream\u2014with shortages hitting Amu",
+    "As India\u2019s investment landscape evolves and more retail investors participate in capital markets, the next cha",
+    "#MintMarket | Stock market prediction: The expected trading range for the Nifty 50 index in the upcoming sessi",
+    "\u201cTime is your friend; impulse is your enemy.\u201d - John C"
+   ],
+   "junk": [
+    "Appeal No. 7169 of 2026",
+    "Appeal No. 7168 of 2026 filed by Ravi",
+    "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
+    "Appeal No. 7167 of 2026 filed by Ravi",
+    "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+    "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
+    "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+    "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Init",
+    "Axis Bank And Equitas Small Finance Bank Revised FD Rates, Check Rates For Seniors",
+    "Bank of Baroda Option Chain",
+    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Derivatives Activity",
+    "Bank Of India Sees Sharp Open Interest Surge Amid Bullish Momentum",
+    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Market Momentum",
+    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Momentum",
+    "Bank Of India Sees Sharp Open Interest Surge Signalling Bullish Market Positioning",
+    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
+    "ESAF Small Finance Bank Ltd Sees Technical Momentum Shift Amid Mixed Market Signals",
+    "The South Indian Bank - Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
+    "Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth",
+    "Karnataka bank holidays 2027: Government releases general and restricted holiday lists"
    ]
   }
  }
