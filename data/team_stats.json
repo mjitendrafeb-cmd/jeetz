@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-14",
-  "fetched": 1009,
-  "delivered_pool": 106,
-  "junk": 293,
-  "geo": 25,
-  "stale": 245,
-  "dup": 151,
-  "sections": {
-   "S1": 77,
-   "S2": 17,
-   "S3": 12
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 31,
-   "Watchlist (Google)": 1028,
-   "BSE Financials": 0,
-   "Telegram": 51,
-   "Web Scraper": 338
-  },
-  "dropped_samples": {
-   "relevance": [
-    "PL Capital sees 15% UPSIDE in Tata Consultancy Services- Balancing growth at the cost of margins",
-    "Motilal Oswal\u2019s Morning India- Today\u2019s top research idea",
-    "The National Investigation Agency (NIA) has registered a case in connection with the alleged hijacking of a Fl",
-    "After months of lecturing and tariffing India over Russian oil purchases, Donald Trump has made an astonishing",
-    "Smallcaps have outperformed largecaps over the past year despite recent declines, but experts caution that pro",
-    "WATCH | Cockroach Janta Party (CJP) Founder Abhijeet Dipke detained by the Police at Delhi Airport ahead of pr",
-    "Its Musk Vs Ambani in the Indian market",
-    "Why police registered unnatural death case under Section 194 after Nana Patekar's demise in Goa",
-    "The Trump administration has suspended the PERM green card process for several major tech companies, including",
-    "As public confusion mounted over potential fees on general consumer shopping and peer-to-peer transfers, the g",
-    "#MintMarkets | Jio Platforms\u2019 much-awaited IPO is expected to open for subscription in October and close two d",
-    "1,692% at its recorded high",
-    "How that battle at The Tata Sons is testing how far a board can go",
-    "ET Startup Awards 2026",
-    "Weekly Recap: HDFCBANK CEO appointment/pay and Q2 deposit & loan growth",
-    "ET Startup Awards 2026",
-    "Balrampur Chini Mills profit falls 10% in Q1FY27; appoints Vartika Shukla",
-    "Mapping India\u2019s fintech key players",
-    "Escorts Kubota Q4FY26 Earnings Call: Record Revenue, PAT and Dividend Announced",
-    "GMR Power closes trading window for Q2FY27 results from Sept 30"
-   ],
-   "junk": [
-    "Rathfriland Rangers Ards 20 October 2026 Live Score and Match Summary",
-    "Ards FC vs PSNI FC",
-    "ASFB - Majestic Live - Fasofoot Ligue 1: Football Scores & Highlights - 09/10/2026",
-    "ASFB - Majestic Stats: Football Scores & Results",
-    "Bank of India Multi Asset Allocation Fund(G)-Direct Plan",
-    "Canara Bank Share Price today: Rs 119.80 and sector context",
-    "BRENHAM CUB FOOTBALL",
-    "ICICI Bank stock sits 15.53 percent below its 52-week high",
-    "Khyber Cement Red Premier League Season 3 set to begin today",
-    "KFTA meets PC President Sajjad Lone, flags exclusion from govt-sponsored film festival",
-    "JioBlackRock Arbitrage Fund - Regular Plan Portfolio",
-    "JioBlackRock Nifty 50 Index Fund - Regular Plan Portfolio",
-    "JioBlackRock Ultra Short to Short Term Fund - Direct Plan Portfolio",
-    "JioBlackRock Flexi Cap Fund - Regular Plan Portfolio",
-    "LIC MF Ultra Short to Short Term Fund - Direct Plan Portfolio",
-    "Mahindra & Mahindra Share Price - Live NSE: M&M Stock Price & Chart",
-    "Muthoot Finance Ltd Rallies 3.6% and Approaches Key Resistance Amid Mixed Technicals",
-    "Punjab & Sind Bank 52 Week Low Streak: What The Numbers Show",
-    "Bexley rec soccer player survives cardiac arrest after teammates use AED",
-    "Shriram Finance ups FD rates by up to 40 basis points"
-   ]
-  }
- },
- {
   "date": "2026-10-15",
   "fetched": 1014,
   "delivered_pool": 113,
@@ -2180,6 +2108,79 @@
     "The South Indian Bank - Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
     "Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth",
     "Karnataka bank holidays 2027: Government releases general and restricted holiday lists"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "fetched": 1671,
+  "delivered_pool": 379,
+  "junk": 630,
+  "geo": 16,
+  "stale": 200,
+  "dup": 220,
+  "sections": {
+   "S1": 342,
+   "S2": 22,
+   "S3": 15
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 26,
+   "Watchlist (Google)": 1026,
+   "BSE Financials": 0,
+   "Telegram": 54,
+   "Web Scraper": 969,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "India ranked first among 39 countries in self-reported exercise frequency, with 73% saying they exercised ofte",
+    "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have jus",
+    "Best 3 jewellery stocks to buy: According to Sugandha Sachdeva, Founder of SS WealthStreet, the Indian jewelle",
+    "India\u2019s dairy sector is facing tightening supplies of butter, ghee, and fresh cream\u2014with shortages hitting Amu",
+    "As India\u2019s investment landscape evolves and more retail investors participate in capital markets, the next cha",
+    "#MintMarket | Stock market prediction: The expected trading range for the Nifty 50 index in the upcoming sessi",
+    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
+    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
+    "\u201cTime is your friend; impulse is your enemy.\u201d - John C",
+    "5 recent Money Multiplier stocks",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Tax Cut Hopes, US Midterms May Fuel India\u2019s Nascent Stock Rebound",
+    "Brokerage calls November 23: Bharat Forge, Polycab, Ajax",
+    "NIIF Reports Sustainability Progress In FY26 With 38% Capital Allocated To Green Transition Sectors",
+    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
+    "Result review Tata Power Futures Mix results Revenue and PAT slightly better But, weak operational performance",
+    "Sagar Agarvwal Of Beams On Fintech Investment Trends, MSME Lending And Growth Opportunities In 2027",
+    "Mapping India\u2019s fintech key players halo",
+    "Prosus India Portfolio: PharmEasy Yield Low Returns, More IPOs Expected",
+    "Swiggy's Instamart is laying off at least 340 employees as part of a business restructuring exercise amid grow"
+   ],
+   "junk": [
+    "Axis Bank And Equitas Small Finance Bank Revised FD Rates, Check Rates For Seniors",
+    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Derivatives Activity",
+    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
+    "ESAF Small Finance Bank Ltd Sees Technical Momentum Shift Amid Mixed Market Signals",
+    "Edelweiss Greater China Equity Offshore Fund - Direct Plan - Growth",
+    "Edelweiss US Value Equity Offshore Fund - Direct Plan - Growth",
+    "The South Indian Bank - Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
+    "Indostar Capital Finance Ltd is Rated Strong Sell",
+    "Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth",
+    "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
+    "Karnataka bank holidays 2027: Government releases general and restricted holiday lists",
+    "LTF Share Price Today - L&T Finance on NSE/BSE",
+    "L&T Finance Ltd is Rated Hold by MarketsMOJO",
+    "Manappuram Finance Ltd is Rated Hold",
+    "F&O Strategy: Bull call spread on SBI Life Insurance",
+    "Sharjah Islamic Bank Wins MMA SMARTIES MENA Award for AI-Powered SIB Millionaire Campaign",
+    "( | Toyota Innova Hycross Facelift launched: Country Head shares top reasons to buy",
+    "",
+    "\ud83c\uddee\ud83c\uddf3 Indian equities: Disbelievers questioned YET again",
+    "IPO Corner: Swara Baby Products Limited"
    ]
   }
  }
