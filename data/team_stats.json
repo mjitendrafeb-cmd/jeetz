@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-17",
-  "fetched": 1302,
-  "delivered_pool": 112,
-  "junk": 331,
-  "geo": 48,
-  "stale": 376,
-  "dup": 228,
-  "sections": {
-   "S1": 92,
-   "S2": 8,
-   "S3": 12
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 32,
-   "Watchlist (Google)": 1285,
-   "BSE Financials": 0,
-   "Telegram": 54,
-   "Web Scraper": 1002
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Auction of Government of India Dated Security",
-    "Money Supply for the fortnight ended on September 30, 2026",
-    "Securities and Exchange Board of India (Portfolio Managers) Regulations, 2026 (With effect from April 1, 2027)",
-    "Nuvama Update on Battery Energy Storage System- Stored value; charged for growth #sector",
-    "WATCH | Throng of devotees attend the morning aarti at Delhi's Chatarpur Temple on the third day of Sharadiya ",
-    "Maharashtra Food and Drug Administration (FDA) chief Tukaram Mundhe said on social media that he has not been ",
-    "Japanese convenience store chain 7-Eleven may have failed in its second attempt to enter India's retail market",
-    "CAQM has revised Delhi-NCR\u2019s GRAP, extending restrictions on older vehicles to Sonipat under Stage 3 and movin",
-    "Alcoholic beverage maker Mohan Rocky Springwater Pvt",
-    "Caption: From Surat\u2019s soaring viaducts to an undersea tunnel near Mumbai, India\u2019s \u20b92-trillion bullet train is ",
-    "The Supreme Court has said that there was no \u201cadjudication\u201d on the new Form 6 while hearing the Bihar SIR matt",
-    "Summary of last week's financial markets here....",
-    "Wealth Creation Report 2026 - Coming Soon",
-    "Time in the market builds more than timing the market",
-    "Listing of further issues of securities",
-    "How that battle at The Tata Sons is testing how far a board can go",
-    "Centrum sees 24% UPSIDE in HCL Technologies - Steady Performance; AI Revenue around 5.9% of Total Revenue",
-    "Invest India - INDIA\u2019S DATA CENTRE GROWTH STORY",
-    "India has urged its nationals in Saudi Arabia to remain calm and vigilant after an attack on Riyadh\u2019s King Kha",
-    "Adani Airport has pushed back by at least five months its plan to shift a third of international flights from "
-   ],
-   "junk": [
-    "General Remittance Order dated 12.10.2026 in Recovery Certificate No",
-    "Exemption order in the matter of S Chand and Company Limited",
-    "General remittance Order dated October 12, 2026 against Muse Traders (Proprietor - Baljit Singh) (PAN: BERPR19",
-    "Settlement Order in the matter of Singularity Growth Opportunities Fund",
-    "Settlement Order in the matter of Singularity Equity Fund",
-    "Exemption Order in the matter of NGL Fine-Chem Limited",
-    "Adjudication Order in the matter of inspection of Vineet Ashwinikumar Chawla - Research Analyst",
-    "Appeal No. 7083 of 2026 filed by Sunil Kumar",
-    "Revocation Order in the matter of LS Industries Limited",
-    "General Remittance dated 09.10.2026 against Kapil Wadhawan (PAN: AAOPW6145L) [Defaulter] in the matter of Dewa",
-    "Notice of Demand dated October 08, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: ",
-    "Adjudication Order in the matter of VCK Share and Stock Broking Services Limited",
-    "Appeal No. 7082 of 2026 filed by Subhash Chander",
-    "News",
-    "Bank of India Multi Asset Allocation Fund(G)-Direct Plan",
-    "Vincent Soberano's AI-forward film \u2018Secret Apartment\u2019 wins Bali film fest",
-    "Groww Value Fund(G)-Direct Plan",
-    "Federal Bank Ltd is Rated Hold by MarketsMOJO",
-    "Happiest Minds among 3 stocks with bullish trend on tech charts: Geojit",
-    "Buy, Sell Or Hold: HDFC Bank, Vodafone Idea, Poonwalla Fincorp, Emcure Pharma"
-   ]
-  }
- },
- {
   "date": "2026-10-18",
   "fetched": 1340,
   "delivered_pool": 156,
@@ -2183,6 +2111,79 @@
     "Groww surpasses Zerodha as India's top broker for active F&O traders",
     "Groww overtakes Zerodha as largest broker by number of active F&O traders",
     "Groww Overtakes Zerodha: Becomes India's Largest Broker by Active F&O Traders"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "fetched": 2034,
+  "delivered_pool": 163,
+  "junk": 717,
+  "geo": 20,
+  "stale": 429,
+  "dup": 549,
+  "sections": {
+   "S1": 119,
+   "S2": 25,
+   "S3": 19
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 19,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 26,
+   "Watchlist (Google)": 886,
+   "BSE Financials": 0,
+   "Telegram": 42,
+   "Web Scraper": 180,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Release Order \u2013 Raja P [Defaulter] (PAN: BKDPR6611L) in the matter of Arvind Remedies Limited under Certificat",
+    "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+    "Petrol, Diesel prices today, December 2: No change was recorded in diesel prices compared to yesterday",
+    "Read today's Mint e-paper here",
+    "A philanthropist to the end, Buffett had given away more than $60 billion worth of stock and left plans for hi",
+    "Samay Raina and Raj Shamani are reportedly the top two highest paid creators in India, charging in the range o",
+    "#MintPremium | Tata Sons has approved its largest post-acquisition fund infusion into Air India",
+    "Bisleri International has sought a review from the Food Safety and Standards Authority of India (FSSAI) over c",
+    "The Hanno-TVS deal, involving projects worth an estimated \u20b9436 crore in Tamil Nadu and Karnataka, has come und",
+    "Delhi: Union Home Minister Amit Shah says, \"Ours is a secular country, and the framers of our Constitution rej",
+    "#MintMarkets | Indian benchmark equity indices ended sharply lower",
+    "Commercial LPG prices have increased by \u20b920 in Delhi, taking the cost of a 19-kg cylinder to \u20b92,840",
+    "#MintPremium | The Saudi cancellation could trim VA Tech Wabag\u2019s order backlog, but fresh order inflows, a foc",
+    "Greatness does not come about through accumulating great amounts of money, great amounts of publicity or great",
+    "Urgent message for WCR 2026 subscribers",
+    "\u201cKnow what you own, and know why you own it.\u201d - Peter Lynch One Up on Wall Street, 1989 Never invest simply be",
+    "Listing of further issues of securities",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Who is investor Mohnish Pabrai? Here\u2019s why he called his $650,100 Warren Buffett lunch the \u2018bargain of the cen",
+    "Warren Buffett\u2019s wealth creation lessons for Indian investors: Why patience, discipline and compounding matter"
+   ],
+   "junk": [
+    "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
+    "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+    "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
+    "Settlement Order in the matter of Varun Beverages Limited",
+    "Adjudication Order in the matter of Examination in Apoorva Leasing Finance and Investment Company Limited",
+    "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+    "Adjudication Order in the matter of Lyka Labs Limited",
+    "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+    "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+    "AU Small Financ Share Price, AU Small Financ Stock Price, AU Small Finance Bank Ltd",
+    "AU Small Finance Bank Share Price Target 2027",
+    "Understanding California AB 2321, Part 3: Cal/OSHA\u2019s BOI and What Employers Should Expect",
+    "Groww Share Price",
+    "Groww replaces Zerodha as the top F&O broker",
+    "Groww Overtakes Zerodha In F&O Market: A Closer Look",
+    "Buy, Sell Or Hold: Canara Bank, MTAR Technologies, Infosys, Varun Beverages, Maruti Suzuki",
+    "ESAF Small Finance Bank Upgraded to Strong Buy on Improved Technicals and Valuation",
+    "Edelweiss Greater China Equity Offshore Fund - Direct Plan - Growth",
+    "Fusion Finance Ltd is Rated Sell",
+    "ICICI Bank among 4 stocks showing White Marubozu Pattern"
    ]
   }
  }
