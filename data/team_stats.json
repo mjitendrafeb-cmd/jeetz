@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-18",
-  "fetched": 1340,
-  "delivered_pool": 156,
-  "junk": 279,
-  "geo": 36,
-  "stale": 370,
-  "dup": 323,
-  "sections": {
-   "S1": 137,
-   "S2": 9,
-   "S3": 10
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 24,
-   "Watchlist (Google)": 1080,
-   "BSE Financials": 0,
-   "Telegram": 54,
-   "Web Scraper": 192
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "Conversion/Switch of Government of India Securities",
-    "Ventura IPO note on Sahajanand medical technologies",
-    "Deven Choksey IPO Note on HD Fire Protect - The Hidden Firepower of Infrastructure | HD Fire Protect Ltd",
-    "Popular US photography company Getty Images is set to go private after filing for bankruptcy by the end of 202",
-    "Reliance Consumer Products has now launched Joyland flavoured milk in Tamil Nadu, priced at just \u20b920",
-    "McKinsey has removed senior partner Chris Bradley from his leadership roles after comments he made on LinkedIn",
-    "#MintPrimer | Since September 2025, the auto industry has posted double-digit growth in several months, driven",
-    "The Union Cabinet has approved a 78-day Productivity Linked Bonus worth \u20b92,009 crore for around 11.4 lakh rail",
-    "A CVoter Snap Poll finds that 53.6% of Indian households feel their financial condition has worsened over the ",
-    "Sunil Bharti Mittal says Bharti is ahead of Starlink in India's satellite approval queue",
-    "The food index, comprising food articles under primary articles and manufactured food products, rose to 8.66% ",
-    "Small, consistent actions compound into exceptional results.",
-    "India\u2019s Steel Demand to Grow 7.9% in 2026: worldsteel",
-    "Listing of further issues of securities",
-    "Can India find its own Starlink moment?",
-    "Developments in India\u2019s Balance of Payments for the Month of August 2026",
-    "Review of certain aspects of the Closing Auction Session, market timings and settlement methodology for deriva",
-    "Release Order dated October 15, 2026 for RC 8924 of 2025 issued against Yuvika Tradewing LLP (PAN - AABFY4620R",
-    "JKEJAC, JKTF Ganderbal delegation meets CM Omar Abdullah"
-   ],
-   "junk": [
-    "Release Order for RC No.3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Cosboard Industri",
-    "Confirmatory order in the matter of Rajesh Exports Limited",
-    "Completion of Recovery Certificate No. 3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Co",
-    "Notice of Demand dated October 14, 2026 issued against Jalaj Agrawal (PAN:AUDPA0226H) in the matter of market ",
-    "Exemption Order in the matter of Allcargo Logistics Limited",
-    "Prohibitory Order no. 1555 of 2026 in the matter of HBN Dairies & Allied Limited under Recovery Certificate No",
-    "Actor Sahiba Bali faces online abuse over post on 'worship Durga, punish women'",
-    "Fuel shortage triggers queues on resort island Bali",
-    "Canara Bank Q2 earnings: Net profit rises 8.4%; Net NPA ratio declines for 23rd quarter in a row",
-    "DCB Bank Ltd. Downgraded to Buy Amid Valuation Concerns Despite Strong Fundamentals",
-    "Happiest Minds among 3 stocks with bullish trend on tech charts: Geojit",
-    "Stock Market Remains Volatile; Sensex and Nifty Trade Nearly Flat Amid Selling in IT Stocks and HDFC Bank",
-    "Invesco India Multi Cap Fund - Direct Plan Portfolio",
-    "JioBlackRock Arbitrage Fund - Regular Plan Portfolio",
-    "JioBlackRock Nifty 50 Index Fund - Regular Plan Portfolio",
-    "Mahindra Finance Launches Shubh Utsav 2026 Festive Campaign",
-    "Piramal Finance Ltd. Share Price Today: Fundamental View",
-    "Asian Football Confederation (AFC): Group A: PFC Nasaf (UZB) 1-2 Al Wahda FC (UAE)",
-    "Asian Football Confederation (AFC): Group A: PFC Nasaf (UZB) v Al Wahda FC (UAE)",
-    "Al Nassr Club (KSA) vs PFC Neftchi (UZB) - Highlights"
-   ]
-  }
- },
- {
   "date": "2026-10-19",
   "fetched": 1625,
   "delivered_pool": 199,
@@ -2184,6 +2112,79 @@
     "Edelweiss Greater China Equity Offshore Fund - Direct Plan - Growth",
     "Fusion Finance Ltd is Rated Sell",
     "ICICI Bank among 4 stocks showing White Marubozu Pattern"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "fetched": 2253,
+  "delivered_pool": 226,
+  "junk": 686,
+  "geo": 16,
+  "stale": 132,
+  "dup": 916,
+  "sections": {
+   "S1": 167,
+   "S2": 32,
+   "S3": 27
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 19,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 32,
+   "Watchlist (Google)": 1378,
+   "BSE Financials": 20,
+   "Telegram": 92,
+   "Web Scraper": 176,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+    "Release Order \u2013 Raja P [Defaulter] (PAN: BKDPR6611L) in the matter of Arvind Remedies Limited under Certificat",
+    "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+    "Closing Auction Session (CAS): Meaning, Timings, Process",
+    "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+    "'Recovery has further room to play out, particularly in largecaps' - Business Standard",
+    "Warren Buffett followed an unconventional lifestyle, drinking five servings of Coca-Cola daily, eating McDonal",
+    "Young people across the world are taking to the streets amid growing concerns over unemployment and shrinking ",
+    "Jan Suraaj Party leader and Bankipur MLA Prashant Kishor made his maiden speech and raised his first questions",
+    "Warren Buffett\u2019s wealth creation lessons for Indian investors: Why patience, discipline and compounding matter",
+    "Warren Buffett recommended a 90/10 portfolio for ordinary investors who prefer low-cost index funds over picki",
+    "#MintMarkets | Indian equity benchmarks closed sharply lower on Wednesday",
+    "Gentle reminder to apply BB for Medi-assist",
+    "Greatness does not come about through accumulating great amounts of money, great amounts of publicity or great",
+    "In loving memory of Warren Buffett 1930 - 2026",
+    "Urgent message for WCR 2026 subscribers",
+    "Listing of further issues of securities",
+    "Warren Buffett, legendary investor and Oracle of Omaha, goes quiet",
+    "Remembering Warren Buffett and the elusive big India bet",
+    "Stocks in news: Jio Platforms, BSE, Paytm, NTPC, Meesho and Lenskart"
+   ],
+   "junk": [
+    "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
+    "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
+    "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+    "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
+    "Settlement Order in the matter of Varun Beverages Limited",
+    "Adjudication Order in the matter of Examination in Apoorva Leasing Finance and Investment Company Limited",
+    "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+    "Adjudication Order in the matter of Lyka Labs Limited",
+    "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+    "MSEDCL IPO: Electricity distributor files DRHP with SEBI for \u20b910,000 crore issue",
+    "HSBC says it\u2019s joining Axis Bank in India\u2019s Apple Pay club",
+    "Understanding California AB 2321, Part 3: Cal/OSHA\u2019s BOI And What Employers Should Expect",
+    "Groww Share Price",
+    "Buy, Sell Or Hold: Canara Bank, MTAR Technologies, Infosys, Varun Beverages, Maruti Suzuki",
+    "Equitas Small Finance Bank Ltd is Rated Buy",
+    "HDFC Bank Ltd. is Rated Hold by MarketsMOJO",
+    "South Indian Bank Ltd is Rated Buy by MarketsMOJO",
+    "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
+    "Stocks Under F&O Ban: Manappuram Finance, and Others",
+    "Manappuram Finance Share Price News After 2.17% Decline"
    ]
   }
  }
