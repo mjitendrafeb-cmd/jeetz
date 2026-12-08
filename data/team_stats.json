@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-19",
-  "fetched": 1625,
-  "delivered_pool": 199,
-  "junk": 313,
-  "geo": 26,
-  "stale": 35,
-  "dup": 769,
-  "sections": {
-   "S1": 166,
-   "S2": 16,
-   "S3": 17
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 30,
-   "Watchlist (Google)": 1541,
-   "BSE Financials": 20,
-   "Telegram": 109,
-   "Web Scraper": 214
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Developments in India\u2019s Balance of Payments for the Month of August 2026",
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "Conversion/Switch of Government of India Securities",
-    "Review of certain aspects of the Closing Auction Session, market timings and settlement methodology for deriva",
-    "Release Order dated October 15, 2026 for RC 8924 of 2025 issued against Yuvika Tradewing LLP (PAN - AABFY4620R",
-    "Half Yearly Results, Half yearly Earnings for Kewal Kiran Clothing",
-    "LIC reveals details of its 3 new plans: Check benefits of New Jeevan Dhara-II, Health Shield and New Cance",
-    "DB International Stock Brokers sets Oct 21 meeting for Q2 results, retail transfer",
-    "Rambus (RMBS) Puts AI Memory Narrative In Focus Following LPDDR6 PMIC Launch",
-    "Virtual Reality Rehabilitation Improves Early ARDS Recovery",
-    "Esophageal Balloon Catheters Move Closer to Personalized ARDS Ventilation",
-    "Ards pay penalty in Shield exit at hands of rivals",
-    "Hundreds hold protest over Bali fuel shortage",
-    "Nushrratt Bharuccha undergoes spine surgery after Bali accident, begins recovery at home",
-    "'They won, I lost': Sahiba Bali breaks down over relentless online hate, threats & trolling",
-    "AAP replaces Jalandhar Cantt constituency in-charge, names Deepak Bali ahead of Punjab polls",
-    "Video",
-    "ECI defers voter revision exercise for J&K",
-    "JKEJAC, JKTF Ganderbal delegation meets CM Omar Abdullah",
-    "KSLU Results 2026 Out @kslu.karnataka.gov.in, Check 80-20 Pattern Here"
-   ],
-   "junk": [
-    "Completion of RC No. 8924 of 2025 issued against Yuvika Tradewing LLP (PAN - AABFY4620R) in the matter of Cres",
-    "Prohibitory Order no. 1575/2026 issued against Venkatachari Suresh in the matter of Securekloud Technologies L",
-    "Prohibitory Order no. 1576/2026 issued against R S Ramani in the matter of Securekloud Technologies Ltd under ",
-    "Order in the matter of Capital Stroke Investment Services Pvt. Ltd.",
-    "Release of attachment on immovable property under RC No. 3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) i",
-    "Release Order for RC No.3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Cosboard Industri",
-    "Confirmatory order in the matter of Rajesh Exports Limited",
-    "Completion of Recovery Certificate No. 3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Co",
-    "Notice of Demand dated October 14, 2026 issued against Jalaj Agrawal (PAN:AUDPA0226H) in the matter of market ",
-    "Exemption Order in the matter of Allcargo Logistics Limited",
-    "Prohibitory Order no. 1555 of 2026 in the matter of HBN Dairies & Allied Limited under Recovery Certificate No",
-    "Why is market rising today? Sensex rallies over 900 pts, Nifty above 22,850. 4 major factors behind the su",
-    "Actor Sahiba Bali flags fake post claiming Tamannaah trolled her over Durga remarks",
-    "\ud83c\udf33 Beyond planting: Nuanu and Bali Tourism Board fund 12-month Batukaru reforestation project",
-    "Actor Sahiba Bali faces online abuse over post on 'worship Durga, punish women'",
-    "DCB Bank Ltd. Downgraded to Buy Amid Valuation Concerns Despite Strong Fundamentals",
-    "Buy Tata Consultancy Services; target of Rs 2530: Geojit Financial Services",
-    "Geojit recommends buy for Tata Consultancy Services \u20b92,530 target",
-    "L&T Finance - LIC Housing Finance among 4 F&O stocks with a sharp rise in futures open interest",
-    "Mahindra Finance Launches Shubh Utsav 2026 Festive Campaign"
-   ]
-  }
- },
- {
   "date": "2026-10-20",
   "fetched": 1636,
   "delivered_pool": 126,
@@ -2185,6 +2113,79 @@
     "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
     "Stocks Under F&O Ban: Manappuram Finance, and Others",
     "Manappuram Finance Share Price News After 2.17% Decline"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "fetched": 1177,
+  "delivered_pool": 99,
+  "junk": 490,
+  "geo": 13,
+  "stale": 298,
+  "dup": 126,
+  "sections": {
+   "S1": 64,
+   "S2": 19,
+   "S3": 16
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 9,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 25,
+   "Watchlist (Google)": 777,
+   "BSE Financials": 0,
+   "Telegram": 51,
+   "Web Scraper": 354,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
+    "Standing Liquidity Facility for Primary Dealers",
+    "Liquidity Adjustment Facility- Change in rates",
+    "Compliance with Hon\u2019ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors",
+    "Review of Framework related to exit offer in case of change in sponsor for REITs\u200b",
+    "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastr",
+    "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+    "Buyout programme covered employees in India, the US, the UK and Canada; fewer than 3,000 departures expected",
+    "The Canadian fried-chicken chain\u2019s India master franchise owner has invested \u20b920 crore so far and is seeking d",
+    "#MintPremium | A rare breed of hospitality businesses is rethinking the need for a permanent address and inste",
+    "#MintMarkets | Indian equity benchmarks opened in the green on Friday",
+    "BENGALURU NORTH CITY CORPORATION",
+    "Cyient Breaks Out of Cup-and-Handle & 200-Week EMA, Multi-Quarter Trend Reversal Confirmed",
+    "\u201cIf you search worldwide, you will find more bargains and possibly better bargains than in any single nation.\u201d",
+    "Listing of further issues of securities",
+    "Listing & Trading of Equity Shares pursuant to Bonus Issue of C K K Retail Mart Limited",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Three months, three consecutive #1 rankings, and millions of reasons to say thank you",
+    "Air India has changed its complimentary airport lounge access rules for Maharaja Club Gold and Platinum member",
+    "In Kerala, local gold traders\u2019 associations decide the daily rate"
+   ],
+   "junk": [
+    "Notice of Demand issued under RC No",
+    "Exemption Order in the matter of Centum Electronics Limited",
+    "Notice of Demand dated December 03, 2026 issued under RC No",
+    "Exemption Order in the matter of Kirloskar Industries Limited",
+    "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
+    "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+    "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+    "Exemption Order in the matter of Kirloskar Oil Engines Limited",
+    "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
+    "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
+    "5Paisa Capital Ltd Technical Momentum Shifts Amid Mixed Market Signals",
+    "5Paisa Capital Ltd Upgraded to Hold by MarketsMOJO Amid Mixed Financial and Technical Signals",
+    "5Paisa Capital Ltd Technical Momentum Shifts to Mildly Bullish Amid Mixed Market Returns",
+    "Bajaj Finance raises FD rates by up to 40 basis points, with senior citizens earning up to 8.15% on fresh depo",
+    "Bank of India Share Price Today Up 5%",
+    "Edelweiss Nifty 50 Index Fund - Regular Plan - Growth",
+    "Fusion Finance Ltd Downgraded to Sell Amid Technical Weakness and Long-Term Concerns",
+    "Invesco India Corporate Bond Fund - Regular Plan - Monthly IDCW Payout",
+    "Which offers up to 11.20% YTM: Laxmi India Finance or Marwadi Shares?",
+    "Stocks Under F&O Ban: Manappuram Finance, and Others"
    ]
   }
  }
