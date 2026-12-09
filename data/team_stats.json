@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-10-20",
-  "fetched": 1636,
-  "delivered_pool": 126,
-  "junk": 393,
-  "geo": 35,
-  "stale": 709,
-  "dup": 201,
-  "sections": {
-   "S1": 107,
-   "S2": 7,
-   "S3": 12
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 25,
-   "Watchlist (Google)": 945,
-   "BSE Financials": 0,
-   "Telegram": 66,
-   "Web Scraper": 925
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Developments in India\u2019s Balance of Payments for the Month of August 2026",
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "Conversion/Switch of Government of India Securities",
-    "Review of certain aspects of the Closing Auction Session, market timings and settlement methodology for deriva",
-    "Release Order dated October 15, 2026 for RC 8924 of 2025 issued against Yuvika Tradewing LLP (PAN - AABFY4620R",
-    "PL Capital sees 2% DOWNSIDE in Mangalore Refinery & Petrochemicals- Strong refining performance drive EBITDA b",
-    "PL Capital sees 10% DOWNSIDE in Tata Technologies- Growing deal velocity, but all positives are priced in",
-    "PL Capital sees 8% DOWNSIDE in BHEL- Strong Q2; execution pick up across segments",
-    "PL Capital sees 23% UPSIDE in Waaree Energies- Building an Integrated BESS & Inverter Platform",
-    "From November 1, 2026, telecom operators must introduce Calling Name Presentation (CNAP) across 4G and 5G netw",
-    "US President Donald Trump is weighing the use of the massive GBU-43/B Massive Ordnance Air Blast bomb, popular",
-    "Reliance Jio Infocomm Chairman Akash Ambani on Thursday said the telecom operator carries more than 60% of Ind",
-    "IAS Saurabh Katiyar will now also serve as the Secretary of the Maharashtra Public Service Commission (MPSC) a",
-    "Will The Jio Platforms IPO Live Up To Its Billing?",
-    "Small, consistent actions compound into exceptional results.",
-    "India\u2019s Steel Demand to Grow 7.9% in 2026: worldsteel",
-    "Listing of further issues of securities",
-    "Can India find its own Starlink moment?",
-    "Bharatiya Janata Party (BJP) veteran leader Lal Krishna Advani was admitted to Apollo Hospital late Friday eve",
-    "The iPhone 17 and 17 Pro share many features, but the Pro adds a dedicated telephoto camera with up to 8x opti"
-   ],
-   "junk": [
-    "Completion of RC No. 8924 of 2025 issued against Yuvika Tradewing LLP (PAN - AABFY4620R) in the matter of Cres",
-    "Prohibitory Order no. 1575/2026 issued against Venkatachari Suresh in the matter of Securekloud Technologies L",
-    "Prohibitory Order no. 1576/2026 issued against R S Ramani in the matter of Securekloud Technologies Ltd under ",
-    "Order in the matter of Capital Stroke Investment Services Pvt. Ltd.",
-    "Release of attachment on immovable property under RC No. 3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) i",
-    "Release Order for RC No.3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Cosboard Industri",
-    "Confirmatory order in the matter of Rajesh Exports Limited",
-    "Completion of Recovery Certificate No. 3965 of 2021-Ram Kishore Taparia (PAN \u2013 ABJPT1453C) in the matter of Co",
-    "Notice of Demand dated October 14, 2026 issued against Jalaj Agrawal (PAN:AUDPA0226H) in the matter of market ",
-    "Exemption Order in the matter of Allcargo Logistics Limited",
-    "Prohibitory Order no. 1555 of 2026 in the matter of HBN Dairies & Allied Limited under Recovery Certificate No",
-    "Why is market rising today? Sensex rallies over 900 pts, Nifty above 22,850. 4 major factors behind the su",
-    "Actor Sahiba Bali flags fake post claiming Tamannaah trolled her over Durga remarks",
-    "\ud83c\udf33 Beyond planting: Nuanu and Bali Tourism Board fund 12-month Batukaru reforestation project",
-    "Actor Sahiba Bali faces online abuse over post on 'worship Durga, punish women'",
-    "DCB Bank Ltd. Downgraded to Buy Amid Valuation Concerns Despite Strong Fundamentals",
-    "Fedbank Financial Services Share Price Today: Rs 159.70",
-    "Buy Tata Consultancy Services; target of Rs 2530: Geojit Financial Services",
-    "Geojit recommends buy for Tata Consultancy Services \u20b92,530 target",
-    "India Shelter Finance Corporation Ltd is Rated Sell"
-   ]
-  }
- },
- {
   "date": "2026-11-11",
   "fetched": 724,
   "delivered_pool": 196,
@@ -2186,6 +2114,79 @@
     "Invesco India Corporate Bond Fund - Regular Plan - Monthly IDCW Payout",
     "Which offers up to 11.20% YTM: Laxmi India Finance or Marwadi Shares?",
     "Stocks Under F&O Ban: Manappuram Finance, and Others"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "fetched": 1395,
+  "delivered_pool": 107,
+  "junk": 588,
+  "geo": 15,
+  "stale": 248,
+  "dup": 268,
+  "sections": {
+   "S1": 83,
+   "S2": 11,
+   "S3": 13
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 19,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 29,
+   "Watchlist (Google)": 1083,
+   "BSE Financials": 0,
+   "Telegram": 60,
+   "Web Scraper": 355,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Air India has changed its complimentary airport lounge access rules for Maharaja Club Gold and Platinum member",
+    "In Kerala, local gold traders\u2019 associations decide the daily rate",
+    "JSW Group has entered India's passenger vehicle market with its first own-brand SUV, the Combat plug-in hybrid",
+    "The journey of IAS officer Tukaram Mundhe, Commissioner of the Maharashtra Food and Drug Administration (FDA),",
+    "Three months, three consecutive #1 rankings, and millions of reasons to say thank you",
+    "Buyout programme covered employees in India, the US, the UK and Canada; fewer than 3,000 departures expected",
+    "The Canadian fried-chicken chain\u2019s India master franchise owner has invested \u20b920 crore so far and is seeking d",
+    "#MintPremium | A rare breed of hospitality businesses is rethinking the need for a permanent address and inste",
+    "BENGALURU NORTH CITY CORPORATION",
+    "Cyient Breaks Out of Cup-and-Handle & 200-Week EMA, Multi-Quarter Trend Reversal Confirmed",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Domestic airfares in India are surging during the year-end travel rush, with a Delhi-Kochi return ticket repor",
+    "Nearly 49.4 per cent of the 50 crore Ayushman cards generated so far have been issued to women, the government",
+    "SpiceJet reported a \u20b91,842.8 crore loss for FY26, reversing the previous year\u2019s profit, as revenue fell 12.3%",
+    "#WATCH | Delhi: Lok Sabha LoP and Congress MP Rahul Gandhi pays floral tributes to Dr B.R",
+    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
+    "Karnataka IT union seeks Fair Wage Bill, says corporate appeals won't work",
+    "Kolte Patil appoints Hrishikesh Parandekar as CEO to drive growth",
+    "Layoff Tracker: Heron, Ardelyx cut workforces as part of strategic business changes",
+    "<a href=\""
+   ],
+   "junk": [
+    "SEBI\u2019s new closing auction starts December 7: What it means for mutual fund investors",
+    "central registry of securitisation asset reconstruction and security interest of india",
+    "Bank Of Maharashtra, CSB Bank, Axis Bank, Jana SFB, And ESAF SFB Revise FD Rates, Seniors Can Get Up To 8.60%",
+    "Bank of India Share Price Today Up 5%",
+    "Bank Of Maharashtra Increases FD Rates By Up To 125 Bps After RBI Move",
+    "Canara Bank is Rated Hold by MarketsMOJO",
+    "Capital Trust Ltd is Rated Sell by MarketsMOJO",
+    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
+    "Edelweiss Silver ETF Fund of Fund - Regular Plan - Growth",
+    "Edelweiss Nifty 50 Index Fund - Regular Plan - Growth",
+    "Edelweiss Gilt Fund - Regular Plan - Annual IDCW Payout",
+    "Fusion Finance Ltd Downgraded to Sell Amid Technical Weakness and Long-Term Concerns",
+    "IREDA Share Price",
+    "Invesco India Flexi Cap Fund-Regular Plan - IDCW Payout",
+    "Invesco India Focused Fund Regular Plan IDCW Payout",
+    "Invesco India Corporate Bond Fund - Regular Plan - Monthly IDCW Payout",
+    "Yahoo! Finance Canada: Navi ELSS Tax Saver Nfty 50 Idx RgIDCW-P (0P0001QH70.BO)",
+    "PFC Option Chain: Live NSE Option Chain Data, OI & Price",
+    "PNB Gilts Ltd is Rated Strong Sell",
+    "SBFC Finance Ltd is Rated Hold by MarketsMOJO"
    ]
   }
  }
