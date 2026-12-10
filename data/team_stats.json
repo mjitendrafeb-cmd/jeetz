@@ -1,78 +1,6 @@
 [
  {
   "date": "2026-11-11",
-  "fetched": 724,
-  "delivered_pool": 196,
-  "junk": 252,
-  "geo": 8,
-  "stale": 0,
-  "dup": 177,
-  "sections": {
-   "S1": 158,
-   "S2": 25,
-   "S3": 13
-  },
-  "mails": 1,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 24,
-   "Watchlist (Google)": 787,
-   "BSE Financials": 0,
-   "Telegram": 25,
-   "Web Scraper": 1084
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Auction of Government of India Dated Security",
-    "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in ",
-    "BSE Honours Espero As Top Performer\u2013FI Segment",
-    "IMPRI Impact and Policy Research Institute: Credit Guarantee Scheme for Subordinate Debt (2020): Supporting St",
-    "B&A Ltd Yearly Results, Financial summary, B&A Ltd Yearly Earnings",
-    "KBRA sees U.S. RMBS issuance rising in 2027 as credit performance stays resilient",
-    "Neuromuscular Blocker Withdrawal Fails In 38 Percent Of ARDS Transition Patients",
-    "Edesa Biotech licenses ARDS drug to Kyorin for Japan market By Investing.com",
-    "Grants to revitalise vacant commercial premises in Ards and North Down",
-    "Late-Onset Neonatal ARDS Linked to Lower In-Hospital Mortality in Multicenter Study",
-    "Tidal Volume Predicts Mortality in Prolonged ARDS Extracorporeal Membrane Oxygenation Support",
-    "Our Estimate for Factoring RSA-2048 with Cat Qubits: Pushing the Frontier Between Size and Speed",
-    "ICC Board and Committee meetings commence in Bali",
-    "World Test Championship match-ups for 2027-2031 set to be proposed during ICC meet in Bali",
-    "From Greece To Bali: 7 Things To Keep In Mind Before Planning A Destination Wedding",
-    "A plan to save Bali\u2019s vanishing fireflies takes root in organic farming - news",
-    "Bali Pratipada and Gujarati New Year: The Story of King Bali\u2019s Return to Earth",
-    "Swiss tourist jailed in Bali for insulting Hindu holiday",
-    "Nivati Rocks: Maharashtra's hidden paradise with Bali-like views",
-    "Asia-Pacific women artists challenge generational boundaries in Bali exhibit"
-   ],
-   "junk": [
-    "Notice of attachment dated November 10, 2026 issued against Secunderabad Healthcare Limited under RC No.7734 o",
-    "Notice of attachment dated November 10, 2026 issued against Chennai Commodities under RC No.7470 of 2023 in th",
-    "Notice of attachment dated November 10, 2026 issued against First Futures and Stocks Private Limited under RC ",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Adjudication Order in the matter of trading activities of certain client of Inventure growth and Securities Li",
-    "Appeal No. 7145 of 2026 filed by Vikram Aggarwal",
-    "Appeal No. 7144 of 2026 filed by Dhanni Devi Panwar",
-    "Appeal No. 7143 of 2026 filed by Ashok kumar Saini",
-    "MakeMyTrip India Gets SEBI Approval For IPO, Could Raise Over $1 Bn",
-    "Upcoming IPO: Veritas Finance gets SEBI approval to launch public offer",
-    "AU Small Finance Bank offers up to 7.4% on FDs; senior citizens get 7.9%",
-    "The Technical Signals Behind (BFAM) That Institutions Follow",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart"
-   ]
-  }
- },
- {
-  "date": "2026-11-11",
   "fetched": 668,
   "delivered_pool": 150,
   "junk": 338,
@@ -2187,6 +2115,79 @@
     "PFC Option Chain: Live NSE Option Chain Data, OI & Price",
     "PNB Gilts Ltd is Rated Strong Sell",
     "SBFC Finance Ltd is Rated Hold by MarketsMOJO"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "fetched": 1248,
+  "delivered_pool": 81,
+  "junk": 647,
+  "geo": 17,
+  "stale": 202,
+  "dup": 128,
+  "sections": {
+   "S1": 57,
+   "S2": 16,
+   "S3": 8
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 19,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 26,
+   "Watchlist (Google)": 1082,
+   "BSE Financials": 0,
+   "Telegram": 60,
+   "Web Scraper": 366,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Domestic airfares in India are surging during the year-end travel rush, with a Delhi-Kochi return ticket repor",
+    "Nearly 49.4 per cent of the 50 crore Ayushman cards generated so far have been issued to women, the government",
+    "SpiceJet reported a \u20b91,842.8 crore loss for FY26, reversing the previous year\u2019s profit, as revenue fell 12.3%",
+    "#WATCH | Delhi: Lok Sabha LoP and Congress MP Rahul Gandhi pays floral tributes to Dr B.R",
+    "Air India has changed its complimentary airport lounge access rules for Maharaja Club Gold and Platinum member",
+    "In Kerala, local gold traders\u2019 associations decide the daily rate",
+    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Kolte Patil appoints Hrishikesh Parandekar as CEO to drive growth",
+    "Layoff Tracker: Heron, Ardelyx cut workforces as part of strategic business changes",
+    "<a href=\"",
+    "NIIF Reports Sustainability Progress In FY26 With 38% Capital Allocated To Green Transition Sectors",
+    "Mapping India\u2019s fintech key players halo",
+    "BFSI Leadership Round-up: Key appointments across banking, insurance and financial services",
+    "Castrol India Ltd Q1 FY27 Results Preview",
+    "Sagar Agarvwal Of Beams On Fintech Investment Trends, MSME Lending And Growth Opportunities In 2027",
+    "Read today's Mint e-paper here",
+    "JSW Group has entered India's passenger vehicle market with its first own-brand SUV, the Combat plug-in hybrid",
+    "The journey of IAS officer Tukaram Mundhe, Commissioner of the Maharashtra Food and Drug Administration (FDA),",
+    "Three months, three consecutive #1 rankings, and millions of reasons to say thank you"
+   ],
+   "junk": [
+    "central registry of securitisation asset reconstruction and security interest of india",
+    "Bank Of Maharashtra, CSB Bank, Axis Bank, Jana SFB, And ESAF SFB Revise FD Rates, Seniors Can Get Up To 8.60%",
+    "Bank Of Maharashtra Increases FD Rates By Up To 125 Bps After RBI Move",
+    "Groww Value Fund - Regular Plan - IDCW Payout",
+    "Canara Bank is Rated Hold by MarketsMOJO",
+    "Capital Small Finance Bank Ltd is Rated Hold",
+    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
+    "Edelweiss Ultra Short to Short Term Fund - Regular Plan - IDCW Payout",
+    "Indian Bank Sees Significant Open Interest Surge Amid Mixed Market Signals",
+    "Indian Overseas Bank Upgraded to Buy on Strong Fundamentals and Improved Technicals",
+    "IREDA Share Price",
+    "Invesco India Focused Fund Regular Plan Growth",
+    "Invesco India Flexi Cap Fund-Regular Plan - IDCW Payout",
+    "Invesco India Largecap Fund - Regular Plan - Growth",
+    "Ugro Capital Ltd is Rated Strong Sell",
+    "Punjab National Bank is Rated Buy by MarketsMOJO",
+    "REC Ltd is Rated Sell by MarketsMOJO",
+    "SBFC Finance Ltd is Rated Hold by MarketsMOJO",
+    "Shriram Finance Sees Significant Open Interest Surge Amid Mixed Market Signals",
+    "Trustedge Capital Ltd is Rated Strong Sell"
    ]
   }
  }
