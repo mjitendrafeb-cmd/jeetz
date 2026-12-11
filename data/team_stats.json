@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-11",
-  "fetched": 668,
-  "delivered_pool": 150,
-  "junk": 338,
-  "geo": 5,
-  "stale": 0,
-  "dup": 99,
-  "sections": {
-   "S1": 116,
-   "S2": 23,
-   "S3": 11
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 18,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 24,
-   "Watchlist (Google)": 725,
-   "BSE Financials": 0,
-   "Telegram": 25,
-   "Web Scraper": 1035,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Auction of Government of India Dated Security",
-    "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in ",
-    "BSE Honours Espero As Top Performer\u2013FI Segment",
-    "IMPRI Impact and Policy Research Institute: Credit Guarantee Scheme for Subordinate Debt (2020): Supporting St",
-    "B&A Ltd Yearly Results, Financial summary, B&A Ltd Yearly Earnings",
-    "KBRA sees U.S. RMBS issuance rising in 2027 as credit performance stays resilient",
-    "Our Estimate for Factoring RSA-2048 with Cat Qubits: Pushing the Frontier Between Size and Speed",
-    "Railway stocks RVNL, RailTel gain up to 7%; experts see valuation comfort",
-    "European upper middle market lending",
-    "Karnataka: KSRTC Hikes Luggage Charges, Adding To Passengers' Travel Costs",
-    "Karnataka clears Rs 6,826-crore industrial investment proposals, 131 outside Bengaluru",
-    "Karnataka school committee forum opposes private adoption of govt schools",
-    "Krupa Alva appears before CCB cybercrime police for questioning",
-    "ETMarkets Management Talk",
-    "Panasonic 49\" Android TV No Picture",
-    "Petrol and diesel prices today, November 10: Petrol and diesel prices remained largely steady across major cit",
-    "WCR 2026 Part 1 is published",
-    "Vellora Impact Net Profit Increases Nearly 3X",
-    "BigBloc Construction Ltd Revenue rise 31% Y-o-Y",
-    "Supreme Infrastructure (NSE:SUPREMEINF) Refinances NCDs at 12% Coupon"
-   ],
-   "junk": [
-    "Notice of attachment dated November 10, 2026 issued against Secunderabad Healthcare Limited under RC No.7734 o",
-    "Notice of attachment dated November 10, 2026 issued against Chennai Commodities under RC No.7470 of 2023 in th",
-    "Notice of attachment dated November 10, 2026 issued against First Futures and Stocks Private Limited under RC ",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Adjudication Order in the matter of trading activities of certain client of Inventure growth and Securities Li",
-    "Appeal No. 7145 of 2026 filed by Vikram Aggarwal",
-    "Appeal No. 7144 of 2026 filed by Dhanni Devi Panwar",
-    "Appeal No. 7143 of 2026 filed by Ashok kumar Saini",
-    "MakeMyTrip India Gets SEBI Approval For IPO, Could Raise Over $1 Bn",
-    "Upcoming IPO: Veritas Finance gets SEBI approval to launch public offer",
-    "Bank Stocks Rally! Nifty Bank hits 9-month high, nears 52-week high \u2013 Why are HDFC, BoB, ICICI, PNB & others r",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Nifty PSU Bank Index Performance: Bank of India, UCO Bank among 7 stocks rebound 15\u201356% from 1-yr lows - here\u2019"
-   ]
-  }
- },
- {
   "date": "2026-11-12",
   "fetched": 2338,
   "delivered_pool": 413,
@@ -2188,6 +2115,79 @@
     "SBFC Finance Ltd is Rated Hold by MarketsMOJO",
     "Shriram Finance Sees Significant Open Interest Surge Amid Mixed Market Signals",
     "Trustedge Capital Ltd is Rated Strong Sell"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "fetched": 1190,
+  "delivered_pool": 77,
+  "junk": 658,
+  "geo": 17,
+  "stale": 198,
+  "dup": 82,
+  "sections": {
+   "S1": 59,
+   "S2": 11,
+   "S3": 7
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 18,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 30,
+   "Watchlist (Google)": 1066,
+   "BSE Financials": 0,
+   "Telegram": 61,
+   "Web Scraper": 1136,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Standing Liquidity Facility for Primary Dealers",
+    "Liquidity Adjustment Facility- Change in rates",
+    "Compliance with Hon\u2019ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors",
+    "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+    "The journey of IAS officer Tukaram Mundhe, Commissioner of the Maharashtra Food and Drug Administration (FDA),",
+    "#WATCH | JSW Combat PHEV SUV: Plug-in hybrid explained | Booking at \u20b921,000; Price, variants, mileage, range",
+    "Mumbai\u2019s Leopold Cafe had its food safety licence suspended after an FDA inspection found hygiene and food-sto",
+    "The Cockroach Janta Party (CJP) has strongly criticised the Delimitation Bill, with co-convenors Ashutosh Rank",
+    "Benjamin Netanyahu's rival and former Israeli military chief, Gadi Eisenkot, has announced the formation of a ",
+    "\u201cThe stock market serves as a relocation center at which money is moved from the active to the patient.\u201d - War",
+    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
+    "Listing of further issues of securities",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
+    "#MintLongStory | Sudarshan Venu, Rishabnayan Bajaj and Anshuman Singhania are preparing to take the reins amid",
+    "Is Goa\u2019s property boom finally cracking",
+    "Four students from Masters' Union University received salary offers exceeding \u20b91 crore, while the graduating b",
+    "\u201cThe individual investor should act consistently as an investor and not as a speculator.\u201d - Benjamin Graham Fi",
+    "Is a Third World War Inevitable",
+    "JSW seeks up to $300 million for electric fleet business"
+   ],
+   "junk": [
+    "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alk",
+    "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulat",
+    "Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades",
+    "Certificate of Completion issued under RC No",
+    "Appeal No. 7172 of 2026 filed by Chander Mohan Mehra",
+    "Appeal No. 7173 of 2026 filed by Amit Jain",
+    "Appeal No. 7175 of 2026 filed by Narendran K",
+    "Appeal No. 7171 of 2026 filed by Varun Chikhale",
+    "Appeal No. 7174 of 2026 filed by Jyoti Purbey",
+    "Notice of Demand issued under RC No",
+    "Exemption Order in the matter of Centum Electronics Limited",
+    "Nomura sees funding cost relief for Indian banks from proposed bonds",
+    "Bank Of India Share Price today: fresh high and valuation",
+    "Bank Of India Share Price Today Near 52-Week High Event",
+    "Bank Of Maharashtra FD Rates: Super Senior Citizens To Get 7.60 Per Cent On 400-Day Deposits",
+    "Capital Small Finance Bank Ltd is Rated Hold",
+    "Capital Small Finance Bank Ltd Technical Momentum Shifts Amid Market Volatility",
+    "Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund - Regular Plan - Growth",
+    "Edelweiss Income Plus Arbitrage Omni Fund of Funds - Regular Plan - IDCW Payout",
+    "Edelweiss Equity Savings Fund-Regular Plan Monthly IDCW Payout"
    ]
   }
  }
