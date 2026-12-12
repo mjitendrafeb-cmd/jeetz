@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-12",
-  "fetched": 2338,
-  "delivered_pool": 413,
-  "junk": 1373,
-  "geo": 24,
-  "stale": 73,
-  "dup": 321,
-  "sections": {
-   "S1": 387,
-   "S2": 11,
-   "S3": 15
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 26,
-   "Watchlist (Google)": 834,
-   "BSE Financials": 0,
-   "Telegram": 28,
-   "Web Scraper": 1197,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Auction of Government of India Dated Security",
-    "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in ",
-    "BSE Honours Espero As Top Performer\u2013FI Segment",
-    "B&A Ltd Yearly Results, Financial summary, B&A Ltd Yearly Earnings",
-    "KBRA sees U.S. RMBS issuance rising in 2027 as credit performance stays resilient",
-    "Our Estimate for Factoring RSA-2048 with Cat Qubits: Pushing the Frontier Between Size and Speed",
-    "Crisil ESG Ratings & Analytics",
-    "Railway stocks RVNL, RailTel gain up to 7%; experts see valuation comfort",
-    "European upper middle market lending",
-    "PepsiCo Layoffs: Why Is Beverage Manufacturer Cutting 1,000 Jobs? Here's All You Need To Know",
-    "Karnataka school committee forum opposes private adoption of govt schools",
-    "Krupa Alva appears before CCB cybercrime police for questioning",
-    "Apollo Hospitals Navi Mumbai and NMOGS Conduct Simulation Workshop on Obstetric Emergencies",
-    "No flights to be moved from Mumbai airport to Navi Mumbai, says Devendra Fadnavis",
-    "Maharashtra govt opposes flight transfer to Navi Mumbai : Report",
-    "Fires break out at godowns in Bhiwandi and Navi Mumbai; no casualties reported in either incident",
-    "Chalet Hotels appoints Kiran Muniraj as general manager of Athiva Pulse Navi Mumbai, Autograph Collection",
-    "ETMarkets Management Talk",
-    "Panasonic 49\" Android TV No Picture",
-    "Petrol and diesel prices today, November 10: Petrol and diesel prices remained largely steady across major cit"
-   ],
-   "junk": [
-    "Notice of attachment dated November 10, 2026 issued against Secunderabad Healthcare Limited under RC No.7734 o",
-    "Notice of attachment dated November 10, 2026 issued against Chennai Commodities under RC No.7470 of 2023 in th",
-    "Notice of attachment dated November 10, 2026 issued against First Futures and Stocks Private Limited under RC ",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "SEBI order for compliance - Release Order dated November 06, 2026 issued under RC No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "SEBI Order for Compliance - Release Order for Recovery Certificate No",
-    "Adjudication Order in the matter of trading activities of certain client of Inventure growth and Securities Li",
-    "Appeal No. 7145 of 2026 filed by Vikram Aggarwal",
-    "Appeal No. 7144 of 2026 filed by Dhanni Devi Panwar",
-    "Appeal No. 7143 of 2026 filed by Ashok kumar Saini",
-    "MakeMyTrip India Gets SEBI Approval For IPO, Could Raise Over $1 Bn",
-    "Technical Analysis of Aditya Birla Sun Life BSE Total Market ETF Exchange Traded Fund Units (BSE:BIRLATOTAL)",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Alkem Laboratories, Bank of India, and 2 Other Nifty 500 Stocks Break Above 200-Day Exponential Moving Average"
-   ]
-  }
- },
- {
   "date": "2026-11-13",
   "fetched": 2891,
   "delivered_pool": 173,
@@ -2188,6 +2115,79 @@
     "Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund - Regular Plan - Growth",
     "Edelweiss Income Plus Arbitrage Omni Fund of Funds - Regular Plan - IDCW Payout",
     "Edelweiss Equity Savings Fund-Regular Plan Monthly IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "fetched": 1166,
+  "delivered_pool": 61,
+  "junk": 643,
+  "geo": 14,
+  "stale": 198,
+  "dup": 84,
+  "sections": {
+   "S1": 39,
+   "S2": 14,
+   "S3": 8
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 30,
+   "Watchlist (Google)": 1057,
+   "BSE Financials": 0,
+   "Telegram": 59,
+   "Web Scraper": 947,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
+    "Standing Liquidity Facility for Primary Dealers",
+    "Liquidity Adjustment Facility- Change in rates",
+    "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
+    "#MintLongStory | Sudarshan Venu, Rishabnayan Bajaj and Anshuman Singhania are preparing to take the reins amid",
+    "Is Goa\u2019s property boom finally cracking",
+    "Four students from Masters' Union University received salary offers exceeding \u20b91 crore, while the graduating b",
+    "\u201cThe individual investor should act consistently as an investor and not as a speculator.\u201d - Benjamin Graham Fi",
+    "Is a Third World War Inevitable",
+    "\u201cThe stock market serves as a relocation center at which money is moved from the active to the patient.\u201d - War",
+    "Listing of further issues of securities",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "#MintMarkets | Jay Thakkar recommended futures trades in Dr Reddy\u2019s, Infosys and UNO Minda, with Nifty support",
+    "Second Meeting of Payments Regulatory Board",
+    "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Y",
+    "Spotify is cutting 400 jobs, or 5% of its workforce, as it restructures amid AI-driven changes and piracy conc",
+    "Veteran diplomat Pavan Kapoor has been appointed India\u2019s next foreign secretary, succeeding Vikram Misri",
+    "Tamil Nadu is emerging as a key testing ground for India's FMCG giants, with companies such as HUL, Godrej and",
+    "The German automaker plans to cut around 15,000 jobs in the near term through severance and early-retirement p",
+    "According to the BS report, the EPFO is already pulling GST records through three APIs and has signed a pact w"
+   ],
+   "junk": [
+    "Completion of Recovery Certificate No",
+    "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alk",
+    "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulat",
+    "Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades",
+    "Certificate of Completion issued under RC No",
+    "Settlement Order in the matter of Trafiksol ITS Technologies Limited",
+    "Appeal No. 7172 of 2026 filed by Chander Mohan Mehra",
+    "Appeal No. 7173 of 2026 filed by Amit Jain",
+    "Appeal No. 7175 of 2026 filed by Narendran K",
+    "Appeal No. 7171 of 2026 filed by Varun Chikhale",
+    "Appeal No. 7174 of 2026 filed by Jyoti Purbey",
+    "Nomura sees funding cost relief for Indian banks from proposed bonds",
+    "Bank Of India Share Price today: fresh high and valuation",
+    "Bank Of Maharashtra FD Rates: Super Senior Citizens To Get 7.60 Per Cent On 400-Day Deposits",
+    "Cholamandalam Investment & Finance Sees Significant Open Interest Surge Amid Market Rebound",
+    "Cub Pack 325 wins Chairman's Award",
+    "MarketsMOJO Upgrades DCB Bank Ltd. to Buy on Strong Fundamentals and Bullish Technicals",
+    "Edelweiss Arbitrage Fund IDCW Payout",
+    "Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund - Regular Plan - Growth",
+    "Edelweiss Income Plus Arbitrage Omni Fund of Funds - Regular Plan - IDCW Payout"
    ]
   }
  }
