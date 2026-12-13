@@ -397,3 +397,37 @@ def test_build_email_shows_feed_error_banner_not_quiet_day():
     assert "not a quiet market day" in html
     assert "feed unavailable" in html  # KPI tile also distinguishes outage from a real zero
     assert "issuance feed" not in rep.build_email([], {}, [], [], today).lower()
+
+
+# ------------------------------------------------------- debt-list fallback
+def test_issues_from_debt_list_picks_latest_date_only():
+    recs = [
+        _dl_rec("OLD1", "OLD ISSUER LIMITED", datetime.date(2026, 12, 5), 8.0, 100, "AA"),
+        _dl_rec("NEW1", "NEW ISSUER LIMITED", datetime.date(2026, 12, 8), 7.5, 200, "AAA"),
+        _dl_rec("NEW2", "ANOTHER NEW LIMITED", datetime.date(2026, 12, 8), 9.0, 50, "BBB"),
+    ]
+    out = rep._issues_from_debt_list(recs)
+    assert {i["isin"] for i in out} == {"NEW1", "NEW2"}  # only the latest allotment date
+    assert all(i["allotment_date"] == datetime.date(2026, 12, 8) for i in out)
+    assert any(i["ratings"] == ["CRISIL LIMITED AAA"] for i in out)
+
+    assert rep._issues_from_debt_list([]) == []
+    assert rep._issues_from_debt_list(
+        [_dl_rec("X", "NO DATE LIMITED", None, 8.0, 100, "AA")]) == []
+
+
+def test_build_email_feed_error_with_fallback_shows_softer_banner():
+    today = datetime.date(2026, 12, 13)
+    fallback_issues = [{
+        "isin": "F1", "issuer": "FALLBACK FINANCE LIMITED", "issue_size_cr": 300.0,
+        "allotment_date": datetime.date(2026, 12, 8), "tenure_years": 3.0,
+        "coupon": 9.0, "ratings": ["CRISIL AAA"],
+    }]
+    html = rep.build_email(fallback_issues, {}, [], [], today,
+                           issues_feed_error="SSL: CERTIFICATE_VERIFY_FAILED",
+                           fallback_source="NSDL debt-instruments list, as on 08.12.2026")
+    assert "most recent issuances on record instead" in html
+    assert "NSDL debt-instruments list, as on 08.12.2026" in html
+    assert "LIVE FEED DOWN" in html           # header source label flips
+    assert "Fallback Finance" in html         # the substitute issue actually renders
+    assert "not a quiet market day" not in html  # softer banner, not the harsh empty-state one

@@ -503,6 +503,33 @@ def _debt_list_history(dl: dict, gsec, issuer_meta=None, gsec_hist=None) -> list
     return records
 
 
+def _issues_from_debt_list(dl_records: list[dict]) -> list[dict]:
+    """Fallback 'fresh issuances' for when NSDL's live "Recent Issues" feed
+    is down: the deals allotted on the single most recent date actually
+    present in the entire debt-instruments list (already fetched
+    successfully over a separate host -- nsdl.com, not
+    indiabondinfo.nsdl.com -- so it's unaffected by that feed's own
+    outage). That date typically lags a few days behind the live feed
+    (NSDL only refreshes the file periodically), but it's real
+    issuer/amount/coupon/rating data instead of an empty table."""
+    dates = sorted({r["allotment_date"] for r in dl_records or [] if r.get("allotment_date")},
+                   reverse=True)
+    if not dates:
+        return []
+    latest = dates[0]
+    return [{
+        "isin": r["isin"],
+        "issuer": r["issuer"],
+        "issue_size_cr": r.get("amount_cr") or 0,
+        "allotment_date": r["allotment_date"],
+        "maturity_date": r.get("redemption_date"),
+        "tenure_years": r.get("tenure_years"),
+        "coupon": r.get("coupon"),
+        "ratings": [f"{r.get('rating_agency') or ''} {r['rating']}".strip()]
+        if r.get("rating") else [],
+    } for r in dl_records if r.get("allotment_date") == latest]
+
+
 def _prev_issuance(i: dict, history) -> dict | None:
     """Most recent earlier issuance by the same issuer from the rolling history."""
     key = _norm(i.get("issuer") or "")
@@ -906,7 +933,8 @@ def _computed_commentary(issues, watchlist_hits, history, gsec) -> list[str]:
 
 def build_email(issues, fy_total, quarters, watchlist, today,
                 prev_total=None, gsec=None, history=None,
-                matrix_source=None, gsec_hist=None, issues_feed_error=None) -> str:
+                matrix_source=None, gsec_hist=None, issues_feed_error=None,
+                fallback_source=None) -> str:
     date_str = today.strftime("%d %B %Y")
     watchlist_hits = []
     all_issues = issues
@@ -974,6 +1002,8 @@ def build_email(issues, fy_total, quarters, watchlist, today,
         if len(allot_dates) > 1:
             allot_str = (" — ALLOTMENT " + _fmt_date(allot_dates[0]).upper()
                          + " TO " + _fmt_date(allot_dates[-1]).upper())
+    fresh_source_label = ("NSDL DEBT INSTRUMENTS LIST — LIVE FEED DOWN"
+                          if fallback_source else "NSDL INDIA BOND INFO")
 
     analysis_items = _computed_analysis(issues, fy_total, quarters, prev_total, gsec,
                                         gsec_hist=gsec_hist, history=history, today=today)
@@ -996,7 +1026,16 @@ def build_email(issues, fy_total, quarters, watchlist, today,
                    f"in today's batch: <b>{', '.join(sorted(set(watchlist_hits)))}</b></div>")
 
     feed_error_note = ""
-    if issues_feed_error:
+    if issues_feed_error and fallback_source:
+        feed_error_note = (
+            "<div style='margin-top:6px;padding:8px 10px;background:#fff6e0;"
+            "border-left:3px solid #c9860a;font-family:Arial,sans-serif;font-size:12px;"
+            "color:#6b4a06;'>&#9888; NSDL's live \"Recent Issues\" feed failed today "
+            f"({issues_feed_error[:160]}) — the table below shows the most recent "
+            f"issuances on record instead ({fallback_source}), which may be a few days "
+            "old rather than today's actual allotments. FY-to-date tables further down "
+            "are unaffected.</div>")
+    elif issues_feed_error:
         feed_error_note = (
             "<div style='margin-top:6px;padding:8px 10px;background:#fdecea;"
             "border-left:3px solid #b5281f;font-family:Arial,sans-serif;font-size:12px;"
@@ -1038,7 +1077,7 @@ No fresh issuances reported on NSDL India Bond Info for this run.</td></tr>"""
 
 <table width="100%" cellpadding="0" cellspacing="0">
 <tr><td style="padding:16px 20px 4px;">
-  <div style="font-size:13px;font-weight:700;color:#cc0000;border-bottom:2px solid #cc0000;padding-bottom:4px;">FRESH ISSUANCES{allot_str} (SOURCE: NSDL INDIA BOND INFO)</div>
+  <div style="font-size:13px;font-weight:700;color:#cc0000;border-bottom:2px solid #cc0000;padding-bottom:4px;">FRESH ISSUANCES{allot_str} (SOURCE: {fresh_source_label})</div>
   {feed_error_note}
   {wl_note}
 </td></tr>
@@ -1294,14 +1333,24 @@ def main() -> None:
             print(f"[nsdl_issuance] debt list: {len(dl_history)} records "
                   f"as on {dl.get('as_on')}")
 
+    issues_feed_error = data.get("issues_feed_error")
+    fallback_source = None
+    if issues_feed_error and not issues and dl and dl.get("records"):
+        fallback_issues = _issues_from_debt_list(dl["records"])
+        if fallback_issues:
+            issues = fallback_issues
+            fallback_source = f"NSDL debt-instruments list, as on {dl.get('as_on') or 'latest'}"
+            print(f"[nsdl_issuance] issues feed down -- substituting {len(issues)} deals "
+                  f"from the debt-instruments list ({fallback_source})")
+
     if debug:
         _debug_print_analysis(history, gsec, gsec_hist, today)
 
-    issues_feed_error = data.get("issues_feed_error")
     html = build_email(issues, data["fy_total"], data["quarters"], watchlist, today,
                        prev_total=data.get("prev_total"), gsec=gsec,
                        history=history, matrix_source=matrix_source,
-                       gsec_hist=gsec_hist, issues_feed_error=issues_feed_error)
+                       gsec_hist=gsec_hist, issues_feed_error=issues_feed_error,
+                       fallback_source=fallback_source)
     xlsx = _build_xlsx(history, today)
     _archive_report(html, xlsx, today)
     attachment = None
