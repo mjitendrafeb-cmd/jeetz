@@ -102,6 +102,20 @@ _BANDS = ["AAA", "AA band (AA+/AA/AA-)", "A band (A+/A/A-)", "BBB band",
           "Below investment grade", "Short-term (A1+/A1/...)",
           "Not rated / available"]
 
+# Row-shading colour per rating band for the cost matrix/trend tables --
+# green (cheapest) through red (costliest), so a reader spots the expensive
+# cohorts without reading every number. Short-term isn't on the same
+# credit-risk ladder as the long-term bands, so it gets a neutral colour
+# instead of a slot on the green-to-red scale.
+_BAND_SHADE = {
+    _BANDS[0]: "#e6f4ea",
+    _BANDS[1]: "#fff8d9",
+    _BANDS[2]: "#ffe8cc",
+    _BANDS[3]: "#ffd9b3",
+    _BANDS[4]: "#ffd3d3",
+    _BANDS[5]: "#e8eaf6",
+}
+
 
 def _rating_band(i: dict) -> str:
     tokens = []
@@ -529,13 +543,14 @@ def _cohort_matrix_html(records, source_note=None) -> str:
     header = "".join(f'<th style="padding:7px 10px;">{s}</th>' for s in used_segments)
     rows_html = ""
     for band in used_bands:
+        shade = _BAND_SHADE.get(band, "#ffffff")
         row = (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
                f'font-weight:700;">{band.split(" (")[0]}</td>')
         for seg in used_segments:
             g = cells.get((band, seg))
             if not g:
-                row += ('<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                        'text-align:center;color:#bbb;">—</td>')
+                row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                        f'border-bottom:1px solid #eee;text-align:center;color:#999;">—</td>')
                 continue
             amt = sum(x["amount_cr"] for x in g)
             wac = sum(x["coupon"] * x["amount_cr"] for x in g) / amt
@@ -544,8 +559,8 @@ def _cohort_matrix_html(records, source_note=None) -> str:
             if sps:
                 wsp = sum(s * w for s, w in sps) / sum(w for _, w in sps)
                 sp_txt = f"<br><span style='color:#888;font-size:10.5px;'>{wsp:+.0f} bps vs G-sec</span>"
-            row += (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                    f'text-align:center;"><b>{wac:.2f}%</b>{sp_txt}'
+            row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                    f'border-bottom:1px solid #eee;text-align:center;"><b>{wac:.2f}%</b>{sp_txt}'
                     f"<br><span style='color:#888;font-size:10.5px;'>₹{_fmt_cr(amt)} cr · "
                     f"{len(g)} deal{'s' if len(g) > 1 else ''}</span></td>")
         rows_html += f"<tr>{row}</tr>"
@@ -555,7 +570,8 @@ def _cohort_matrix_html(records, source_note=None) -> str:
   <div style="font-size:13px;font-weight:700;color:#cc0000;border-bottom:2px solid #cc0000;padding-bottom:4px;">WHO BORROWS AT WHAT RATE — SINCE {_fy_start().strftime('%b %Y').upper()}</div>
   <div style="margin-top:5px;font-family:Arial,sans-serif;font-size:11.5px;color:#666;">
   Value-weighted avg coupon by rating band × issuer segment since {_fy_start().strftime('%d-%b-%Y')},
-  with spread over tenor-matched G-sec ({len(window)} rated deals tracked{'; ' + source_note if source_note else ''}).</div>
+  with spread over tenor-matched G-sec ({len(window)} rated deals tracked{'; ' + source_note if source_note else ''}).
+  Shading runs green (cheapest) to red (costliest) by rating band.</div>
 </td></tr>
 <tr><td style="padding:8px 20px;">
 <table width="100%" cellpadding="0" cellspacing="0" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;border:1px solid #e5e5e5;">
@@ -636,6 +652,7 @@ def _spread_trend_html(records, today=None) -> str:
             grp = [r for r in window if r["band"] == band and r["segment"] == seg]
             if not grp:
                 continue
+            shade = _BAND_SHADE.get(band, "#ffffff")
             row = (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
                    f'font-weight:700;white-space:nowrap;">{band.split(" (")[0]}</td>')
             prev_sp = None
@@ -643,8 +660,8 @@ def _spread_trend_html(records, today=None) -> str:
                 g = [r for r in by_q[qk]
                      if r["band"] == band and r["segment"] == seg]
                 if not g:
-                    row += ('<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                            'text-align:center;color:#bbb;">—</td>')
+                    row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                            f'border-bottom:1px solid #eee;text-align:center;color:#999;">—</td>')
                     continue
                 w = sum(x["amount_cr"] for x in g)
                 sp = sum(x["spread_bps"] * x["amount_cr"] for x in g) / w
@@ -654,8 +671,8 @@ def _spread_trend_html(records, today=None) -> str:
                     arrow = (f" <span style='color:{'#b30000' if up else '#1a6b1a'};"
                              f"font-size:10px;'>{'▲' if up else '▼'}{abs(sp - prev_sp):.0f}</span>")
                 prev_sp = sp
-                row += (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                        f'text-align:center;"><b>{sp:+.0f}</b>{arrow}'
+                row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                        f'border-bottom:1px solid #eee;text-align:center;"><b>{sp:+.0f}</b>{arrow}'
                         f"<br><span style='color:#888;font-size:10.5px;'>"
                         f"{len(g)} deal{'s' if len(g) > 1 else ''}</span></td>")
             seg_rows += f"<tr>{row}</tr>"
@@ -673,7 +690,8 @@ def _spread_trend_html(records, today=None) -> str:
   Value-weighted avg spread of rated deals over tenor-matched G-sec, last 5 quarters plus the
   current quarter-to-date, per rating band × issuer segment cohort. ▲/▼ = change vs prior quarter.
   Spreads use the stored G-sec curve nearest each deal's date where available (snapshots
-  accumulate daily), else the current curve.</div>
+  accumulate daily), else the current curve. Shading runs green (cheapest) to red (costliest)
+  by rating band.</div>
 </td></tr>
 <tr><td style="padding:8px 20px;">
 <table width="100%" cellpadding="0" cellspacing="0" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;border:1px solid #e5e5e5;">
@@ -703,6 +721,7 @@ def _coupon_trend_html(records, today=None) -> str:
             grp = [r for r in window if r["band"] == band and r["segment"] == seg]
             if not grp:
                 continue
+            shade = _BAND_SHADE.get(band, "#ffffff")
             row = (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
                    f'font-weight:700;white-space:nowrap;">{band.split(" (")[0]}</td>')
             prev_c = None
@@ -710,8 +729,8 @@ def _coupon_trend_html(records, today=None) -> str:
                 g = [r for r in by_q[qk]
                      if r["band"] == band and r["segment"] == seg]
                 if not g:
-                    row += ('<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                            'text-align:center;color:#bbb;">—</td>')
+                    row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                            f'border-bottom:1px solid #eee;text-align:center;color:#999;">—</td>')
                     continue
                 w = sum(x["amount_cr"] for x in g)
                 c = sum(x["coupon"] * x["amount_cr"] for x in g) / w
@@ -721,8 +740,8 @@ def _coupon_trend_html(records, today=None) -> str:
                     arrow = (f" <span style='color:{'#b30000' if up else '#1a6b1a'};"
                              f"font-size:10px;'>{'▲' if up else '▼'}{abs(c - prev_c):.2f}</span>")
                 prev_c = c
-                row += (f'<td style="padding:7px 10px;border-bottom:1px solid #eee;'
-                        f'text-align:center;"><b>{c:.2f}%</b>{arrow}'
+                row += (f'<td bgcolor="{shade}" style="background:{shade};padding:7px 10px;'
+                        f'border-bottom:1px solid #eee;text-align:center;"><b>{c:.2f}%</b>{arrow}'
                         f"<br><span style='color:#888;font-size:10.5px;'>"
                         f"{len(g)} deal{'s' if len(g) > 1 else ''} · ₹{_fmt_cr(w)}cr</span></td>")
             seg_rows += f"<tr>{row}</tr>"
@@ -738,13 +757,66 @@ def _coupon_trend_html(records, today=None) -> str:
   <div style="font-size:13px;font-weight:700;color:#cc0000;border-bottom:2px solid #cc0000;padding-bottom:4px;">COUPON RATE TREND — QUARTERLY (%)</div>
   <div style="margin-top:5px;font-family:Arial,sans-serif;font-size:11.5px;color:#666;">
   Value-weighted avg coupon of rated deals, last 5 quarters plus the current quarter-to-date,
-  per rating band × issuer segment cohort. ▲/▼ = change vs prior quarter (≥5bps).</div>
+  per rating band × issuer segment cohort. ▲/▼ = change vs prior quarter (≥5bps).
+  Shading runs green (cheapest) to red (costliest) by rating band.</div>
 </td></tr>
 <tr><td style="padding:8px 20px;">
 <table width="100%" cellpadding="0" cellspacing="0" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;border:1px solid #e5e5e5;">
 <tr style="background:#1a1a1a;color:#fff;"><th style="padding:7px 10px;text-align:left;">Rating band</th>{header}</tr>
 {rows_html}
 </table>
+</td></tr>"""
+
+
+def _kpi_strip_html(all_issues, history, gsec, today) -> str:
+    """Four at-a-glance tiles -- today's volume, FY-to-date volume, AAA
+    weighted-avg coupon and the 10Y G-sec yield -- so the headline numbers
+    are visible before reading any table below."""
+    today_amt = sum(i["issue_size_cr"] for i in all_issues)
+    today_n = len(all_issues)
+
+    cutoff = _fy_start(today).isoformat()
+    fy_window = [r for r in history or []
+                 if cutoff <= r["allotment_date"] <= today.isoformat()
+                 and r.get("coupon") and r.get("amount_cr") and r["band"] != _BANDS[6]]
+    fy_amt = sum(r["amount_cr"] for r in fy_window)
+    fy_n = len(fy_window)
+    fy_label = f"FY{str(_fy_start(today).year + 1)[-2:]}"
+
+    aaa = [r for r in fy_window if r["band"] == _BANDS[0]]
+    aaa_wac = (sum(r["coupon"] * r["amount_cr"] for r in aaa) / sum(r["amount_cr"] for r in aaa)
+               if aaa else None)
+
+    curve = (gsec or {}).get("curve") or {}
+    g10 = curve.get(10)
+    curve_sub = ""
+    if curve:
+        lo, hi = min(curve), max(curve)
+        curve_sub = f"curve {lo}Y {curve[lo]:.2f}% · {hi}Y {curve[hi]:.2f}%"
+
+    def tile(label, value, sub, color="#ffffff", border=True):
+        b = "border-right:1px solid #35373d;" if border else ""
+        return (f'<td width="25%" align="center" style="padding:5px 6px;{b}">'
+                f'<div style="font-size:9.5px;letter-spacing:0.6px;color:#8d9099;'
+                f'text-transform:uppercase;">{label}</div>'
+                f'<div style="font-size:19px;font-weight:700;color:{color};'
+                f'font-variant-numeric:tabular-nums;margin-top:3px;">{value}</div>'
+                f'<div style="font-size:10px;color:#8d9099;">{sub}</div></td>')
+
+    cells = (
+        tile("Today's volume", f"₹{_fmt_cr(today_amt)} cr",
+             f"{today_n} deal{'s' if today_n != 1 else ''}") +
+        tile(f"{fy_label} volume (YTD)", f"₹{_fmt_cr(fy_amt)} cr" if fy_amt else "—",
+             f"{fy_n} deal{'s' if fy_n != 1 else ''}") +
+        tile("AAA wtd. avg coupon", f"{aaa_wac:.2f}%" if aaa_wac is not None else "—",
+             f"{len(aaa)} deal{'s' if len(aaa) != 1 else ''}" if aaa else "no AAA deals yet",
+             color="#8fd19e" if aaa_wac is not None else "#ffffff") +
+        tile("10Y G-sec", f"{g10:.2f}%" if g10 is not None else "—", curve_sub, border=False)
+    )
+
+    return f"""
+<tr><td bgcolor="#1f2127" style="background:#1f2127;padding:12px 16px;">
+<table width="100%" cellpadding="0" cellspacing="0"><tr>{cells}</tr></table>
 </td></tr>"""
 
 
@@ -836,6 +908,7 @@ def build_email(issues, fy_total, quarters, watchlist, today,
                 matrix_source=None, gsec_hist=None) -> str:
     date_str = today.strftime("%d %B %Y")
     watchlist_hits = []
+    all_issues = issues
     unrated = [i for i in issues if _rating_band(i) == _BANDS[-1]]
     issues = [i for i in issues if _rating_band(i) != _BANDS[-1]]
     banded: dict[str, list] = {}
@@ -943,6 +1016,9 @@ No fresh issuances reported on NSDL India Bond Info for this run.</td></tr>"""
   <div style="font-size:24px;font-weight:700;color:#ffffff;letter-spacing:1px;">NSDL NEW DEBT ISSUANCES</div>
   <div style="font-size:12px;color:#cccccc;padding-top:4px;">Primary market — who borrowed, how much, at what rate &nbsp;·&nbsp; {date_str}</div>
 </td></tr>
+</table>
+
+<table width="100%" cellpadding="0" cellspacing="0">{_kpi_strip_html(all_issues, history, gsec, today)}
 </table>
 
 <table width="100%" cellpadding="0" cellspacing="0">

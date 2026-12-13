@@ -316,3 +316,43 @@ def test_archive_report_only_on_quarter_end(tmp_path, monkeypatch):
         assert f.read() == "<html>quarter-end</html>"
     with open(os.path.join(tmp_path, "FY2027_Q2.xlsx"), "rb") as f:
         assert f.read() == b"xlsx-bytes"
+
+
+# -------------------------------------------------------------- KPI strip
+def test_kpi_strip_html():
+    today = datetime.date(2026, 9, 3)
+    gsec = {"curve": {1: 5.5, 10: 6.97}, "source": "test"}
+    all_issues = [{"issue_size_cr": 300.0, "isin": "X1"}, {"issue_size_cr": 50.0, "isin": "X2"}]
+    hist = [
+        {"allotment_date": "2026-05-05", "coupon": 7.40, "amount_cr": 250,
+         "band": rep._BANDS[0], "isin": "H1"},
+        {"allotment_date": "2026-08-05", "coupon": 7.60, "amount_cr": 100,
+         "band": rep._BANDS[0], "isin": "H2"},
+        {"allotment_date": "2026-06-05", "coupon": 9.00, "amount_cr": 50,
+         "band": rep._BANDS[1], "isin": "H3"},
+    ]
+    html = rep._kpi_strip_html(all_issues, hist, gsec, today)
+    assert "₹350 cr" in html and "2 deals" in html     # today's volume: 300+50, 2 deals
+    assert "₹400 cr" in html and "3 deals" in html     # FY-to-date: 250+100+50, 3 deals
+    assert "7.46%" in html                              # AAA wac = (7.40*250+7.60*100)/350
+    assert "6.97%" in html                              # 10Y g-sec
+
+    # no AAA deals in the window -> graceful fallback, not a crash
+    html_no_aaa = rep._kpi_strip_html(all_issues, hist[2:], gsec, today)
+    assert "no AAA deals yet" in html_no_aaa
+
+
+# -------------------------------------------------------------- heat shading
+def test_band_shade_in_matrix_and_trend_tables():
+    gsec = {"curve": {5: 6.5}, "source": "test"}
+    today = datetime.date(2026, 9, 3)
+    recs = [
+        _dl_rec("N1", "ALPHA FINANCE LIMITED", datetime.date(2026, 2, 5), 8.70, 100, "AA"),
+        _dl_rec("N2", "ALPHA FINANCE LIMITED", datetime.date(2026, 5, 5), 8.50, 100, "AA"),
+        _dl_rec("N3", "ALPHA FINANCE LIMITED", datetime.date(2026, 8, 5), 8.00, 100, "AA"),
+    ]
+    hist = rep._debt_list_history({"records": recs}, gsec)
+    aa_shade = rep._BAND_SHADE[rep._BANDS[1]]
+    assert aa_shade in rep._cohort_matrix_html(hist)
+    assert aa_shade in rep._coupon_trend_html(hist, today=today)
+    assert aa_shade in rep._spread_trend_html(hist, today=today)
