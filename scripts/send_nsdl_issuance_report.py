@@ -768,7 +768,7 @@ def _coupon_trend_html(records, today=None) -> str:
 </td></tr>"""
 
 
-def _kpi_strip_html(all_issues, history, gsec, today) -> str:
+def _kpi_strip_html(all_issues, history, gsec, today, issues_feed_error=None) -> str:
     """Four at-a-glance tiles -- today's volume, FY-to-date volume, AAA
     weighted-avg coupon and the 10Y G-sec yield -- so the headline numbers
     are visible before reading any table below."""
@@ -804,8 +804,9 @@ def _kpi_strip_html(all_issues, history, gsec, today) -> str:
                 f'<div style="font-size:10px;color:#8d9099;">{sub}</div></td>')
 
     cells = (
-        tile("Today's volume", f"₹{_fmt_cr(today_amt)} cr",
-             f"{today_n} deal{'s' if today_n != 1 else ''}") +
+        (tile("Today's volume", "—", "feed unavailable", color="#e2574a") if issues_feed_error else
+         tile("Today's volume", f"₹{_fmt_cr(today_amt)} cr",
+              f"{today_n} deal{'s' if today_n != 1 else ''}")) +
         tile(f"{fy_label} volume (YTD)", f"₹{_fmt_cr(fy_amt)} cr" if fy_amt else "—",
              f"{fy_n} deal{'s' if fy_n != 1 else ''}") +
         tile("AAA wtd. avg coupon", f"{aaa_wac:.2f}%" if aaa_wac is not None else "—",
@@ -905,7 +906,7 @@ def _computed_commentary(issues, watchlist_hits, history, gsec) -> list[str]:
 
 def build_email(issues, fy_total, quarters, watchlist, today,
                 prev_total=None, gsec=None, history=None,
-                matrix_source=None, gsec_hist=None) -> str:
+                matrix_source=None, gsec_hist=None, issues_feed_error=None) -> str:
     date_str = today.strftime("%d %B %Y")
     watchlist_hits = []
     all_issues = issues
@@ -994,9 +995,23 @@ def build_email(issues, fy_total, quarters, watchlist, today,
         wl_note = (f"<div style='margin-top:6px;font-size:12px;color:#8a6d00;'>⭐ Watchlist issuer(s) "
                    f"in today's batch: <b>{', '.join(sorted(set(watchlist_hits)))}</b></div>")
 
+    feed_error_note = ""
+    if issues_feed_error:
+        feed_error_note = (
+            "<div style='margin-top:6px;padding:8px 10px;background:#fdecea;"
+            "border-left:3px solid #b5281f;font-family:Arial,sans-serif;font-size:12px;"
+            "color:#7a241d;'>&#9888; NSDL's live \"Recent Issues\" feed failed today "
+            f"({issues_feed_error[:160]}) — the table below cannot show today's fresh "
+            "issuances. FY-to-date tables further down are unaffected (sourced "
+            "separately from NSDL's detailed debt-instruments file).</div>")
+
     empty_html = ""
     if not issues:
-        empty_html = """<tr><td colspan="6" style="padding:20px;text-align:center;color:#666;font-size:13px;">
+        if issues_feed_error:
+            empty_html = """<tr><td colspan="6" style="padding:20px;text-align:center;color:#b5281f;font-size:13px;">
+Today's fresh-issuance list is unavailable — see the feed-error notice above, not a quiet market day.</td></tr>"""
+        else:
+            empty_html = """<tr><td colspan="6" style="padding:20px;text-align:center;color:#666;font-size:13px;">
 No fresh issuances reported on NSDL India Bond Info for this run.</td></tr>"""
     excluded_note = ""
     if unrated:
@@ -1018,12 +1033,13 @@ No fresh issuances reported on NSDL India Bond Info for this run.</td></tr>"""
 </td></tr>
 </table>
 
-<table width="100%" cellpadding="0" cellspacing="0">{_kpi_strip_html(all_issues, history, gsec, today)}
+<table width="100%" cellpadding="0" cellspacing="0">{_kpi_strip_html(all_issues, history, gsec, today, issues_feed_error=issues_feed_error)}
 </table>
 
 <table width="100%" cellpadding="0" cellspacing="0">
 <tr><td style="padding:16px 20px 4px;">
   <div style="font-size:13px;font-weight:700;color:#cc0000;border-bottom:2px solid #cc0000;padding-bottom:4px;">FRESH ISSUANCES{allot_str} (SOURCE: NSDL INDIA BOND INFO)</div>
+  {feed_error_note}
   {wl_note}
 </td></tr>
 <tr><td style="padding:8px 20px;">
@@ -1209,7 +1225,17 @@ def main() -> None:
     today = datetime.date.today()
 
     print("[nsdl_issuance] Fetching NSDL new issuance data...")
-    data = fetch_new_issuances(debug=debug)
+    try:
+        data = fetch_new_issuances(debug=debug)
+    except Exception as exc:
+        # fetch_new_issuances() already isolates its one unguarded call
+        # (newbondissues) behind try/except internally -- this is a backstop
+        # for anything unexpected slipping past that, so one feed outage
+        # still can't silently blank out the whole report (as happened for
+        # 10 days straight when this wasn't here: no email went out at all).
+        print(f"[nsdl_issuance] fetch_new_issuances failed entirely: {exc}")
+        data = {"issues": [], "fy_total": {}, "prev_total": {}, "quarters": [],
+                "gsec": None, "issues_feed_error": str(exc)}
     issues = data["issues"]
     print(f"[nsdl_issuance] {len(issues)} issuances fetched")
     for i in issues:
@@ -1271,10 +1297,11 @@ def main() -> None:
     if debug:
         _debug_print_analysis(history, gsec, gsec_hist, today)
 
+    issues_feed_error = data.get("issues_feed_error")
     html = build_email(issues, data["fy_total"], data["quarters"], watchlist, today,
                        prev_total=data.get("prev_total"), gsec=gsec,
                        history=history, matrix_source=matrix_source,
-                       gsec_hist=gsec_hist)
+                       gsec_hist=gsec_hist, issues_feed_error=issues_feed_error)
     xlsx = _build_xlsx(history, today)
     _archive_report(html, xlsx, today)
     attachment = None
@@ -1282,7 +1309,9 @@ def main() -> None:
         fy = _fy_start().year + 1
         attachment = (xlsx, f"nsdl_issuances_FY{str(fy)[-2:]}_{today.isoformat()}.xlsx")
     subject = f"NSDL New Debt Issuances — {today.strftime('%d %b %Y')}"
-    if not issues:
+    if issues_feed_error:
+        subject += " (issuance feed unavailable)"
+    elif not issues:
         subject += " (no fresh issues)"
     send_email(subject, html, gmail_user, gmail_password, attachment=attachment)
 

@@ -188,16 +188,30 @@ def _isin_details(session, prefix, isin, debug=False):
 
 
 def fetch_new_issuances(debug: bool = False) -> dict:
-    """Return {"issues": [...], "fy_total": {...}, "quarters": [...]}.
+    """Return {"issues": [...], "fy_total": {...}, "quarters": [...],
+    "issues_feed_error": str | None}.
 
     Each issue: {isin, issuer, issue_size_cr, allotment_date, maturity_date,
                  tenure_years, coupon, ratings, instrument, frequency}
+
+    The "newbondissues" fetch is the one call in here without its own
+    try/except (everything below it already degrades gracefully) -- if
+    NSDL's "Recent Issues" endpoint itself is down (seen live: a sustained
+    TLS cert error from their server), that must not take out fy_total,
+    the quarterly dashboard or the G-sec curve too, since those come from
+    other calls/hosts and the daily report can still go out with them.
     """
     session = _session()
     prefix = _api_prefix(session)
     print(f"[nsdl_issuance] API prefix: {prefix}")
 
-    raw = _get_json(session, f"{prefix}/public/bdsinfo/newbondissues")
+    issues_feed_error = None
+    try:
+        raw = _get_json(session, f"{prefix}/public/bdsinfo/newbondissues")
+    except Exception as exc:
+        print(f"[nsdl_issuance] newbondissues feed failed: {exc}")
+        issues_feed_error = str(exc)
+        raw = []
     issues = []
     seen_isins = set()
     for rec in raw or []:
@@ -296,7 +310,8 @@ def fetch_new_issuances(debug: bool = False) -> dict:
     issues.sort(key=lambda x: (x["allotment_date"] or datetime.date.min, -x["issue_size_cr"]),
                 reverse=True)
     return {"issues": issues, "fy_total": fy_total, "prev_total": prev_total,
-            "quarters": quarters, "gsec": fetch_gsec_curve(session, debug=debug)}
+            "quarters": quarters, "gsec": fetch_gsec_curve(session, debug=debug),
+            "issues_feed_error": issues_feed_error}
 
 
 def fetch_gsec_curve(session=None, debug: bool = False):

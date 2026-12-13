@@ -356,3 +356,44 @@ def test_band_shade_in_matrix_and_trend_tables():
     assert aa_shade in rep._cohort_matrix_html(hist)
     assert aa_shade in rep._coupon_trend_html(hist, today=today)
     assert aa_shade in rep._spread_trend_html(hist, today=today)
+
+
+# ------------------------------------------------ issues-feed outage resilience
+def test_fetch_new_issuances_degrades_when_newbondissues_fails(monkeypatch):
+    """The live run that triggered this: NSDL's newbondissues endpoint hit a
+    sustained TLS cert error, and because that call wasn't wrapped, the whole
+    function (and therefore the whole report) crashed for 10 days straight --
+    losing fy_total/quarters/gsec too, even though those come from other
+    calls (gsec from a different host entirely) that still work fine."""
+    def fake_get_json(session, url, params=None, timeout=None):
+        if "newbondissues" in url:
+            raise RuntimeError("SSL: CERTIFICATE_VERIFY_FAILED: unable to get local issuer certificate")
+        if "currentissuance" in url:
+            return {"issueSize": "123", "noOfIsin": 5}
+        if "previousissuance" in url:
+            return {}
+        if "issuancedashboard" in url:
+            return []
+        raise AssertionError(f"unexpected url in test: {url}")
+
+    monkeypatch.setattr(fni, "_get_json", fake_get_json)
+    monkeypatch.setattr(fni, "_api_prefix", lambda session: "https://fake/api")
+    monkeypatch.setattr(fni, "fetch_gsec_curve",
+                        lambda session=None, debug=False: {"curve": {10: 6.9}, "source": "test"})
+
+    data = fni.fetch_new_issuances(debug=False)
+    assert data["issues"] == []
+    assert data["issues_feed_error"] and "CERTIFICATE_VERIFY_FAILED" in data["issues_feed_error"]
+    assert data["fy_total"] == {"issueSize": "123", "noOfIsin": 5}  # other NSDL feeds unaffected
+    assert data["gsec"] == {"curve": {10: 6.9}, "source": "test"}   # different host, unaffected
+
+
+def test_build_email_shows_feed_error_banner_not_quiet_day():
+    today = datetime.date(2026, 9, 3)
+    html = rep.build_email([], {}, [], [], today,
+                           issues_feed_error="SSL: CERTIFICATE_VERIFY_FAILED")
+    assert "Recent Issues" in html and "feed failed today" in html
+    assert "SSL: CERTIFICATE_VERIFY_FAILED" in html
+    assert "not a quiet market day" in html
+    assert "feed unavailable" in html  # KPI tile also distinguishes outage from a real zero
+    assert "issuance feed" not in rep.build_email([], {}, [], [], today).lower()
