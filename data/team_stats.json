@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "fetched": 3682,
-  "delivered_pool": 234,
-  "junk": 2331,
-  "geo": 31,
-  "stale": 567,
-  "dup": 372,
-  "sections": {
-   "S1": 192,
-   "S2": 23,
-   "S3": 19
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 21,
-   "Watchlist (Google)": 740,
-   "BSE Financials": 0,
-   "Telegram": 22,
-   "Web Scraper": 223,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Auction of Government of India Dated Security",
-    "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in ",
-    "Petrol and diesel prices today, November 10: Petrol and diesel prices remained largely steady across major cit",
-    "WCR 2026 Part 1 is published",
-    "Vellora Impact Net Profit Increases Nearly 3X",
-    "BigBloc Construction Ltd Revenue rise 31% Y-o-Y",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Crisil ESG Ratings & Analytics",
-    "Conversion/Switch of Government of India Securities",
-    "Reserve Money and Money Supply for the fortnight ended on October 31, 2026",
-    "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) rev",
-    "Listing of further issues of securities",
-    "Niveshak Shivir to be held on November 17, 2026 at New Delhi",
-    "ISSF World Championships: Karnataka-born Divya TS shines bright amid shooting stars",
-    "Alice Huang linked to Huawei? What we know about Jensen Huang's lover's ties to Nvidia's Chinese rival",
-    "JSW remains open to reconsidering its stand if bigger city airports, including Kolkata and Chennai, are opened",
-    "Should you actually pay more for plots or homes advertised as 'Vastu-perfect'",
-    "Sachin Jain, Regional CEO, India, World Gold Council",
-    "Succession crisis, economic slowdown threatens China's internal stability, global influence: Report",
-    "Read today's Mint e-paper here"
-   ],
-   "junk": [
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "SEBI Order for Compliance - Release Order for Recovery Certificate No",
-    "Adjudication Order in the matter of trading activities of certain client of Inventure growth and Securities Li",
-    "Appeal No. 7145 of 2026 filed by Vikram Aggarwal",
-    "Appeal No. 7144 of 2026 filed by Dhanni Devi Panwar",
-    "Appeal No. 7143 of 2026 filed by Ashok kumar Saini",
-    "MakeMyTrip India Gets SEBI Approval For IPO, Could Raise Over $1 Bn",
-    "Hindustan Copper Q2 earnings: Another strong quarter for Miniratna firm? What Anand Rathi expects",
-    "Broad-Based Technical Strength Lifts Anand Rathi Wealth Ltd to 52-Week High of Rs 2391.15",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Box Office: Nitesh Tiwari Overtakes Sanjay Leela Bhansali & 2 Others In Director Ranking As Ramayana Enters 20",
-    "Box Office: Nitesh Tiwari Overtakes Sanjay Leela Bhansali & 2 Others In Director Ranking As Ramayana Enters 20",
-    "Canara Bank - Punjab National Bank among 7 stocks showing White Marubozu pattern",
-    "Canara Bank Technical Momentum Shifts Amid Mixed Market Signals",
-    "Central Bank Of India Share Price, Stock Price - NSE/BSE Live",
-    "Buy Equitas Small Finance Bank; target of Rs 75: Motilal Oswal"
-   ]
-  }
- },
- {
   "date": "2026-11-16",
   "fetched": 3241,
   "delivered_pool": 356,
@@ -2188,6 +2115,79 @@
     "Edelweiss Nifty 100 Quality 30 Index Fund - Regular Plan - Growth",
     "HUDCO Share Price",
     "Indian Overseas Bank Upgraded to Buy on Strong Fundamentals and Improved Technicals"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "fetched": 1785,
+  "delivered_pool": 133,
+  "junk": 759,
+  "geo": 11,
+  "stale": 588,
+  "dup": 139,
+  "sections": {
+   "S1": 103,
+   "S2": 13,
+   "S3": 17
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 19,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 23,
+   "Watchlist (Google)": 767,
+   "BSE Financials": 0,
+   "Telegram": 63,
+   "Web Scraper": 351,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
+    "Final Directions on Concentration Norms of RCBs",
+    "Developments in India\u2019s Balance of Payments for the Month of October 2026",
+    "Standing Liquidity Facility for Primary Dealers",
+    "List of Properties of Pancard Clubs Limited group",
+    "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Y",
+    "#MintMarkets |Chandan Taparia has recommended two stocks to buy today",
+    "India has dropped its proposal to stop WhatsApp and other messaging apps from working when a registered SIM ca",
+    "#MintPremium | Courts encourage mediation to ease case backlogs and protect family relationships, but attempts",
+    "#MintMarkets | Indian equity markets ended lower on Thursday, with both benchmark indices closing in the red",
+    "Nvidia awarded interim CEO Colette Kress a $20.25 million package for her 11 days in the role, including cash ",
+    "#MintMarkets | Indian stock markets opened mixed on Thursday",
+    "Spotify is cutting 400 jobs, or 5% of its workforce, as it restructures amid AI-driven changes and piracy conc",
+    "\u201cThere is nothing new in Wall Street",
+    "SC Agrotech Charts New Growth Path with Strong Earnings",
+    "Listing of further issues of securities",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "Auction of Government of India Dated Securities",
+    "#MintPremium | The test is not only the headline trade target",
+    "#WATCH | Eisenkot takes savage swipe at Netanyahu in first speech as Israel's PM"
+   ],
+   "junk": [
+    "Completion of Recovery Certificate No",
+    "Appeal No. 7178 of 2026 filed by Babulal Sahu",
+    "Appeal No. 7177 of 2026 filed by Noushad Ali",
+    "Notice of Demand issued under RC No",
+    "Appeal No. 7176 of 2026 filed by Amit Jain",
+    "Settlement Order In the matter of PL Capital Markets Private Limited",
+    "Completion of Recovery Certificate No",
+    "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alk",
+    "Aptus Value Housing Finance India Ltd Falls to 52-Week Low of Rs 170.8 Amidst Persistent Downtrend",
+    "Aptus Value Housing Finance Share Price near 52-week low",
+    "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
+    "Bajaj Finance Share Price Target Raised to Rs 1,250 by Prabhudas Lilladher Stock Research",
+    "Golden Cross Confirmed: Do Bank Of India's Other Technical Indicators Agree?",
+    "Broad-Based Technical Strength Lifts Bank Of India to 52-Week High of Rs 184",
+    "Baroda BNP Paribas Banking and Financial Services Fund Regular IDCW Payout",
+    "Baroda BNP Paribas Aggressive Hybrid Fund Regular IDCW Payout",
+    "Groww Short Term Fund - Regular Plan - Fortnightly IDCW Payout",
+    "Canara Bank, South Indian Bank, UCO Bank revise FD rates: Check which bank is offering 7.70% rate to senio",
+    "ICICI, Canara, Federal Among Six Banks To Revise FD Rates",
+    "Central Bank of India Technical Momentum Shifts Signal Mild Bullish Outlook"
    ]
   }
  }
