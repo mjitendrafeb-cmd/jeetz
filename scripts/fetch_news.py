@@ -833,6 +833,19 @@ def _text_contains_name(text: str, phrase: str) -> bool:
     return False
 
 
+# Weekly people-moves / appointments round-ups (e.g. ET BFSI's "BFSI
+# Leadership Round-up: Key appointments across banking, insurance and ...")
+# name the entities only in the article body, so the headline/summary
+# entity check below always rejects them -- reported live: Avendus
+# Finance's new-CEO item was lost this way. For the 7:40 such headlines are
+# passed on as candidates; send_team_news.py reads the article body and
+# tags the round-up to whichever watchlist entities it actually names.
+_ROUNDUP_HEADLINE_RE = re.compile(
+    r"\b(round-?up|key appointments|appointments|people moves|leadership (moves|changes)|"
+    r"management (moves|changes)|executive moves|job moves|who moved where|c-suite moves)\b",
+    re.IGNORECASE)
+
+
 def _story_mentions_entity(company: str, aliases: list[str], text: str,
                            min_derived_acronym: int = 0) -> bool:
     """Verify the story actually concerns this entity. Replaces the old
@@ -932,6 +945,7 @@ def fetch_company_news(per_company_cap: int = 3, companies=None, days_back: int 
     _stats = {"entries": 0, "cos_with_entries": 0, "drop_old": 0,
               "drop_dup": 0, "drop_ticker": 0, "drop_name": 0,
               "bing_tried": 0, "bing_recovered": 0}
+    roundups: dict = {}
 
     # Query EVERY company (no global early-break) so a long watchlist isn't
     # starved — with 340 names the old `len(items) >= 60` cap stopped after
@@ -987,6 +1001,15 @@ def fetch_company_news(per_company_cap: int = 3, companies=None, days_back: int 
                         company, aliases, raw_title + " " + summary,
                         min_derived_acronym=(_MIN_DERIVED_ACRONYM_LEN
                                              if broad_queries else 0)):
+                    if broad_queries and _ROUNDUP_HEADLINE_RE.search(raw_title):
+                        if raw_title not in roundups:
+                            r_title, r_source = raw_title, "Google News"
+                            if " - " in raw_title:
+                                r_title, r_source = (x.strip() for x in raw_title.rsplit(" - ", 1))
+                            roundups[raw_title] = (
+                                f"[ROUNDUP-CANDIDATE] "
+                                f"{_fmt(r_source, r_title, summary, entry.get('link', ''))}")
+                        continue
                     _stats["drop_name"] += 1
                     # A flat "first 12 rejections in the whole run" cap was
                     # exhausted by companies starting with '3' and 'A' alone
@@ -1025,6 +1048,11 @@ def fetch_company_news(per_company_cap: int = 3, companies=None, days_back: int 
         except Exception as exc:
             print(f"[fetch_news] Company news error for '{company}': {exc}")
 
+    if roundups:
+        items.extend(roundups.values())
+        print(f"[watchlist] {len(roundups)} appointments/round-up headline(s) passed on "
+              f"for an article-body check: "
+              + "; ".join(t[:60] for t in list(roundups)[:5]))
     print(f"[watchlist] {len(companies)} companies queried, "
           f"{_stats['cos_with_entries']} returned results, "
           f"{_stats['entries']} raw entries -> {len(items)} kept | dropped: "

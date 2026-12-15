@@ -2338,7 +2338,8 @@ _GPT_S1_BATCH = 30
 _GPT_MAX_OUTPUT_TOKENS = 16000
 
 
-def _gpt_fetch_article_text(url: str) -> str:
+def _gpt_fetch_article_text(url: str, cap: int = _GPT_ARTICLE_TEXT_CAP,
+                            loose: bool = False) -> str:
     """Best-effort full article text for one URL. Empty string on any
     failure (paywall, timeout, non-HTML, blocked) -- caller treats that
     exactly like an item that was never selected for fetching."""
@@ -2355,11 +2356,14 @@ def _gpt_fetch_article_text(url: str) -> str:
         soup = BeautifulSoup(r.text, "html.parser")
         for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
             tag.decompose()
-        paras = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
+        # loose: round-ups list each appointment as a short heading or bullet
+        # ("Avendus Finance: new CEO"), which the 40-character filter drops.
+        sel = ["p", "h2", "h3", "h4", "li"] if loose else ["p"]
+        paras = [p.get_text(" ", strip=True) for p in soup.find_all(sel)]
         # Boilerplate ("Subscribe now", nav links) tends to be short;
         # requiring real sentence length is a cheap, effective filter.
-        text = " ".join(p for p in paras if len(p) > 40)
-        return text[:_GPT_ARTICLE_TEXT_CAP]
+        text = " ".join(p for p in paras if len(p) > (15 if loose else 40))
+        return text[:cap]
     except Exception:
         return ""
 
@@ -3658,6 +3662,63 @@ def _drop_skipped_channels(lines: list[str], channels: list) -> list[str]:
     return out
 
 
+def _expand_roundups(items: list[dict], rows: list[dict], cap: int = 12) -> list[dict]:
+    """Appointments / leadership round-ups arrive tagged ROUNDUP-CANDIDATE
+    (see fetch_news._ROUNDUP_HEADLINE_RE): their headline names no entity, so
+    read the article body and attach the round-up to the watchlist entities it
+    names, with the sentence that names them as its summary. Round-ups that
+    name none of them are dropped, as they always were. Only registered
+    names, their two-word lead phrase and aliases of six letters or more are
+    looked for -- a long article is where a short alias (REC, CUB) collides."""
+    cands = [it for it in items if "ROUNDUP-CANDIDATE" in (it.get("tags") or "")]
+    if not cands:
+        return items
+    keep = [it for it in items if it not in cands]
+    todo = cands[:cap]
+    from concurrent.futures import ThreadPoolExecutor
+    def _text(it):
+        try:
+            return _gpt_fetch_article_text(
+                _resolve_gnews_url(it.get("url", ""), it.get("title", "")), cap=30000, loose=True)
+        except Exception:
+            return ""
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        texts = list(ex.map(_text, todo))
+    al = _row_aliases(rows)
+    added = 0
+    for it, text in zip(todo, texts):
+        if not text:
+            continue
+        low = text.lower().replace(" & ", " and ")
+        sents = re.split(r"(?<=[.!?])\s+", text)
+        found, snippets = [], []
+        for r in rows:
+            name = (r.get("company") or "").strip()
+            if not name:
+                continue
+            terms = [name.lower().replace(" & ", " and "), _phrase(name)]
+            terms += [a.lower() for a in al.get(name, [])
+                      if "+" not in a and len(re.sub(r"[^a-z]", "", a.lower())) >= 6]
+            hit = next((t for t in terms if t and _contains_name(low, t)), "")
+            if not hit:
+                continue
+            found.append(name)
+            snip = next((x for x in sents if hit in x.lower().replace(" & ", " and ")), "")
+            if snip and snip not in snippets:
+                snippets.append(snip.strip()[:280])
+        if not found:
+            continue
+        it["wl_company"] = found[0]
+        it["tags"] = f"WATCHLIST — {found[0]}"
+        it["summary"] = " ".join(snippets)[:900]
+        keep.append(it)
+        added += 1
+        print(f"[roundup] '{it['title'][:60]}' names: {', '.join(f[:35] for f in found[:6])}")
+    print(f"[roundup] {len(cands)} appointments/round-up item(s): read {len(todo)}, "
+          f"kept {added} that name watchlist entities")
+    return keep
+
+
 def _row_aliases(rows: list[dict]) -> dict:
     """{company: [alias, ...]} from the console's per-row Aliases column.
     Blank entries are dropped so an untouched column costs nothing."""
@@ -4202,7 +4263,17 @@ _EVENTS = [
         r"\b((ceo|cfo|md|managing director|chairman|auditor|director)(?:\d\.\d|[^.|]){0,30}"
         r"(resign|steps? down|quits?|exits?|appoint|elevat)|"
         r"(resign|steps? down|quits?)(?:\d\.\d|[^.|]){0,25}(ceo|cfo|md|chairman|auditor)|"
-        r"auditor (resign|change)|board (approves|appoints))", re.IGNORECASE)),
+        r"auditor (resign|change)|board (approves|appoints)|"
+        # "Avendus hires former Julius Baer exec to head NBFC ops", "X appoints
+        # Y as CEO", "under new CEO Z": appointments phrased verb-first or as
+        # "new <role>" were read as general news (reported live).
+        r"(appoint\w*|names?|named|hires?|hired|ropes in|elevates?|elevated|promotes?|promoted)"
+        r"[^.|]{0,80}\b(as (its |the |their |group |interim |new |acting )?"
+        r"(ceo|cfo|coo|cro|md|managing director|chief|chair|president|head)|"
+        r"to (head|lead)\b)|"
+        r"\bnew (ceo|cfo|md|managing director|chairman|chairperson|chief executive)\b|"
+        r"\b(takes charge|takes over|joins) as (ceo|cfo|md|managing director|chairman|chief)|"
+        r"\b(ceo|md|cfo|chairman) (succession|transition|exit))", re.IGNORECASE)),
     ("FUNDING", "FUNDING", 4, "#1e3a8a", re.compile(
         r"\b(raises?\s+(rs\.?\s?)?[\d.,]+\s*(crore|cr\b|million|billion)|"
         r"fund ?rais\w*|funding round|series [a-f]\b|\bqip\b|rights issue|"
@@ -6242,6 +6313,7 @@ def main() -> None:
         return
     pooled_lines = _drop_skipped_channels(pooled_lines, _skip_ch)
     items = [_parse_item(ln) for ln in pooled_lines]
+    items = _expand_roundups(items, rows)
     print(f"[sources] {len(items)} parsed items, "
           f"{sum(1 for it in items if it.get('wl_company'))} carry a WATCHLIST tag")
 
