@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "fetched": 3241,
-  "delivered_pool": 356,
-  "junk": 1658,
-  "geo": 25,
-  "stale": 188,
-  "dup": 760,
-  "sections": {
-   "S1": 295,
-   "S2": 36,
-   "S3": 25
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 25,
-   "Watchlist (Google)": 1263,
-   "BSE Financials": 20,
-   "Telegram": 0,
-   "Web Scraper": 309,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Conversion/Switch of Government of India Securities",
-    "Reserve Money and Money Supply for the fortnight ended on October 31, 2026",
-    "Auction of Government of India Dated Security",
-    "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) rev",
-    "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in ",
-    "Illegitimate, even if legal",
-    "RAHAT, but not for all",
-    "Petrol and diesel prices today, November 10: Petrol and diesel prices remained largely steady across major cit",
-    "WCR 2026 Part 1 is published",
-    "Vellora Impact Net Profit Increases Nearly 3X",
-    "BigBloc Construction Ltd Revenue rise 31% Y-o-Y",
-    "Listing of further issues of securities",
-    "Competition Commission Clears KKR Entity\u2019s Investment in Gentari Renewables - Mercomindia.com",
-    "Stocks in news: Tata Power, Cupid, Garden Reach, ITC, Aurobindo Pharma and Vodafone Idea",
-    "DA hike: Bihar govt increases dearness allowance, relief for employees and pensioners ahead of Chhath\u2014Here's a",
-    "SpiceJet is running late on three fronts: flights, supplier payments, salaries",
-    "Who is Kimberly Powell? What we know about the Nvidia executive with whom CEO Jensen Huang had an extramarital",
-    "Top law firms expand partner ranks as demand for expertise grows",
-    "Indian companies ramp up overseas dealmaking amid growth push: JPMorgan",
-    "Exide, Amara Raja rush to monetize $1 billion Li-ion cell lines as investor questions mount"
-   ],
-   "junk": [
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Summary Settlement Order in the matte of Eight Innovate Fund II, scheme of Eight Innovate Investment Trust I",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Cancellation of Recovery Certificate No",
-    "Hindustan Copper Q2 earnings: Another strong quarter for Miniratna firm? What Anand Rathi expects",
-    "Canara Bank Technical Momentum Shifts Amid Mixed Market Signals",
-    "Canara Bank - Punjab National Bank among 7 stocks showing White Marubozu pattern",
-    "Buy Equitas Small Finance Bank; target of Rs 75: Motilal Oswal",
-    "HDFC Bank Ltd. is Rated Hold by MarketsMOJO",
-    "Technical Analysis of ICICI Prudential Nifty Pharma ETF Exchange Traded Fund Units (BSE:PHARMAIETF)",
-    "Broad-Based Technical Strength Lifts South Indian Bank Ltd to 52-Week High of Rs 60.63",
-    "Broad-Based Technical Strength Lifts South Indian Bank Ltd to 52-Week High of Rs 59.1",
-    "Indian Bank - Punjab National Bank among 7 stocks showing White Marubozu pattern",
-    "Indian Overseas Bank revises fixed deposit rates: What depositors will earn now - CNBC TV18",
-    "Indian Overseas Bank revises fixed deposit rates: What depositors will earn now",
-    "IOB.NS (IOB) Share Price Today (NSE), Market News",
-    "Indian Overseas Bank Share Price, Stock Price - NSE/BSE Live",
-    "Indian Overseas Bank is Rated Hold by MarketsMOJO"
-   ]
-  }
- },
- {
   "date": "2026-11-17",
   "fetched": 2137,
   "delivered_pool": 290,
@@ -2188,6 +2115,79 @@
     "Canara Bank, South Indian Bank, UCO Bank revise FD rates: Check which bank is offering 7.70% rate to senio",
     "ICICI, Canara, Federal Among Six Banks To Revise FD Rates",
     "Central Bank of India Technical Momentum Shifts Signal Mild Bullish Outlook"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "fetched": 1677,
+  "delivered_pool": 142,
+  "junk": 802,
+  "geo": 12,
+  "stale": 312,
+  "dup": 203,
+  "sections": {
+   "S1": 105,
+   "S2": 19,
+   "S3": 18
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 27,
+   "Watchlist (Google)": 1054,
+   "BSE Financials": 0,
+   "Telegram": 62,
+   "Web Scraper": 441,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
+    "Auction of Government of India Dated Securities",
+    "List of Properties of Pancard Clubs Limited group",
+    "#MintPremium | The test is not only the headline trade target",
+    "#WATCH | Eisenkot takes savage swipe at Netanyahu in first speech as Israel's PM",
+    "#MintMarkets | Indian equity markets ended higher on Friday, with both benchmark indices closing in the green",
+    "The yellow metal continued to fall by 0.8% to below $3,660 per ounce on Friday, after losing 4% in the previou",
+    "Democrazy A Political Spoof",
+    "\u201cThere is nothing new in Wall Street",
+    "SC Agrotech Charts New Growth Path with Strong Earnings",
+    "Listing of further issues of securities",
+    "Mukesh Ambani\u2019s next big bets for Reliance",
+    "JSW Group has raised its stake in MG Motor India to 47.5%, reducing Chinese partner SAIC Motor\u2019s holding to 38",
+    "India and Romania have launched the India\u2013Romania Tech Corridor to connect universities, businesses and resear",
+    "Microsoft is pushing its workforce to go \"1,000 per cent all in\" on artificial intelligence as its largest vol",
+    "Deloitte has confirmed a cyberattack that exposed internal payroll records and personal information of some US",
+    "Lieutenant General Subhasis Das, Sena Medal (SM), is the new Director General Financial Planning (DGFP) of the",
+    "India's hiring market is undergoing a major shift, with demand for AI and machine learning professionals risin",
+    "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings",
+    "\u201cThe big money is not in the individual fluctuations but in the main movements.\u201d - Jesse Livermore, as portray"
+   ],
+   "junk": [
+    "Final Order in respect of Oro Financial Consultants Private Limited",
+    "Appeal No. 7184 of 2026 filed by Sahundala",
+    "Appeal No. 7183 of 2026 filed by Sristi Nimodia",
+    "Appeal No. 7182 of 2026 filed by Surajit Rout",
+    "Appeal No. 7181 of 2026 filed by Abhishek Kumar Shaw",
+    "Appeal No. 7180 of 2026 filed by Ajay Pratap Singh",
+    "Appeal No. 7179 of 2026 filed by Ajay Pratap Singh",
+    "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of ",
+    "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Future",
+    "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the m",
+    "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technolo",
+    "Completion of Recovery Certificate No",
+    "Appeal No. 7178 of 2026 filed by Babulal Sahu",
+    "Appeal No. 7177 of 2026 filed by Noushad Ali",
+    "Notice of Demand issued under RC No",
+    "Bajaj Finance Share Price Target Raised to Rs 1,250 by Prabhudas Lilladher Stock Research",
+    "Bank Of India is Rated Buy by MarketsMOJO",
+    "Baroda BNP Paribas Short Term Fund Regular Quarterly IDCW Payout",
+    "Baroda BNP Paribas Manufacturing Fund - Regular Plan - Growth",
+    "Baroda BNP Paribas Aggressive Hybrid Fund Regular IDCW Payout"
    ]
   }
  }
