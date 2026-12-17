@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "fetched": 2137,
-  "delivered_pool": 290,
-  "junk": 1261,
-  "geo": 9,
-  "stale": 365,
-  "dup": 86,
-  "sections": {
-   "S1": 262,
-   "S2": 10,
-   "S3": 18
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 19,
-   "Watchlist (Google)": 631,
-   "BSE Financials": 0,
-   "Telegram": 58,
-   "Web Scraper": 1410,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Developments in India\u2019s Balance of Payments for the Month of September 2026",
-    "Niveshak Shivir to be held on November 17, 2026 at New Delhi",
-    "Embattled Jensen Huang is discussing comeback as Nvidia CEO amid mounting pressure on board to reinstate him: ",
-    "Mahanadi Coalfields seeks \u20b990,000 crore valuation in \u20b98,981 crore IPO",
-    "Microsoft is struggling to restore its workplace services following a global outage that disrupted Outlook, Te",
-    "Anthropic IPO: The company behind the Claude AI chatbot has launched its IPO roadshow, targeting a fundraising",
-    "The US Department of Justice is investigating allegations surrounding Alice Huang, the Chinese businesswoman l",
-    "Read today's Mint e-paper here",
-    "Even as investors continue to obsess with silicon AI, biological computing is moving from laboratory experimen",
-    "A stock we featured at \u20b9122.84 touched \u20b9138.50 in just 3 days, delivering a 13% move",
-    "Indian Real Estate Q2 FY27 Results: Profit Growth, Revenue Trends and REIT Performance",
-    "Listing of further issues of Z-Tech (India) Limited",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "The FAA lifted a nationwide ground stop on Friday after a communications failure at air traffic control center",
-    "The role is not limited to gaming",
-    "The turbulence the world is going through could last a few years, maybe till the end of the decade, External A",
-    "WATCH | Nearly one in six employees at India\u2019s biggest companies is now a non-permanent worker",
-    "Outlook can wait. Your edge on business and markets shouldn\u2019t. Stay informed with Mint. Download the Mint app ",
-    "Another set of 5 standout performers from past WCR editions.",
-    "Martin Niem\u00f6ller\u2019s \u201cFirst They Came\u201d: A Timeless Message About Guilt and Accountability"
-   ],
-   "junk": [
-    "Notice of Demand dated 12.11.2026 in RC No. 9325 of 2026",
-    "Notice of Demand dated 12.11.2026 in RC No. 9324 of 2026",
-    "Appeal No. 7154 of 2026 filed by Imran",
-    "Appeal No. 7153 of 2026 filed by Jamil Mian",
-    "Large banks raise FD rates by up to 50 bps; highest return at 7.55%",
-    "Coal India files RHP for Mahanadi Coalfields IPO",
-    "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
-    "SBIN Share Price Today - State Bank of India on NSE/BSE",
-    "Buy Balkrishna Industries; target of Rs 2950: Anand Rathi",
-    "Anand Rathi Wealth Ltd is Rated Hold by MarketsMOJO",
-    "Buy Global Health; target of Rs 1710: Anand Rathi",
-    "Broad-Based Technical Strength Lifts Anand Rathi Wealth Ltd to 52-Week High of Rs 2406.95",
-    "Axis Bank - FIIs are back! Jefferies lists 11 stocks that can be the biggest beneficiaries",
-    "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "444-Day FD Rates For Senior Citizens: SBI, IOB, Canara Bank And Central Bank Compared",
-    "Comfort Fincap Share Price",
-    "Federal Bank - Punjab National Bank among 4 stocks hitting 52-week highs; rally up to 22% in a month",
-    "The Federal Bank - Mahindra & Mahindra among 5 stocks showing White Marubozu Pattern",
-    "Bank Holiday Tomorrow: Are Banks Open or Closed Across India on November 14"
-   ]
-  }
- },
- {
   "date": "2026-11-18",
   "fetched": 1849,
   "delivered_pool": 152,
@@ -2188,6 +2115,79 @@
     "Baroda BNP Paribas Short Term Fund Regular Quarterly IDCW Payout",
     "Baroda BNP Paribas Manufacturing Fund - Regular Plan - Growth",
     "Baroda BNP Paribas Aggressive Hybrid Fund Regular IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "fetched": 1866,
+  "delivered_pool": 119,
+  "junk": 855,
+  "geo": 23,
+  "stale": 308,
+  "dup": 354,
+  "sections": {
+   "S1": 86,
+   "S2": 16,
+   "S3": 17
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 27,
+   "Watchlist (Google)": 1190,
+   "BSE Financials": 0,
+   "Telegram": 55,
+   "Web Scraper": 433,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "JSW Group has raised its stake in MG Motor India to 47.5%, reducing Chinese partner SAIC Motor\u2019s holding to 38",
+    "India and Romania have launched the India\u2013Romania Tech Corridor to connect universities, businesses and resear",
+    "Microsoft is pushing its workforce to go \"1,000 per cent all in\" on artificial intelligence as its largest vol",
+    "Deloitte has confirmed a cyberattack that exposed internal payroll records and personal information of some US",
+    "Lieutenant General Subhasis Das, Sena Medal (SM), is the new Director General Financial Planning (DGFP) of the",
+    "India's hiring market is undergoing a major shift, with demand for AI and machine learning professionals risin",
+    "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings",
+    "#MintPremium | The test is not only the headline trade target",
+    "\u201cThe big money is not in the individual fluctuations but in the main movements.\u201d - Jesse Livermore, as portray",
+    "Democrazy A Political Spoof",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Standing Liquidity Facility for Primary Dealers",
+    "BFSI Leadership Round-up: Key appointments across banking, insurance and financial services",
+    "Castrol India Ltd Q1 FY27 Results Preview",
+    "Gold has fallen nearly 29% from its 2026 peak, renewing questions about when it may recover",
+    "India and Canada have taken a major step towards strengthening bilateral economic relations with the conclusio",
+    "India's corporate social responsibility (CSR) mandate has mobilised more than \u20b92 trillion in corporate spendin",
+    "India and Canada have outlined 20 outcomes from PM Narendra Modi's visit, spanning trade, defence, nuclear ene",
+    "Xbox employees reported declining confidence in leadership and a weaker sense of belonging, while participatio",
+    "The Ministry of Home Affairs allocated \u20b94,942.93 crore to the CRPF for travel and dearness allowances from 202"
+   ],
+   "junk": [
+    "What Is India's Four Balance Sheet Challenge?",
+    "Bank Holiday Today: Are Banks Open Or Closed On Saturday, December 12 In India?",
+    "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+    "Bajaj Finance hikes FD rates by 35 bps to 8.1%",
+    "Bajaj Finance Hikes FD Rates Up To 8.50% for Senior Citizens",
+    "Bajaj Finance offers up to 8.60% on renewed fixed deposits for seniors",
+    "Bank Of India is Rated Buy by MarketsMOJO",
+    "Baroda BNP Paribas Short Term Fund Regular Quarterly IDCW Payout",
+    "Baroda BNP Paribas Manufacturing Fund - Regular Plan - Growth",
+    "Groww Arbitrage Fund - Regular Plan - Growth",
+    "Can Fin Homes Ltd. is Rated Hold by MarketsMOJO",
+    "F&O Strategy: Buy Canara Bank futures",
+    "Capital Small Finance Bank Ltd Forms Death Cross, Signalling Bearish Trend",
+    "Ceejay Finance Share Price",
+    "Equitas Small Finance Bank Ltd is Rated Hold",
+    "Fusion Finance Ltd is Rated Sell",
+    "HOMEFIRST Share Price today near yearly low, stock view",
+    "IFCI Share Price Target 2027 to 2030: Rs 72 by 2030",
+    "Indian Overseas Bank hikes FD rates: Check latest interest rates for senior citizens, general depositors",
+    "India vs Sri Lanka: 10 Karnataka cricket greats to be honoured with special commemorative cover"
    ]
   }
  }
