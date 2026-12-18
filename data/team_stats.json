@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "fetched": 1849,
-  "delivered_pool": 152,
-  "junk": 1238,
-  "geo": 7,
-  "stale": 198,
-  "dup": 94,
-  "sections": {
-   "S1": 131,
-   "S2": 17,
-   "S3": 4
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 26,
-   "Watchlist (Google)": 977,
-   "BSE Financials": 0,
-   "Telegram": 57,
-   "Web Scraper": 329,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Microsoft has restored access to its flagship software services after a major outage disrupted businesses, gov",
-    "The FAA lifted a nationwide ground stop on Friday after a communications failure at air traffic control center",
-    "The role is not limited to gaming",
-    "The turbulence the world is going through could last a few years, maybe till the end of the decade, External A",
-    "WATCH | Nearly one in six employees at India\u2019s biggest companies is now a non-permanent worker",
-    "Outlook can wait. Your edge on business and markets shouldn\u2019t. Stay informed with Mint. Download the Mint app ",
-    "Embattled Jensen Huang is discussing comeback as Nvidia CEO amid mounting pressure on board to reinstate him: ",
-    "Mahanadi Coalfields seeks \u20b990,000 crore valuation in \u20b98,981 crore IPO",
-    "Anthropic IPO: The company behind the Claude AI chatbot has launched its IPO roadshow, targeting a fundraising",
-    "Another set of 5 standout performers from past WCR editions.",
-    "Martin Niem\u00f6ller\u2019s \u201cFirst They Came\u201d: A Timeless Message About Guilt and Accountability",
-    "A stock we featured at \u20b9122.84 touched \u20b9138.50 in just 3 days, delivering a 13% move",
-    "Indian Real Estate Q2 FY27 Results: Profit Growth, Revenue Trends and REIT Performance",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Dilip Buildcon Reports 17% Revenue Growth As Renewable Energy And Transmission Drive INR 33,081 Crore Order Bo",
-    "Ambit prefers largecaps over midcaps for the next two quarters",
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Samsung Electronics Announces Third Quarter 2026 Results",
-    "Indo-MIM Q2FY27 Results: Net profit up 97% YoY to \u20b92,152 crore",
-    "Earnings call transcript: Eicher Motors posts record q2 2027 results By Investing.com"
-   ],
-   "junk": [
-    "FD rate hike: Why are banks hiking fixed deposit interest rates?",
-    "5PAISA Share Price Today - 5Paisa Capital on NSE/BSE",
-    "AU Small Financ Share Price, AU Small Financ Stock Price, AU Small Finance Bank Ltd",
-    "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart",
-    "Canara Bank is Rated Hold by MarketsMOJO",
-    "Capital Small Finance Bank Ltd is Rated Hold by MarketsMOJO",
-    "Why Is HG Capital Trust plc (LSE:HGT) Moving Within [FTSE 350]?",
-    "ESAF Small Finance Bank Ltd Technical Momentum Shifts Signal Bullish Outlook",
-    "Broad-Based Technical Strength Lifts ESAF Small Finance Bank Ltd to 52-Week High of Rs 46.52",
-    "Bank Holiday Today, November 14: Are Banks Open Or Closed Across India On Saturday",
-    "Bank Holiday Today, November 14: Is Banks Open or Closed Across India",
-    "IL&FS Investment Managers Ltd Upgraded to Sell on Technical Improvements Despite Weak Fundamentals",
-    "Cricket match squads",
-    "Neutral Manappuram Finance; target of Rs 360: Motilal Oswal",
-    "The Technical Signals Behind (SMFG) That Institutions Follow",
-    "SBI to Run Two Proofs of Concept with National Bank of Cambodia: Tokenized Government Bonds and Yen Stablecoin",
-    "NSIC football: USF rallies to beat Concordia-St. Paul",
-    "#HTLS2026 \u2728| Don\u2019t miss live power-packed top speakers at Hindustan Times Leadership Submit #HTLS #HTLeadershi",
-    "\ud83d\udcc8 Market Closing | Indian stock markets closed in the red, with both benchmark indices extending losses",
-    "will be published on 16 November"
-   ]
-  }
- },
- {
   "date": "2026-11-19",
   "fetched": 2449,
   "delivered_pool": 112,
@@ -2188,6 +2115,79 @@
     "IFCI Share Price Target 2027 to 2030: Rs 72 by 2030",
     "Indian Overseas Bank hikes FD rates: Check latest interest rates for senior citizens, general depositors",
     "India vs Sri Lanka: 10 Karnataka cricket greats to be honoured with special commemorative cover"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "fetched": 2556,
+  "delivered_pool": 163,
+  "junk": 1156,
+  "geo": 27,
+  "stale": 552,
+  "dup": 443,
+  "sections": {
+   "S1": 145,
+   "S2": 8,
+   "S3": 10
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 22,
+   "Watchlist (Google)": 1233,
+   "BSE Financials": 0,
+   "Telegram": 57,
+   "Web Scraper": 368,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Standing Liquidity Facility for Primary Dealers",
+    "BFSI Leadership Round-up: Key appointments across banking, insurance and financial services",
+    "Castrol India Ltd Q1 FY27 Results Preview",
+    "Gold has fallen nearly 29% from its 2026 peak, renewing questions about when it may recover",
+    "India and Canada have taken a major step towards strengthening bilateral economic relations with the conclusio",
+    "India's corporate social responsibility (CSR) mandate has mobilised more than \u20b92 trillion in corporate spendin",
+    "India and Canada have outlined 20 outcomes from PM Narendra Modi's visit, spanning trade, defence, nuclear ene",
+    "Xbox employees reported declining confidence in leadership and a weaker sense of belonging, while participatio",
+    "The Ministry of Home Affairs allocated \u20b94,942.93 crore to the CRPF for travel and dearness allowances from 202",
+    "JSW Group has raised its stake in MG Motor India to 47.5%, reducing Chinese partner SAIC Motor\u2019s holding to 38",
+    "India and Romania have launched the India\u2013Romania Tech Corridor to connect universities, businesses and resear",
+    "Microsoft is pushing its workforce to go \"1,000 per cent all in\" on artificial intelligence as its largest vol",
+    "Deloitte has confirmed a cyberattack that exposed internal payroll records and personal information of some US",
+    "Lieutenant General Subhasis Das, Sena Medal (SM), is the new Director General Financial Planning (DGFP) of the",
+    "India's hiring market is undergoing a major shift, with demand for AI and machine learning professionals risin",
+    "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings",
+    "#MintPremium | The test is not only the headline trade target",
+    "#WATCH | Eisenkot takes savage swipe at Netanyahu in first speech as Israel's PM",
+    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
+    "\u201cThe big money is not in the individual fluctuations but in the main movements.\u201d - Jesse Livermore, as portray"
+   ],
+   "junk": [
+    "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
+    "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+    "Shriram Finance and Bajaj Finance up FD rates",
+    "Shriram Finance and Bajaj Finance up FD rates",
+    "Bajaj Finance hikes FD rates by 35 bps to 8.1%",
+    "Bajaj Finance Hikes FD Rates Up To 8.50% for Senior Citizens",
+    "Bajaj Finance offers up to 8.60% on renewed fixed deposits for seniors",
+    "After Bajaj Finance, Shriram Finance hikes FD rates by up to 40 bps",
+    "Bank of India Option Chain",
+    "Bank Of India is Rated Buy by MarketsMOJO",
+    "Bank Of India Technical Momentum Shifts to Bullish Amid Strong Returns",
+    "Golden Cross Confirmed: Do Bank Of India's Other Technical Indicators Agree?",
+    "Is Sanjay Leela Bhansali's Love And War Inspired By THIS Film?",
+    "\u2018Love & War\u2019 trailer: In Sanjay Leela Bhansali film, two fighter pilots fall for the same woman",
+    "Love And War Trailer: 7 European Destinations Straight Out Of A Sanjay Leela Bhansali Film",
+    "Vicky Kaushal on Love & War: \u2018Still can\u2019t believe I\u2019m in a Sanjay Leela Bhansali film\u2019",
+    "Groww Share Price",
+    "Groww Arbitrage Fund - Regular Plan - Growth",
+    "Groww Short Term Fund - Regular Plan - Fortnightly IDCW Payout",
+    "Can Fin Homes Ltd. is Rated Hold by MarketsMOJO"
    ]
   }
  }
