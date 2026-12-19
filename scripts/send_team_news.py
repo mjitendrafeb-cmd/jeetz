@@ -5637,189 +5637,9 @@ def _np_partc(top5: list[dict], date_str: str, takeaways: dict | None = None,
     )
 
 
-_FP_SPLIT = re.compile(r"(?<=[a-z0-9%)][.!?])\s+(?=[A-Z₹])")
-_FP_VIEW_COLOUR = {"positive": "#1d6b43", "negative": "#a3161c", "mixed": "#9a6212"}
-
-
-def _fp_view(it: dict, views: dict) -> tuple[str, str, list, str]:
-    """(credit view, action, analysis sentences, watch) for one item, from
-    the AI view where there is one, else the item's own summary."""
-    v = (views or {}).get(_key(it))
-    text = v.get("commentary", "") if isinstance(v, dict) else (v or "")
-    m = re.match(r"^\s*(\w+)\s*\|\s*([^:]+):\s*(.*)$", text, re.S)
-    view, act, body = (m.group(1), m.group(2).strip(), m.group(3)) if m else ("", "", text or it.get("summary", ""))
-    watch = ""
-    wm = re.search(r"\bWatch:\s*(.*)$", body, re.S)
-    if wm:
-        watch, body = wm.group(1).strip().rstrip(". "), body[:wm.start()].strip()
-    sents = [x.strip() for x in _FP_SPLIT.split(body or "") if x.strip()]
-    return view, act, sents, watch
-
-
-def _fp_words(t: str, n: int) -> str:
-    w = (t or "").split()
-    return t if len(w) <= n else " ".join(w[:n]).rstrip(",;:") + "…"
-
-
-def _np_front_page(person_items: list[dict], views: dict, today, for_name: str = "",
-                   masthead: str = "CareEdge Daily News") -> str:
-    """Newspaper-style page 1 (broadsheet layout: masthead, lead story,
-    in-brief rail, sector box, macro banner) built from one reader's own
-    items. Tables, not grid, for the layout: WeasyPrint renders them
-    predictably. Every value is escaped."""
-    def ent(it):
-        cos = it.get("companies") or []
-        return re.sub(r"\b(Private Limited|Pvt\.? Ltd\.?|Limited|Ltd\.?)\b\.?", "", cos[0]).strip(" ,") if cos else ""
-    def kick(it, sec=""):
-        view, act, _s, _w = _fp_view(it, views)
-        c = _FP_VIEW_COLOUR.get(view.lower(), "#4a4f57")
-        bits = [f'<b style="color:{c}">{_esc(view)}</b>' if view else "", _esc(act), _esc(ent(it) or sec)]
-        return '<div class="fp-kick">' + " &middot; ".join(b for b in bits if b) + "</div>"
-    def head(it, cls=""):
-        return f'<h2 class="{cls}"><a href="{_esc(it.get("url", ""))}">{_esc(it.get("title", ""))}</a></h2>'
-    def src(it):
-        return f'<p class="fp-src">{_esc(it.get("source", ""))}{" &middot; " + _esc(it["pub"]) if it.get("pub") else ""}</p>'
-    def story(it, n_sents, cls="", cols=""):
-        if not it:
-            return ""
-        _v, _a, sents, watch = _fp_view(it, views)
-        paras = "".join(f"<p>{_esc(_fp_words(x, 32))}</p>" for x in sents[:n_sents])
-        w = f'<p class="fp-watch"><b>Watch:</b> {_esc(_fp_words(watch, 14))}</p>' if watch else ""
-        return f'<div class="{cls}">{kick(it)}{head(it)}<div class="{cols}">{paras}{w}</div>{src(it)}</div>'
-
-    def rank(it):
-        view, act, _s, _w = _fp_view(it, views)
-        a = (act or "").lower()
-        tier = 2 if a and a not in ("monitor", "no action") else (1 if a == "monitor" else 0)
-        return (tier, 1 if view.lower() in ("positive", "negative", "mixed") else 0, _story_score(it))
-    s1_all = [it for it in person_items if it.get("section") == "S1"]
-    s2 = [it for it in person_items if it.get("section") == "S2"]
-    s3 = [it for it in person_items if it.get("section") == "S3"]
-    # One slot per analysis: the same AI write-up attached to several
-    # headlines (a known repeat) must not fill the page several times.
-    seen_txt, s1 = set(), []
-    for it in sorted(s1_all, key=rank, reverse=True):
-        sig = " ".join(_fp_view(it, views)[2][:1])[:160]
-        if sig and sig in seen_txt:
-            continue
-        seen_txt.add(sig)
-        s1.append(it)
-    slots = s1[:6] + [None] * (6 - len(s1[:6]))
-    lead, right, lead2, right2, row_a, row_b = slots
-    rest = s1[6:]
-    flagged = [it for it in rest if (_fp_view(it, views)[1] or "").lower() not in ("", "no action")]
-    brief = flagged[:3]
-    routine = [it for it in rest if it not in brief]
-    acts = [(_fp_view(it, views)[1] or "").lower() for it in s1_all]
-    n_rev = sum(1 for a in acts if a and a not in ("monitor", "no action"))
-    n_mon = sum(1 for a in acts if a == "monitor")
-
-    date_str = today.strftime("%A, %d %B %Y")
-    lead_html = ""
-    if lead:
-        _v, _a, ls, lw = _fp_view(lead, views)
-        deck = f'<p class="fp-deck">{_esc(_fp_words(ls[1], 34))}</p>' if len(ls) > 1 else ""
-        body = "".join(f"<p>{_esc(_fp_words(x, 40))}</p>" for i, x in enumerate(ls[:4]) if i != 1)
-        w = f'<p class="fp-watch"><b>Watch:</b> {_esc(_fp_words(lw, 14))}</p>' if lw else ""
-        lead_html = (f'{kick(lead)}{head(lead, "fp-lead-h")}{deck}'
-                     f'<div class="fp-cols3">{body}{w}</div>{src(lead)}')
-    brief_html = "".join(
-        f'<div class="fp-brief"><h4>{_esc(it.get("title", ""))}</h4>'
-        f'<p>{_esc(_fp_words((_fp_view(it, views)[2] or [it.get("summary", "")])[0], 20))}</p>{kick(it)}</div>'
-        for it in brief) or '<p class="fp-src">Nothing else on your watchlist today.</p>'
-    sky = "".join(
-        f'<td class="fp-sky"><span>{_esc(it.get("category") or ("Sector" if it in s2 else "Macro"))} &middot; inside</span>'
-        f'<a href="{_esc(it.get("url", ""))}">{_esc(it.get("title", ""))}</a></td>'
-        for it in (s2 + s3)[:3])
-    sector = "".join(
-        f'<li><a href="{_esc(it.get("url", ""))}">{_esc(it.get("title", ""))}</a>'
-        f'<p>{_esc(_fp_words((_fp_view(it, views)[2] or [it.get("summary", "")])[0], 20))}</p></li>'
-        for it in s2[:2]) or "<li><p>No sector news today.</p></li>"
-    macro = s3[0] if s3 else None
-    banner = (f'<div class="fp-banner">{kick(macro, "Macro & markets")}{head(macro, "fp-ban-h")}'
-              f'<div class="fp-cols3"><p>{_esc(_fp_words(" ".join((_fp_view(macro, views)[2] or [macro.get("summary", "")])[:2]), 36))}</p></div></div>'
-              if macro else "")
-    routine_html = ("".join(f'<li><b>{_esc(ent(it))}:</b> {_esc(_fp_words(it.get("title", ""), 16))}</li>'
-                            for it in routine[:3]))
-    routine_block = (f'<div class="fp-routine"><h3>ALSO ON YOUR WATCHLIST &middot; {len(routine)} more, inside</h3>'
-                     f'<ul>{routine_html}</ul></div>' if routine else "")
-    return f"""
-<div class="news-page fp-sheet" id="pg1">
- <table class="fp-top"><tr>
-  <td class="fp-wbox"><h5>YOUR WATCHLIST TODAY</h5><table>
-   <tr><td>Stories</td><td>{len(s1_all)}</td></tr><tr><td>To review</td><td>{n_rev}</td></tr>
-   <tr><td>To monitor</td><td>{n_mon}</td></tr><tr><td>Sector &amp; macro</td><td>{len(s2) + len(s3)}</td></tr></table></td>
-  <td class="fp-mast"><div class="fp-name">{_esc(masthead)}</div><div class="fp-tag">Credit intelligence for the ratings desk &middot; Internal use only</div></td>
-  <td class="fp-meta"><b>{_esc(date_str)}</b>{_esc(for_name + "'s edition") if for_name else ""}<br>Confidential</td>
- </tr></table>
- {f'<table class="fp-skies"><tr>{sky}</tr></table>' if sky else ''}
- <table class="fp-main"><tr>
-  <td class="fp-rail"><h3>IN BRIEF</h3>{brief_html}</td>
-  <td class="fp-lead">{lead_html}{story(lead2, 2, "fp-second", "fp-cols2")}</td>
-  <td class="fp-side">{story(right, 1, "fp-sidestory")}{story(right2, 1, "fp-second")}</td>
- </tr></table>
- {f'<table class="fp-row2"><tr><td>{story(row_a, 1, "", "fp-cols2")}</td><td>{story(row_b, 1, "", "fp-cols2")}</td><td class="fp-box"><h3>SECTOR &amp; REGULATION</h3><ul>{sector}</ul></td></tr></table>' if row_a else ''}
- {banner}{routine_block}
-</div>"""
-
-
-_FP_CSS = """
-  @page :first { background:#f9e3d6; }
-  .fp-sheet{background:#f9e3d6;padding:10px 14px 8px;break-after:page !important;page-break-after:always !important;font-family:'PT Serif',Georgia,serif;color:#1b1a19}
-  .fp-sheet a{color:#1b1a19;text-decoration:none}
-  .fp-sheet table{width:100%;border-collapse:collapse}
-  .fp-sheet td{vertical-align:top}
-  .fp-top{border-bottom:3px double #2a2522}
-  .fp-top>tbody>tr>td{padding-bottom:6px;vertical-align:bottom}
-  .fp-wbox{width:19%;font-family:Arial,sans-serif;font-size:9px;border-top:2px solid #2a2522}
-  .fp-wbox h5{font-size:8px;letter-spacing:1px;margin:3px 0}
-  .fp-wbox td{border-bottom:1px solid #cdb3a4;padding:1px 0}
-  .fp-wbox td+td{text-align:right;font-weight:700}
-  .fp-mast{text-align:center}
-  .fp-name{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:29px;line-height:1;color:#a3161c;letter-spacing:-1px;white-space:nowrap}
-  .fp-tag,.fp-meta{font-family:Arial,sans-serif;font-size:8.5px;color:#5d544d}
-  .fp-meta{width:17%;text-align:right;line-height:1.5}
-  .fp-meta b{display:block;color:#1b1a19;font-size:9.5px}
-  .fp-skies{border-bottom:1px solid #2a2522}
-  .fp-sky{padding:5px 8px 6px;border-left:3px solid #a3161c;width:33%}
-  .fp-sky span{display:block;font:700 7.5px Arial,sans-serif;color:#a3161c;text-transform:uppercase;letter-spacing:.5px}
-  .fp-sky a{font-weight:700;font-size:11px;line-height:1.25}
-  .fp-main,.fp-row2{border-bottom:1px solid #2a2522}
-  .fp-main>tbody>tr>td,.fp-row2>tbody>tr>td{padding:7px 9px}
-  .fp-main>tbody>tr>td+td,.fp-row2>tbody>tr>td+td{border-left:1px solid #cdb3a4}
-  .fp-rail{width:20%}
-  .fp-side{width:27%}
-  .fp-rail h3,.fp-box h3,.fp-routine h3{font:800 8px Arial,sans-serif;letter-spacing:1px;background:#a3161c;color:#fff;padding:2px 6px;margin:0 0 5px}
-  .fp-routine h3{background:none;color:#a3161c;padding:0}
-  .fp-brief{border-bottom:1px solid #cdb3a4;padding-bottom:4px;margin-bottom:4px}
-  .fp-brief h4{font-size:10.5px;line-height:1.2;margin:0 0 2px}
-  .fp-brief p{font-size:9px;line-height:1.35;margin:0}
-  .fp-kick,.fp-src{font:7.5px/1.4 Arial,sans-serif;color:#5d544d;margin:2px 0}
-  .fp-sheet h2{font-size:14px;line-height:1.15;margin:1px 0 4px;font-weight:700}
-  .fp-sheet h2.fp-lead-h{font-size:21px;line-height:1.08}
-  .fp-sheet h2.fp-ban-h{font-size:18px;font-style:italic}
-  .fp-deck{font-style:italic;font-size:11.5px;line-height:1.35;margin:0 0 5px;color:#3c3631}
-  .fp-cols3{columns:3;column-gap:10px;column-rule:1px solid #cdb3a4;text-align:justify}
-  .fp-cols2{columns:2;column-gap:10px;column-rule:1px solid #cdb3a4;text-align:justify}
-  .fp-sheet p{font-size:9px;line-height:1.38;margin:0 0 3px}
-  .fp-watch{border-top:1px solid #cdb3a4;padding-top:3px}
-  .fp-second{border-top:2px solid #2a2522;margin-top:6px;padding-top:5px}
-  .fp-box{width:27%}
-  .fp-box ul{list-style:none;margin:0;padding:0}
-  .fp-box li{border-bottom:1px solid #cdb3a4;padding:3px 0}
-  .fp-box li a{font-weight:700;font-size:10px;line-height:1.2}
-  .fp-box li p{font-size:8.5px;margin:1px 0 0}
-  .fp-banner{padding:6px 9px;border-bottom:1px solid #2a2522}
-  .fp-routine{padding:5px 9px}
-  .fp-routine ul{columns:3;column-gap:12px;margin:0;padding:0;list-style:none}
-  .fp-routine li{font-size:8.5px;line-height:1.3;margin:0 0 2px}
-"""
-
-
 def _np_build_attachment(part_b_html: str, today, for_name: str = "",
                          masthead: str = "CareEdge Daily News",
-                         coverage_note: str = "", sections=None,
-                         front_html: str = "") -> str:
+                         coverage_note: str = "", sections=None) -> str:
     """Newspaper covering the sections the reader is subscribed to.
 
     send_credit_report.build_attachment() is hardcoded to five pages with an
@@ -5867,11 +5687,7 @@ def _np_build_attachment(part_b_html: str, today, for_name: str = "",
               if sid.upper() in sections]
     if not active:                      # nobody subscribed to anything
         active = [(_NP_PAGES[0][0], _NP_PAGES[0][1])]
-    # front_html: a newspaper-style front page (see _np_front_page) goes
-    # first; the section pages then all use the plain page header and are
-    # numbered from 2.
-    off = 1 if front_html else 0
-    n_pages = len(active) + off
+    n_pages = len(active)
 
     nav = "".join(
         f'<a href="#pg{i}">{t}</a>' for i, (_sid, t) in enumerate(active, 1))
@@ -5879,11 +5695,11 @@ def _np_build_attachment(part_b_html: str, today, for_name: str = "",
     strap_names = {"s1": "S1 Watchlist", "s2": "S2 Sector", "s3": "S3 Macro"}
     strap = " &middot; ".join(strap_names[sid] for sid, _t in active)
 
-    pages = front_html
+    pages = ""
     for idx, (sid, title) in enumerate(active, 1):
-        pnum = str(idx + off)
+        pnum = str(idx)
         content = buckets.get(sid) or empty
-        if idx == 1 and not off:
+        if idx == 1:
             pages += f"""
 <div class="news-page front-page" id="pg1">
   <div class="mast-top">
@@ -5913,7 +5729,7 @@ def _np_build_attachment(part_b_html: str, today, for_name: str = "",
 </div>"""
         else:
             pages += f"""
-<div class="news-page" id="pg{pnum}{'s' if off else ''}">
+<div class="news-page" id="pg{pnum}">
   <div class="page-header">
     <div class="ph-meta">{date_str} &bull; Internal Use Only</div>
     <div class="ph-title">{title}</div>
@@ -5927,7 +5743,7 @@ def _np_build_attachment(part_b_html: str, today, for_name: str = "",
   </div>
 </div>"""
 
-    out = f"""<!DOCTYPE html>
+    return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <title>{_esc(masthead)} — {date_str}</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -6026,9 +5842,6 @@ def _np_build_attachment(part_b_html: str, today, for_name: str = "",
   @media print {{ body{{background:#fff}} .news-page{{box-shadow:none;margin-bottom:0}} }}
 </style></head>
 <body><div class="newspaper">{pages}</div></body></html>"""
-    if front_html:
-        out = out.replace("</style>", _FP_CSS + "</style>", 1)
-    return out
 
 
 def _np_rebrand(html: str) -> str:
@@ -6917,7 +6730,6 @@ def main() -> None:
             "part_b": part_b, "top5": top5,
             "sections": set(p.get("sections") or ()),
             "digest": _mech_digest(person_items, len(p.get("companies") or [])),
-            "items": person_items,
         }
 
     takeaways, summaries = _ai_mail_body_content(
@@ -6955,16 +6767,8 @@ def main() -> None:
         blurb = summaries.get(email, "") or v["digest"]
         part_c = _np_partc(top5, now.strftime("%d %B %Y"), email_takeaways, blurb)
         body = _np_rebrand(_scr.build_email(part_c, today, _summary))
-        # Newspaper-style front page: test sends only until the desk
-        # switches it on for everyone with team.json "front_page": true.
-        front = ""
-        if test_emails or team.get("front_page", False):
-            try:
-                front = _np_front_page(v["items"], section_takeaways, today, who, masthead)
-            except Exception as exc:
-                print(f"[front-page] skipped (non-fatal): {exc}")
         attachment = _np_rebrand(_np_build_attachment(
-            part_b, today, who, masthead, coverage_note, v["sections"], front_html=front))
+            part_b, today, who, masthead, coverage_note, v["sections"]))
         # Each edition is built from that reader's own entities, so name it.
         # Uses the neutral MAIL_FROM_NAME, not the "CareEdge Daily News"
         # masthead: the subject is the one thing every spam/anti-phish
