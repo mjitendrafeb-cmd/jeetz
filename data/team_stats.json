@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "fetched": 2449,
-  "delivered_pool": 112,
-  "junk": 1908,
-  "geo": 5,
-  "stale": 159,
-  "dup": 97,
-  "sections": {
-   "S1": 89,
-   "S2": 14,
-   "S3": 9
-  },
-  "mails": 40,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 30,
-   "Watchlist (Google)": 1041,
-   "BSE Financials": 0,
-   "Telegram": 56,
-   "Web Scraper": 940,
-   "Rating Agencies": 2
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Dilip Buildcon Reports 17% Revenue Growth As Renewable Energy And Transmission Drive INR 33,081 Crore Order Bo",
-    "Ambit prefers largecaps over midcaps for the next two quarters",
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Samsung Electronics Announces Third Quarter 2026 Results",
-    "Indo-MIM Q2FY27 Results: Net profit up 97% YoY to \u20b92,152 crore",
-    "Earnings call transcript: Eicher Motors posts record q2 2027 results By Investing.com",
-    "Satin Creditcare Network (NSEI:SATIN) - Stock Analysis",
-    "Q2 results 2026 today: Eternal, Adani Green, Indian Hotels among 38 firms to announce quarterly earnings",
-    "Paytm profit jumps to Rs 225 crore as revenue rises 28 per cent",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Crisil ESG Ratings & Analytics",
-    "Karnataka HC: Prevent removal of sacred thread for CET",
-    "Australia plans stricter AI regulations after an OpenAI AI agent reportedly accessed its Medicare medical stat",
-    "#MintMarkets | Indian stock markets opened on a mixed note today",
-    "US intelligence has reportedly identified detailed Iranian plans for potential attacks on US soil, including t",
-    "Here is a look at petrol and diesel prices in major cities as of November 17",
-    "Cyclone Akvan Live Tracker: IMD Warns Of Heavy Rains And Strong Winds As Akvan Approaches Andhra Pradesh And T",
-    "Microsoft has explained the technical failures behind the global Microsoft 365 outage on November 12, saying a",
-    "Delhi's Bhikaji Cama Place has added a multi-level parking facility with the capacity to accommodate 432 cars ",
-    "India is set to send drug inspectors to the World Health Organization headquarters in Geneva starting next yea"
-   ],
-   "junk": [
-    "Large banks raise FD rates by up to 50 bps; highest return at 7.55%",
-    "5PAISA Share Price Today - 5Paisa Capital on NSE/BSE",
-    "5Paisa Capital Share Price",
-    "AU SFB Raises FCNR Deposit Rates To 7.40% And NRE FD Rates To 7.60%",
-    "BoB, IOB, Central Bank Of India, Axis Bank And Three Others Revise FD Rates",
-    "AXIS BANK LIMITED Option Chain - Live AXIS BANK LIMITED Option Chain Data, OI & Price",
-    "Axis Bank - FIIs are back! Jefferies lists 11 stocks that can be the biggest beneficiaries",
-    "BAJAJ FINANCE LIMITED Option Chain - Live BAJAJ FINANCE LIMITED Option Chain Data, OI & Price",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Bank of India Share Price - Live NSE: BANKINDIA Stock Price & Chart",
-    "Bank of India Option Chain",
-    "Senior Citizen FD Rates: BoB vs BOI vs IOB - Which bank offers highest interest on special FDs?",
-    "Canara Bank Option Chain",
-    "Canara Bank is Rated Hold by MarketsMOJO",
-    "444-Day FD Rates For Senior Citizens: SBI, IOB, Canara Bank And Central Bank Compared",
-    "Capital Small Finance Bank Ltd is Rated Hold",
-    "Capital Small Finance Bank Ltd is Rated Hold by MarketsMOJO",
-    "Why Is HG Capital Trust plc (LSE:HGT) Moving Within [FTSE 350]?",
-    "Ceejay Finance Ltd Upgraded to Sell by MarketsMOJO Amid Mixed Technical and Fundamental Signals",
-    "Comfort Fincap Share Price"
-   ]
-  }
- },
- {
   "date": "2026-11-20",
   "fetched": 2640,
   "delivered_pool": 160,
@@ -2188,6 +2115,79 @@
     "Groww Arbitrage Fund - Regular Plan - Growth",
     "Groww Short Term Fund - Regular Plan - Fortnightly IDCW Payout",
     "Can Fin Homes Ltd. is Rated Hold by MarketsMOJO"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "fetched": 2631,
+  "delivered_pool": 138,
+  "junk": 1300,
+  "geo": 25,
+  "stale": 608,
+  "dup": 366,
+  "sections": {
+   "S1": 114,
+   "S2": 10,
+   "S3": 14
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 27,
+   "Watchlist (Google)": 1177,
+   "BSE Financials": 0,
+   "Telegram": 61,
+   "Web Scraper": 361,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Tesla shares rose 6% after its website listed China among markets eligible for monthly supervised FSD subscrip",
+    "Microsoft Teams, Outlook and OneDrive face disruptions due to an Azure Front Door networking glitch affecting ",
+    "The U.S. Department of Labor\u2019s finalised prevailing wage rule\u2014taking effect on February 9, 2027\u2014raises minimum",
+    "Trump\u2019s proposed $103,265 ( \u20b995.4 lakh) H-1B fee could leave 55,000 US visa slots unused annually, reducing ne",
+    "#WATCH | Is Goa\u2019s property boom finally cracking",
+    "#MintExplainer | How is AI-assisted cheating changing campus recruitment",
+    "IndiGo\u2019s parent, InterGlobe Aviation, closed down 1.4% after a Microsoft Azure outage led to hundreds of fligh",
+    "[FCSS Premium Update]",
+    "\u201cIn investing, what is comfortable is rarely profitable.\u201d - Dr",
+    "Founder mode no longer works at Nvidia",
+    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
+    "Listing of further issues of securities",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Silver has plunged about 65% from its January 2026 record, with prices near $42.58 an ounce and domestic futur",
+    "#MintExplainer | The acquisition gives ixigo access to Yatra\u2019s corporate travel business, more than 1,300 ente",
+    "#MintPremium | Couples don't need to agree on risk appetite to build a balanced portfolio",
+    "#MintPremium | A projected 60% slump in pyroxasulfone sales, weak CSM demand and sustained margin pressure are",
+    "Stock split: Navin Fluorine has announced the sub-division or stock split in the ratio of 1:1",
+    "Indiam stock markets have already factored in the possibility of a deal, and investors will now focus on which",
+    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB"
+   ],
+   "junk": [
+    "Settlement Order in the matter of Axis Securities Limited",
+    "Appeal No. 7186 of 2026 filed by Keshav",
+    "Appeal No. 7185 of 2026 filed by Radheshyam Kusawaha",
+    "Settlement Order in the matter of PL Capital Markets Private Limited",
+    "Final Order in respect of Oro Financial Consultants Private Limited",
+    "Appeal No. 7184 of 2026 filed by Sahundala",
+    "Appeal No. 7183 of 2026 filed by Sristi Nimodia",
+    "Appeal No. 7182 of 2026 filed by Surajit Rout",
+    "Appeal No. 7181 of 2026 filed by Abhishek Kumar Shaw",
+    "Appeal No. 7180 of 2026 filed by Ajay Pratap Singh",
+    "Appeal No. 7179 of 2026 filed by Ajay Pratap Singh",
+    "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of ",
+    "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Future",
+    "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the m",
+    "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technolo",
+    "Completion of Recovery Certificate No",
+    "Appeal No. 7178 of 2026 filed by Babulal Sahu",
+    "Appeal No. 7177 of 2026 filed by Noushad Ali",
+    "Notice of Demand issued under RC No",
+    "Baid Finserv Share Price"
    ]
   }
  }
