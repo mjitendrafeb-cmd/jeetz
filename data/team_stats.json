@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "fetched": 2533,
-  "delivered_pool": 189,
-  "junk": 1605,
-  "geo": 12,
-  "stale": 295,
-  "dup": 288,
-  "sections": {
-   "S1": 157,
-   "S2": 14,
-   "S3": 18
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 19,
-   "Watchlist (Google)": 889,
-   "BSE Financials": 0,
-   "Telegram": 45,
-   "Web Scraper": 163,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "IMD issues \u2018orange\u2019 alert for Andhra Pradesh, Odisha, Telangana as Cyclonic Storm Akvan intensifies",
-    "Former U.S. Securities and Exchange Commission (SEC) Chair Gary Gensler has issued a stark warning that the bi",
-    "Reliance Group will invest \u20b91,600 crore to establish a Campa Cola beverage manufacturing plant in Karnataka's ",
-    "Who is Travis Kalanick? What Uber co-founder is planning after Jensen Huang episode at Nvidia; details here",
-    "GRAP-III restrictions lifted in and around Delhi-NCR as air quality improves; Stage I and II curbs to remain i",
-    "WATCH | PM Narendra Modi picks up the Indian flag used as the spot marker as QUAD leaders arrive for the meeti",
-    "Stock Market Recovery: Key Factors That Could Drive a Turnaround in India",
-    "LAST CALL - You only have 1 more day to buy WCR 2026 with",
-    "WCR 2026 PART 2 is now Published",
-    "Free Is Toxic \u2013 a Truth Americans Know, but Indians Do Not",
-    "Listing of further issues of securities",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Anthropic has raised $81.3 billion for its initial public offering (IPO), with each share priced at $83, much ",
-    "All about the Cambay offshore block at the centre of Vedanta chair Anil Agarwal's tiff with the govt",
-    "Intel has begun another round of job cuts, extending a sweeping restructuring effort under chief executive Lip",
-    "The Cambridge Dictionary has named \u2018human\u2019 its word of the year for 2026, reflecting growing global debates ov",
-    "Mukesh Ambani-led Reliance is exploring plans to build a 1,600-satellite broadband network that could emerge a",
-    "WATCH | The United States and South Korea have issued urgent cybersecurity advisories after a cybersecurity fi",
-    "Finances of Panchayati Raj Institutions"
-   ],
-   "junk": [
-    "EPL Ltd fixes Nov 20 record date for maturity of \u20b960 crore commercial papers",
-    "Deka MSCI Ger.Cl.Ch.ESG CTB UEI (D6RT.HA) latest stock news and headlines",
-    "Broad-Based Technical Strength Lifts A.K.Capital Services Ltd to 52-Week High of Rs 2006.1",
-    "Broad-Based Technical Strength Lifts A.K.Capital Services Ltd to 52-Week High of Rs 1980",
-    "Bank of India Share Price Today Up 4%",
-    "Canara Bank Upgraded to Buy by MarketsMOJO on Strong Fundamentals and Valuation",
-    "High Ground movie showing at Harrah\u2019s Tahoe fundraiser for Sierra Cub",
-    "Brenham Cub soccer program to host alumni 7-on-7 event",
-    "Comfort Fincap Share Price",
-    "Equitas Small Finance Bank Share Price Target at Rs 75: Motilal Oswal Financial Services",
-    "HDFC MF announces IDCW record date under Arbitrage Fund",
-    "How Far Will Fairfax Financial (TSX:FFH) Go as It Pursues a Major Indian Bank?",
-    "IL&FS Engineering & Construction Co Ltd is Rated Strong Sell",
-    "IL&FS Investment Managers Ltd Upgraded to Sell on Technical Improvements Despite Weak Fundamentals",
-    "Broad-Based Technical Strength Lifts Karnataka Bank Ltd to 52-Week High of Rs 370.5",
-    "L&T Finance Share Price Target at Rs 325: ICICI Securities",
-    "Cricket match squads",
-    "Navi Nifty REITs & Realty Index Reg Gr NAV, Mutual Fund Returns & Scheme History",
-    "PNB Share Price",
-    "PNB Share Price Today Up 4%"
-   ]
-  }
- },
- {
   "date": "2026-11-23",
   "fetched": 2803,
   "delivered_pool": 288,
@@ -2188,6 +2115,79 @@
     "Stock Of The Day Buy HDFC Bank Futures: SL 865 Tgt 883, 890, 898 FIIs favourite stock Buy Bajaj Finance Future",
     "Buy, Sell Or Hold: LIC Housing, Suzlon, Muthoot Finance, Bank of Baroda, IRFC, Jio Financial",
     "Canara Bank Concludes Nationwide Canara Premier League 4.0."
+   ]
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "fetched": 2853,
+  "delivered_pool": 395,
+  "junk": 907,
+  "geo": 25,
+  "stale": 51,
+  "dup": 1172,
+  "sections": {
+   "S1": 344,
+   "S2": 25,
+   "S3": 26
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 32,
+   "Watchlist (Google)": 1560,
+   "BSE Financials": 21,
+   "Telegram": 108,
+   "Web Scraper": 187,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Conversion/Switch of Government of India Dated Securities",
+    "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for b",
+    "From traditional savings to equity markets, Indian investors are embracing a new era of financialisation",
+    "Merritronix Nine Monthly Results, Nine Monthly Earnings for Merritronix",
+    "IC Electricals Co. Nine Monthly Results, Nine Monthly Earnings for IC Electricals Co.",
+    "Dolat Algotech redeems \u20b95 crore commercial paper on due date",
+    "BANKINDIA Stock Price and Chart",
+    "KC Spotlight",
+    "Inside the markets",
+    "BJP a mission to serve nation, its people: MP Sat Sharma",
+    "Siddaramaiah urges DK Shivakumar to implement Karnataka caste survey report",
+    "Navi Mumbai International (NMI) (VANM) live departures",
+    "Devendra Fadnavis approves 34.89 km Metro Line 8 connecting Mumbai and Navi Mumbai airports",
+    "Maharashtra: Man kills wife after argument, eight-year-old son alerts Navi Mumbai Police",
+    "Second Hand 2016 BMW X1 sDrive20d Expedition for sale at Rs. 12,75,000 in Navi Mumbai.",
+    "Navi Mumbai families who gave up land for planned city 3 decades ago still await legal recognition for ho",
+    "The Future of Campus Recreation in 2027",
+    "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as invest",
+    "Nifty prediction for tomorrow: Experts said that Nifty 50 index is likely to remain in consolidation phase in ",
+    "Voltamp Transformers received a \u20b9341.5 crore order from GETCO to design, manufacture, test and supply power tr"
+   ],
+   "junk": [
+    "Appeal No. 7189 of 2026 filed by Ajay Singh",
+    "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+    "Appeal No. 7187 of 2026 filed by Akshay Naresh Sikchi",
+    "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
+    "Settlement order In the matter of Stakeboat Capital Trust II",
+    "Release Order dated December 16, 2026 issued under RC No",
+    "Notice of Demand Issued under RC No",
+    "Release Order dated December 16, 2026 issued under RC No",
+    "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15936 of 2026 dated December 15, 2026 against M",
+    "Notice of Attachment of Demat Account and Mutual Fund Folio(s) 15934 of 2026 dated December 15, 2026 against M",
+    "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mis",
+    "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Shar",
+    "Notice of Demand Issued under RC No",
+    "Notice of Demand Issued under RC No",
+    "AU Small Finance Bank increases FD, RD rates: Which tenures now offer up to 8.10% interest",
+    "AU Small Finance Bank increases FD, RD rates: Which tenures now offer up to 8.10% interest - CNBC TV18",
+    "Hwang Bom-i Looks Cute at 14th International Film Awards",
+    "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun ",
+    "Yahoo! Finance Canada: Groww Value Dir Mn IDCW-P (0P00019W5Y.BO) Stock Forum & Discussion - Yahoo Finance",
+    "Groww Aggressive Hybrid Fund-Regular Plan - IDCW Payout"
    ]
   }
  }
