@@ -83,6 +83,10 @@
   "segment": "Corporate",
   "updated": "2026-11-30"
  },
+ "asbl": {
+  "segment": "Corporate",
+  "updated": "2026-12-21"
+ },
  "asirvad micro finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-25"
@@ -419,6 +423,10 @@
   "segment": "Corporate",
   "updated": "2026-10-01"
  },
+ "hinduja leyland finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-21"
+ },
  "home first finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-08-29"
@@ -525,7 +533,7 @@
  },
  "keertana finserv": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-17"
+  "updated": "2026-12-21"
  },
  "kilitch healthcare": {
   "segment": "Corporate",
@@ -647,6 +655,10 @@
   "segment": "Corporate",
   "updated": "2026-10-01"
  },
+ "mufin green finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-21"
+ },
  "muthoot capital services": {
   "segment": "NBFC/HFC",
   "updated": "2026-10-15"
@@ -658,6 +670,10 @@
  "muthoot housing finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-25"
+ },
+ "muthoot mcred": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-21"
  },
  "muthoot mercantile": {
   "segment": "Corporate",
@@ -891,6 +907,10 @@
   "segment": "Corporate",
   "updated": "2026-09-11"
  },
+ "share securities": {
+  "segment": "Corporate",
+  "updated": "2026-12-21"
+ },
  "shivalik small finance bank": {
   "segment": "Bank/FI",
   "updated": "2026-11-30"
@@ -1050,6 +1070,10 @@
  "vikabh securities": {
   "segment": "Corporate",
   "updated": "2026-10-01"
+ },
+ "vision foundation of": {
+  "segment": "Corporate",
+  "updated": "2026-12-21"
  },
  "vision infra equipment solutions": {
   "segment": "Corporate",

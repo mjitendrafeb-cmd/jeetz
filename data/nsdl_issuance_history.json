@@ -1,6 +1,128 @@
 {
  "records": [
   {
+   "isin": "INS32KM12013",
+   "issuer": "VISION FOUNDATION OF INDIA",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 9.0,
+   "coupon": null,
+   "tenure_years": 0.5,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": []
+  },
+  {
+   "isin": "INE932X07080",
+   "issuer": "SHARE INDIA SECURITIES LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 25.0,
+   "coupon": 9.95,
+   "tenure_years": 1.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 318,
+   "ratings": [
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE146O08456",
+   "issuer": "HINDUJA LEYLAND FINANCE LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 50.0,
+   "coupon": 9.1,
+   "tenure_years": 11.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 189,
+   "ratings": [
+    "CRISIL AA+"
+   ]
+  },
+  {
+   "isin": "INE146O08449",
+   "issuer": "HINDUJA LEYLAND FINANCE LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 65.0,
+   "coupon": 9.1,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 214,
+   "ratings": [
+    "CRISIL AA+"
+   ]
+  },
+  {
+   "isin": "INE932X07098",
+   "issuer": "SHARE INDIA SECURITIES LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 75.0,
+   "coupon": 9.9,
+   "tenure_years": 1.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 313,
+   "ratings": [
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE08KJ07241",
+   "issuer": "MUFIN GREEN FINANCE LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 150.0,
+   "coupon": 10.85,
+   "tenure_years": 1.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 408,
+   "ratings": [
+    "Acuite Ratings And Research Limited A"
+   ]
+  },
+  {
+   "isin": "INE101Q07CD1",
+   "issuer": "MUTHOOT MCRED LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 300.0,
+   "coupon": 9.35,
+   "tenure_years": 3.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 239,
+   "ratings": [
+    "ICRA A"
+   ]
+  },
+  {
+   "isin": "INE05O307102",
+   "issuer": "ASBL PRIVATE LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 307.0,
+   "coupon": 19.5,
+   "tenure_years": 4.0,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": 1254,
+   "ratings": []
+  },
+  {
+   "isin": "INE0NES07360",
+   "issuer": "KEERTANA FINSERV LIMITED",
+   "allotment_date": "2026-12-18",
+   "amount_cr": 700.0,
+   "coupon": 11.1,
+   "tenure_years": 1.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 433,
+   "ratings": [
+    "Acuit\u00e9 A-"
+   ]
+  },
+  {
    "isin": "INE2ZRV07010",
    "issuer": "SHREE DURGADI GREEN ENERGY PRIVATE LIMITED",
    "allotment_date": "2026-12-01",
