@@ -69,7 +69,7 @@
  },
  "ambium finserve": {
   "segment": "Corporate",
-  "updated": "2026-10-10"
+  "updated": "2026-12-22"
  },
  "amrit malwa capital": {
   "segment": "NBFC/HFC",
@@ -202,6 +202,10 @@
  "cholamandalam investment and finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-02"
+ },
+ "cl educate": {
+  "segment": "Corporate",
+  "updated": "2026-12-22"
  },
  "claymont ventures": {
   "segment": "Corporate",
@@ -449,7 +453,7 @@
  },
  "iifl finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-06"
+  "updated": "2026-12-22"
  },
  "iifl samasta finance": {
   "segment": "NBFC/HFC",
@@ -471,9 +475,13 @@
   "segment": "PSU",
   "updated": "2026-10-01"
  },
+ "indian renewable energy development agency": {
+  "segment": "PSU",
+  "updated": "2026-12-22"
+ },
  "infradebt": {
   "segment": "Corporate",
-  "updated": "2026-09-29"
+  "updated": "2026-12-22"
  },
  "inox clean energy": {
   "segment": "Corporate",
@@ -737,7 +745,7 @@
  },
  "nuvama wealth finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-11-25"
+  "updated": "2026-12-22"
  },
  "onward solar power": {
   "segment": "Corporate",
@@ -801,7 +809,7 @@
  },
  "power finance": {
   "segment": "PSU",
-  "updated": "2026-11-30"
+  "updated": "2026-12-22"
  },
  "power grid of": {
   "segment": "PSU",
@@ -869,7 +877,7 @@
  },
  "rupeek capital": {
   "segment": "NBFC/HFC",
-  "updated": "2026-08-26"
+  "updated": "2026-12-22"
  },
  "saarathi finance and credit": {
   "segment": "NBFC/HFC",
@@ -974,6 +982,10 @@
  "svl": {
   "segment": "Corporate",
   "updated": "2026-09-29"
+ },
+ "taanvi royal city": {
+  "segment": "Corporate",
+  "updated": "2026-12-22"
  },
  "tablespace technologies": {
   "segment": "Corporate",

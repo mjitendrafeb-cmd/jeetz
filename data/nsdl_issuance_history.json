@@ -1,6 +1,181 @@
 {
  "records": [
   {
+   "isin": "INE0RU307304",
+   "issuer": "AMBIUM FINSERVE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 25.0,
+   "coupon": 11.3,
+   "tenure_years": 2.1,
+   "band": "BBB band",
+   "segment": "Corporate",
+   "spread_bps": 449,
+   "ratings": [
+    "CareEdge BBB-"
+   ]
+  },
+  {
+   "isin": "INE0DG907404",
+   "issuer": "RUPEEK CAPITAL PRIVATE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 40.0,
+   "coupon": 10.0,
+   "tenure_years": 1.5,
+   "band": "BBB band",
+   "segment": "NBFC/HFC",
+   "spread_bps": 322,
+   "ratings": [
+    "CRISIL BBB+"
+   ]
+  },
+  {
+   "isin": "INE201M07018",
+   "issuer": "CL EDUCATE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 100.0,
+   "coupon": 11.9,
+   "tenure_years": 4.0,
+   "band": "BBB band",
+   "segment": "Corporate",
+   "spread_bps": 486,
+   "ratings": [
+    "ICRA BBB"
+   ]
+  },
+  {
+   "isin": "INE918K07RL2",
+   "issuer": "NUVAMA WEALTH FINANCE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 120.0,
+   "coupon": null,
+   "tenure_years": 7.3,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "ICRA AA"
+   ]
+  },
+  {
+   "isin": "INE321407012",
+   "issuer": "TAANVI ROYAL CITY PRIVATE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 127.0,
+   "coupon": 18.5,
+   "tenure_years": 5.0,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": 1134,
+   "ratings": [
+    "Acuite Ratings And Research Limited B"
+   ]
+  },
+  {
+   "isin": "INE530B07708",
+   "issuer": "IIFL FINANCE LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 500.0,
+   "coupon": 9.7,
+   "tenure_years": 2.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 289,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE202E08334",
+   "issuer": "INDIAN RENEWABLE ENERGY DEVELOPMENT AGENCY LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 636.0,
+   "coupon": 8.47,
+   "tenure_years": 10.0,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 121,
+   "ratings": [
+    "IND-Ra AAA",
+    "ICRA AAA"
+   ]
+  },
+  {
+   "isin": "INE134E08OP5",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 847.0,
+   "coupon": 8.05,
+   "tenure_years": 20.0,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 79,
+   "ratings": [
+    "CRISIL AAA",
+    "ICRA AAA",
+    "CareEdge AAA"
+   ]
+  },
+  {
+   "isin": "INE134E08ON0",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 847.0,
+   "coupon": 8.05,
+   "tenure_years": 10.0,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 79,
+   "ratings": [
+    "CRISIL AAA",
+    "ICRA AAA"
+   ]
+  },
+  {
+   "isin": "INE134E08OO8",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 847.0,
+   "coupon": 8.05,
+   "tenure_years": 15.0,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 79,
+   "ratings": [
+    "CRISIL AAA",
+    "ICRA AAA",
+    "CareEdge AAA"
+   ]
+  },
+  {
+   "isin": "INE537P07943",
+   "issuer": "INDIA INFRADEBT LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 2500.0,
+   "coupon": 8.5475,
+   "tenure_years": 6.0,
+   "band": "AAA",
+   "segment": "Corporate",
+   "spread_bps": 139,
+   "ratings": [
+    "ICRA AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE134E08OM2",
+   "issuer": "POWER FINANCE CORPORATION LIMITED",
+   "allotment_date": "2026-12-21",
+   "amount_cr": 3000.0,
+   "coupon": 8.06,
+   "tenure_years": 10.0,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 80,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
    "isin": "INS32KM12013",
    "issuer": "VISION FOUNDATION OF INDIA",
    "allotment_date": "2026-12-18",
