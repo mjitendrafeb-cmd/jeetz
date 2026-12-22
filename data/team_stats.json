@@ -1,80 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "fetched": 2803,
-  "delivered_pool": 288,
-  "junk": 1588,
-  "geo": 12,
-  "stale": 84,
-  "dup": 579,
-  "sections": {
-   "S1": 237,
-   "S2": 27,
-   "S3": 24
-  },
-  "mails": 39,
-  "failed": [
-   "Anushka.Bothra@careedge.in"
-  ],
-  "source_summary": {
-   "RBI RSS": 19,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 27,
-   "Watchlist (Google)": 1338,
-   "BSE Financials": 20,
-   "Telegram": 91,
-   "Web Scraper": 186,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "Microsoft CEO Satya Nadella said a previously undetected bug caused last week\u2019s Outlook outage and acknowledge",
-    "Anthropic raised $81 billion in IPO despite $104 billion loss: Why Wall Street is betting big on Claude",
-    "All about the Cambay offshore block at the centre of Vedanta chair Anil Agarwal's tiff with the govt",
-    "Intel has begun another round of job cuts, extending a sweeping restructuring effort under chief executive Lip",
-    "The Cambridge Dictionary has named \u2018human\u2019 its word of the year for 2026, reflecting growing global debates ov",
-    "Mukesh Ambani-led Reliance is exploring plans to build a 1,600-satellite broadband network that could emerge a",
-    "WATCH | The United States and South Korea have issued urgent cybersecurity advisories after a cybersecurity fi",
-    "Stock Market Recovery: Key Factors That Could Drive a Turnaround in India",
-    "Listing of further issues of securities",
-    "Record FPI buying may leave Dec flows muted; correction likely: Analysts",
-    "DIIs sell \u20b955,570 cr in Nov, FPIs buy \u20b994,230 cr: Tactical or behavioural?",
-    "Gadkari urges all states to allow bike taxis on aggregator platforms",
-    "DA hike: Jharkhand, Mizoram, Odisha govts increase dearness allowance",
-    "Small-ticket loans are rising, but so are defaults: 5 ways borrowers can avoid falling into debt trap",
-    "Meta suspends plan to issue new shares to Mark Zuckerberg amid Delaware lawsuit: Why investors are challenging",
-    "'Let's move forward': Nvidia interim CEO Kress announces pay raises at first all-hands meeting since Huang's e",
-    "Allana bets on meat-sourcing edge to crack India's pet-food market",
-    "Style Union parent Nexon raises \u20b9485 crore from Venturi, Elev8 Venture",
-    "In GCC race, Cognizant bets on reskilling talent, Infosys on rewiring legacy tech"
-   ],
-   "junk": [
-    "AK Capital Services Ltd. Share Price Today Near Yearly High",
-    "Broad-Based Technical Strength Lifts A.K.Capital Services Ltd to 52-Week High of Rs 2006.1",
-    "The comeback club: ICICI Bank, Kotak Mahindra Bank, Bajaj Finance and Adani Port recovered up to 50% from thei",
-    "Bajaj Finance Ltd Sees Sharp Open Interest Surge Amid Mixed Market Signals",
-    "Bank Of India Upgraded to Buy: Comprehensive Analysis of Quality, Valuation, Financial Trend, and Technicals",
-    "Bank of India Share Price Today Up 4%",
-    "Canara Bank Sees Significant Open Interest Surge Amid Mixed Price Action",
-    "Canara Bank Upgraded to Buy by MarketsMOJO on Strong Fundamentals and Valuation",
-    "Canara Bank Sees Significant Open Interest Surge Amid Mixed Market Signals",
-    "Why Could HG Capital Trust (LSE:HGT) Matter as Rate Expectations Shift?",
-    "High Ground movie showing at Harrah\u2019s Tahoe fundraiser for Sierra Cub",
-    "Comfort Fincap Share Price",
-    "ESAF Small Finance Bank (ESAFSFB) Share Price Hits Fresh 52-Week High at Rs 48.25",
-    "Edelweiss Msci India Domestic & World Healthcare 45 Index Fund - Regular Plan - Growth",
-    "Relaxo Footwears Share Price Target at Rs 316: IDBI Capital",
-    "How Far Will Fairfax Financial (TSX:FFH) Go as It Pursues a Major Indian Bank?",
-    "IndusInd Bank Share Price - Live NSE: INDUSINDBK Stock Price & Chart",
-    "IL&FS Engineering & Construction Co Ltd is Rated Strong Sell",
-    "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
-    "Broad-Based Technical Strength Lifts Karnataka Bank Ltd to 52-Week High of Rs 370.5"
-   ]
-  }
- },
- {
   "date": "2026-11-24",
   "fetched": 1859,
   "delivered_pool": 103,
@@ -2188,6 +2113,79 @@
     "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun ",
     "Yahoo! Finance Canada: Groww Value Dir Mn IDCW-P (0P00019W5Y.BO) Stock Forum & Discussion - Yahoo Finance",
     "Groww Aggressive Hybrid Fund-Regular Plan - IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "fetched": 2470,
+  "delivered_pool": 141,
+  "junk": 996,
+  "geo": 24,
+  "stale": 707,
+  "dup": 422,
+  "sections": {
+   "S1": 115,
+   "S2": 19,
+   "S3": 7
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 28,
+   "Watchlist (Google)": 815,
+   "BSE Financials": 0,
+   "Telegram": 48,
+   "Web Scraper": 341,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Indian equities closed mostly flat as rising oil prices and US rate concerns weighed on sentiment",
+    "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as invest",
+    "Nifty prediction for tomorrow: Experts said that Nifty 50 index is likely to remain in consolidation phase in ",
+    "Voltamp Transformers received a \u20b9341.5 crore order from GETCO to design, manufacture, test and supply power tr",
+    "#MintPremium | The India-EU FTA lowers retail prices of European wines, challenging Indian producers in premiu",
+    "\u201cThe single greatest edge an investor can have is a long-term orientation.\u201d - Seth Klarman In a market obsesse",
+    "SC Agrotech consider Rs. 300 Cr Fundraising",
+    "Five top performers from IEM Money Multiplier's Street Talk category",
+    "Interview: Anil Kulkarni\u2019s Manufacturing Journey with Poojaa Precision Engineering",
+    "Listing of further issues of securities",
+    "Listing of further issue of Lloyds Engineering Works Limited",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Appeal No. 7200 & 7201 of 2026 filed by Haribhajan Meena",
+    "IBM has reportedly cut 230 jobs at its Costa Rica outsourcing hub\u2014150 in Workforce Management and 80 in Global",
+    "The U.S. House has passed the Connected Vehicle Security Act by 405\u20137\u2014a day after unanimous Senate approval\u2014se",
+    "The Trump administration has finalised a Labor Department rule raising prevailing wage benchmarks for H-1B and",
+    "BNP Paribas said that Radhakishan Damani-owned DMart faces growing competition from quick-commerce companies a",
+    "#MintPremium | BPCL has approved a \u20b91.27 trillion integrated refinery and petrochemical complex at Ramayapatna",
+    "Netweb Technologies shares rose as much as 4.3% amid investor interest in India\u2019s AI and data centre expansion",
+    "Orchid Pharma to approve preferential share at ~1069 for 375 cr on Jan 8, 2027"
+   ],
+   "junk": [
+    "360 One Wam Ltd. Share Price Today - 360 One Wam Ltd. Stock Price Live NSE/BSE",
+    "Understanding 360 ONE WAM's ESG Score of 77.6 from SES ESG Research",
+    "AU Small Finance Bank increases FD, RD rates: Which tenures now offer up to 8.10% interest",
+    "AU Small Finance Bank increases FD, RD rates: Which tenures now offer up to 8.10% interest - CNBC TV18",
+    "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE",
+    "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+    "Hwang Bom-i Looks Cute at 14th International Film Awards",
+    "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun ",
+    "Yahoo! Finance Canada: Groww Value Dir Mn IDCW-P (0P00019W5Y.BO) Stock Forum & Discussion - Yahoo Finance",
+    "Groww Short Term Fund - Regular Plan - Growth",
+    "Groww Aggressive Hybrid Fund-Regular Plan - IDCW Payout",
+    "Edelweiss Consumption Fund - Regular Plan - Growth",
+    "Edelweiss Recently Listed IPO Fund - Regular Plan - Growth",
+    "Edelweiss Multi Asset Allocation Fund- Regular Plan Growth",
+    "Edelweiss Multi Asset Omni Fund of Fund - Regular Plan - IDCW Payout",
+    "Edelweiss Business Cycle Fund - Regular Plan - Growth",
+    "Edelweiss Overnight Fund - Regular Plan - Annual IDCW Payout",
+    "Edelweiss ELSS Tax Saver Fund- IDCW Payout",
+    "Edelweiss Recently Listed IPO Fund - Regular Plan - IDCW - Payout",
+    "Edelweiss Ultra Short to Short Term Fund - Regular Plan - Growth"
    ]
   }
  }
