@@ -1,6 +1,356 @@
 {
  "records": [
   {
+   "isin": "INE0LWH07195",
+   "issuer": "CSA INVESTMENTS PRIVATE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 4.0,
+   "coupon": 14.5,
+   "tenure_years": 3.0,
+   "band": "Below investment grade",
+   "segment": "Corporate",
+   "spread_bps": 759,
+   "ratings": [
+    "CRISIL B-"
+   ]
+  },
+  {
+   "isin": "INE549K07KF2",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 6.0,
+   "coupon": null,
+   "tenure_years": 5.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KE5",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 14.0,
+   "coupon": 9.4,
+   "tenure_years": 5.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 227,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KD7",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 14.0,
+   "coupon": null,
+   "tenure_years": 6.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KJ4",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 18.0,
+   "coupon": 9.07,
+   "tenure_years": 6.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 194,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KM8",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 22.0,
+   "coupon": 9.45,
+   "tenure_years": 6.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 232,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE0LN107113",
+   "issuer": "CREDIT WISE CAPITAL PRIVATE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 25.0,
+   "coupon": 10.7,
+   "tenure_years": 2.3,
+   "band": "BBB band",
+   "segment": "NBFC/HFC",
+   "spread_bps": 388,
+   "ratings": [
+    "CRISIL BBB"
+   ]
+  },
+  {
+   "isin": "INE549K07KH8",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 25.0,
+   "coupon": 9.1,
+   "tenure_years": 2.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 228,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KK2",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 28.0,
+   "coupon": 9.02,
+   "tenure_years": 5.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 189,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KB1",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 30.0,
+   "coupon": 8.75,
+   "tenure_years": 2.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 193,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE0CYK07079",
+   "issuer": "PURPLE FINANCE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 30.0,
+   "coupon": 12.0,
+   "tenure_years": 1.2,
+   "band": "BBB band",
+   "segment": "NBFC/HFC",
+   "spread_bps": 524,
+   "ratings": [
+    "IND-Ra BBB-"
+   ]
+  },
+  {
+   "isin": "INE0CYK07061",
+   "issuer": "PURPLE FINANCE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 30.0,
+   "coupon": 12.0,
+   "tenure_years": 1.0,
+   "band": "BBB band",
+   "segment": "NBFC/HFC",
+   "spread_bps": 524,
+   "ratings": [
+    "IND-Ra BBB-"
+   ]
+  },
+  {
+   "isin": "INE549K07KL0",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 34.0,
+   "coupon": null,
+   "tenure_years": 2.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KI6",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 39.0,
+   "coupon": null,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": null,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KC9",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 44.0,
+   "coupon": 8.93,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 202,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE549K07KG0",
+   "issuer": "MUTHOOT FINCORP LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 48.0,
+   "coupon": 9.3,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 239,
+   "ratings": [
+    "CRISIL AA"
+   ]
+  },
+  {
+   "isin": "INE413U07517",
+   "issuer": "IIFL SAMASTA FINANCE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 50.0,
+   "coupon": 9.15,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 224,
+   "ratings": [
+    "CRISIL AA-"
+   ]
+  },
+  {
+   "isin": "INE0S3G07024",
+   "issuer": "PACE DIGITEK LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 100.0,
+   "coupon": 11.5,
+   "tenure_years": 2.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 468,
+   "ratings": [
+    "CRISIL A-"
+   ]
+  },
+  {
+   "isin": "INE535H08827",
+   "issuer": "SMFG INDIA CREDIT COMPANY LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 100.0,
+   "coupon": 8.97,
+   "tenure_years": 10.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 170,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE244B07250",
+   "issuer": "PATEL ENGINEERING LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 120.0,
+   "coupon": 10.0,
+   "tenure_years": 3.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 309,
+   "ratings": [
+    "IND-Ra A-"
+   ]
+  },
+  {
+   "isin": "INE546U08025",
+   "issuer": "ADITYA BIRLA HEALTH INSURANCE CO LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 125.0,
+   "coupon": 9.5,
+   "tenure_years": 10.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 223,
+   "ratings": [
+    "CRISIL AA+"
+   ]
+  },
+  {
+   "isin": "INE229U07194",
+   "issuer": "NAMRA FINANCE LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 125.0,
+   "coupon": 10.7,
+   "tenure_years": 2.5,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 388,
+   "ratings": [
+    "Acuit\u00e9 A-"
+   ]
+  },
+  {
+   "isin": "INE381Y08045",
+   "issuer": "INDIAFIRST LIFE INSURANCE COMPANY LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 200.0,
+   "coupon": 9.18,
+   "tenure_years": 10.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 191,
+   "ratings": [
+    "ICRA AA"
+   ]
+  },
+  {
+   "isin": "INE071G07892",
+   "issuer": "ICICI HOME FINANCE COMPANY LIMITED",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 750.0,
+   "coupon": 8.7,
+   "tenure_years": 3.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 179,
+   "ratings": [
+    "ICRA AAA"
+   ]
+  },
+  {
+   "isin": "INE261F08FA3",
+   "issuer": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT",
+   "allotment_date": "2026-12-22",
+   "amount_cr": 7524.0,
+   "coupon": 8.49,
+   "tenure_years": 3.2,
+   "band": "AAA",
+   "segment": "PSU",
+   "spread_bps": 158,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
    "isin": "INE0RU307304",
    "issuer": "AMBIUM FINSERVE LIMITED",
    "allotment_date": "2026-12-21",

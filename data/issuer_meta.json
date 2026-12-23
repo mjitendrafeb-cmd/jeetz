@@ -39,6 +39,10 @@
   "segment": "Corporate",
   "updated": "2026-09-28"
  },
+ "aditya birla health insurance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-23"
+ },
  "aditya birla housing finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-11-30"
@@ -221,7 +225,7 @@
  },
  "credit wise capital": {
   "segment": "NBFC/HFC",
-  "updated": "2026-08-28"
+  "updated": "2026-12-23"
  },
  "creditaccess grameen": {
   "segment": "NBFC/HFC",
@@ -229,7 +233,7 @@
  },
  "csa investments": {
   "segment": "Corporate",
-  "updated": "2026-12-01"
+  "updated": "2026-12-23"
  },
  "cube highways trust": {
   "segment": "Corporate",
@@ -445,7 +449,7 @@
  },
  "icici home finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-02"
+  "updated": "2026-12-23"
  },
  "icl fincorp": {
   "segment": "NBFC/HFC",
@@ -457,7 +461,7 @@
  },
  "iifl samasta finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-11-30"
+  "updated": "2026-12-23"
  },
  "incred financial services": {
   "segment": "Corporate",
@@ -469,7 +473,7 @@
  },
  "indiafirst life insurance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-23"
+  "updated": "2026-12-23"
  },
  "indian railway finance": {
   "segment": "PSU",
@@ -673,7 +677,7 @@
  },
  "muthoot fincorp": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-01"
+  "updated": "2026-12-23"
  },
  "muthoot housing finance": {
   "segment": "NBFC/HFC",
@@ -703,9 +707,13 @@
   "segment": "NBFC/HFC",
   "updated": "2026-10-01"
  },
+ "namra finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-23"
+ },
  "national bank for agriculture and rural development": {
   "segment": "PSU",
-  "updated": "2026-12-01"
+  "updated": "2026-12-23"
  },
  "national skill development": {
   "segment": "Corporate",
@@ -765,7 +773,7 @@
  },
  "pace digitek": {
   "segment": "Corporate",
-  "updated": "2026-11-30"
+  "updated": "2026-12-23"
  },
  "paisalo digital": {
   "segment": "Corporate",
@@ -778,6 +786,10 @@
  "parthos properties": {
   "segment": "Corporate",
   "updated": "2026-09-30"
+ },
+ "patel engineering": {
+  "segment": "Corporate",
+  "updated": "2026-12-23"
  },
  "patna municipal": {
   "segment": "Corporate",
@@ -833,7 +845,7 @@
  },
  "purple finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-29"
+  "updated": "2026-12-23"
  },
  "rare asset reconstruction": {
   "segment": "Corporate",
@@ -954,6 +966,10 @@
  "smc global securities": {
   "segment": "Corporate",
   "updated": "2026-10-14"
+ },
+ "smfg credit": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-23"
  },
  "sowparnika green meadows": {
   "segment": "Corporate",
