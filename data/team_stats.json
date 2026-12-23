@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "fetched": 1859,
-  "delivered_pool": 103,
-  "junk": 1341,
-  "geo": 9,
-  "stale": 161,
-  "dup": 111,
-  "sections": {
-   "S1": 71,
-   "S2": 20,
-   "S3": 12
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 27,
-   "Watchlist (Google)": 767,
-   "BSE Financials": 0,
-   "Telegram": 52,
-   "Web Scraper": 896,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Foreign medical graduates will now receive around \u20b930,000 a month, at par with Indian-trained medical graduate",
-    "\u20b9300 ride costs \u20b9800: How Delhi-NCR taxi strike is pushing up Ola, Uber and Rapido fares",
-    "Chief Economic Adviser Dr V",
-    "Chandrasekaran to push Tata Sons IPO plan at board meet, company valued at up to Rs 18 lakh crore",
-    "FPIs turn big buyers, pump over \u20b91 lakh cr into D-Street in Nov: What triggered the sudden turnaround, what's ",
-    "Maharashtra's new wage rules introduce a 48-hour weekly work limit, conditional double payment for working on ",
-    "Gold prices have fallen nearly 32% from their January peak",
-    "Cyclone Akvan's landfall near Odisha's Gopalpur has disrupted rail and air services",
-    "SpaceX is developing miniature rooftop cell towers to improve mobile coverage and eliminate signal dead zones ",
-    "Pay Commission: Meghalaya approves 6th state panel to review pay and service conditions for employees, pension",
-    "FMs First time OW on India since Jan'2026",
-    "A new pricing structure for IE&M Monthly Magazine.",
-    "AI will advance, but will we guide its progress responsibly?",
-    "Listing of further issues of securities",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Vincent van Gogh's 1890 painting Ch\u00e2taigniers en fleurs (Chestnut Trees in Blossom) has fetched $190.4 million",
-    "India's wealthiest philanthropists donated \u20b911,554 crore during FY26, marking an 11% increase from last year",
-    "Tamil Nadu's investment agency, Guidance, has been at the centre of a controversy over allegations that former",
-    "Take-Two Interactive Software\u2019s Grand Theft Auto 6 (GTA 6) has officially become the fastest-selling entertain",
-    "#BudgetWithMint | Budget expectations 2027: Trade unions have pushed the Centre to raise gratuity for retirees"
-   ],
-   "junk": [
-    "Algoquant Fintech Share Price Target 2027: Review",
-    "AK Capital Services Ltd 52 Week High Streak: Key Takeaways",
-    "AU Small Finance Bank Share Price Target 2027",
-    "Sensex falls nearly 300 points, Nifty below 25,500; Axis Bank down 3%",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Signalling Market Positioning Shift",
-    "Euler to Close BOB\u2013Ethereum EUL Bridge on November 30th",
-    "Bank Of India is Rated Hold by MarketsMOJO",
-    "Groww Share Price",
-    "Canara Bank Sees Significant Open Interest Surge Amid Bullish Market Positioning",
-    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
-    "FEDERALBNK Share Price Today - Federal Bank on NSE/BSE",
-    "MoonPay seeks federal bank charter for stablecoin and custody expansion",
-    "Arvind Fashions, Aptus, Wockhardt among Geojit's 3 stock picks",
-    "IDBI Bank Share Price",
-    "IFCI Ltd. Downgraded to Strong Sell Amid Mixed Financials and Bearish Technicals",
-    "IFCI Ltd. Technical Momentum Shifts Amid Mixed Indicator Signals",
-    "IFCI Ltd. Forms Death Cross, Signalling Potential Bearish Trend",
-    "South Indian Bank Ltd is Rated Buy by MarketsMOJO",
-    "IndusInd Bank Ltd. is Rated Hold by MarketsMOJO"
-   ]
-  }
- },
- {
   "date": "2026-11-25",
   "fetched": 1450,
   "delivered_pool": 101,
@@ -2186,6 +2113,79 @@
     "Edelweiss ELSS Tax Saver Fund- IDCW Payout",
     "Edelweiss Recently Listed IPO Fund - Regular Plan - IDCW - Payout",
     "Edelweiss Ultra Short to Short Term Fund - Regular Plan - Growth"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "fetched": 1885,
+  "delivered_pool": 121,
+  "junk": 788,
+  "geo": 25,
+  "stale": 392,
+  "dup": 368,
+  "sections": {
+   "S1": 94,
+   "S2": 18,
+   "S3": 9
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 30,
+   "Watchlist (Google)": 1023,
+   "BSE Financials": 0,
+   "Telegram": 55,
+   "Web Scraper": 379,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Gold\u2019s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30",
+    "Nifty 50 index is in 25,450 to 25,900 band",
+    "Indian Oil\u2019s board is scheduled to consider an interim dividend for FY27 and announce a record date",
+    "Mint Premium | There is no such thing as a hangover cure, but some foods can help with dehydration and exhaust",
+    "#WATCH | Carlsberg India\u2019s \u20b93,673-crore IPO offers investors a fast-growing brewer, but its profits are laggin",
+    "NHAI has launched a structural health monitoring system for critical reinforced earth and reinforced soil wall",
+    "Wall Street Highlights: S&P 500, Nasdaq Fall On Chip Curbs As Nvidia Rating Is Cut",
+    "Silver surged nearly 150% in 2025 but has fallen around 34% in 2026 so far",
+    "Gold prices in India remain at \u20b91,25,800 per 10 grams, while international prices continue to face pressure",
+    "Motilal Oswal recommends gradually accumulating gold and silver during price corrections, citing attractive bu",
+    "Satin sees no repayment stress in Q3FY27",
+    "Orchid Pharma to approve preferential share at ~1069 for 375 cr on Jan 8, 2027",
+    "VAML to approve buyback on 22nd Dec, 2026",
+    "\u201cPrice is what you pay. Value is what you get.\u201d - Warren Buffett A stock trading at a low price isn't necessar",
+    "Flow Creates, Focus Polishes: Turning Creative Ideas into Action",
+    "Shukra MedTech Executes Joint Venture with EOFlow",
+    "Listing of further issues of securities",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Swap Facility for FCNR (B) Deposits",
+    "Deals done: With 1,000 hires and global offices, India eyes full utilisation of US, EU, Canada trade pacts in "
+   ],
+   "junk": [
+    "Buy AU Small Finance Bank; target of Rs 1111: Geojit Financial Services",
+    "AU Small Finance Bank offers peak FD rates at shorter tenures",
+    "Bank of India Arbitrage Fund(G)-Direct Plan",
+    "E.F. Madrid Sur vs C.D.E. Natacion Chi Boi live score, H2H and lineups",
+    "Groww Gilt Fund - Regular Plan - Growth",
+    "Edelweiss Overnight Fund - Regular Plan - Annual IDCW Payout",
+    "Edelweiss Recently Listed IPO Fund - Regular Plan - IDCW - Payout",
+    "Edelweiss Nifty 50 Index Fund - Regular Plan - Growth",
+    "Edelweiss Equity Savings Fund-Regular Plan Monthly IDCW Payout",
+    "Edelweiss Financial Services Fund - Regular Plan - IDCW Payout",
+    "Equitas Small Finance Bank (EQUITASBNK) Share Price hits fresh 52-week low at Rs 47.06",
+    "Prudential (LSE:PRU) Must Cut Its Stake After India Investor Reclassification",
+    "Prudential (LSE:PRU) Shifts to Investor Role as India Stake Reduction Reshapes Its Asia Strategy",
+    "IDBI Bank Share Price",
+    "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",
+    "IL&FS Investment Managers Ltd is Rated Strong Sell",
+    "Invesco Municipal Opportunity Trust (NYSE:VMO) Stock Price",
+    "Venkatesh Prasad visits Mangaluru for proposed cricket stadium project",
+    "Nomura, HSBC maintain Buy on L&T Finance with targets of \u20b9370 and \u20b9310",
+    "L&T Finance Ltd. Share Price Today - L&T Finance Ltd. Stock Price Live NSE/BSE"
    ]
   }
  }
