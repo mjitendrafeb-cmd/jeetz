@@ -1,6 +1,272 @@
 {
  "records": [
   {
+   "isin": "INE532F07KA9",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 8.0,
+   "coupon": 10.0,
+   "tenure_years": 7.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 276,
+   "ratings": [
+    "ICRA A+",
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE532F07JY1",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 11.0,
+   "coupon": 9.58,
+   "tenure_years": 7.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 234,
+   "ratings": [
+    "ICRA A+",
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE532F07KD3",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 21.0,
+   "coupon": null,
+   "tenure_years": 5.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": [
+    "ICRA A+",
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE532F07KB7",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 36.0,
+   "coupon": 10.25,
+   "tenure_years": 10.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 300,
+   "ratings": [
+    "ICRA A+",
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE0MMC07625",
+   "issuer": "INCRED WEALTH AND INVESTMENT SERVICES PRIVATE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 40.0,
+   "coupon": null,
+   "tenure_years": 3.2,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": []
+  },
+  {
+   "isin": "INE0MMC07633",
+   "issuer": "INCRED WEALTH AND INVESTMENT SERVICES PRIVATE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 40.0,
+   "coupon": null,
+   "tenure_years": 3.5,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": []
+  },
+  {
+   "isin": "INE0MMC07617",
+   "issuer": "INCRED WEALTH AND INVESTMENT SERVICES PRIVATE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 40.0,
+   "coupon": null,
+   "tenure_years": 3.5,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": []
+  },
+  {
+   "isin": "INE532F07KC5",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 52.0,
+   "coupon": 9.81,
+   "tenure_years": 10.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 256,
+   "ratings": [
+    "ICRA A+",
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE532F07JZ8",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 77.0,
+   "coupon": 9.85,
+   "tenure_years": 5.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 271,
+   "ratings": [
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE532F07JX3",
+   "issuer": "EDELWEISS FINANCIAL SERVICES LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 90.0,
+   "coupon": 9.44,
+   "tenure_years": 5.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 230,
+   "ratings": [
+    "CRISIL A+"
+   ]
+  },
+  {
+   "isin": "INE0BUS07CZ8",
+   "issuer": "INDEL MONEY  LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 100.0,
+   "coupon": 11.0,
+   "tenure_years": 5.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 386,
+   "ratings": [
+    "IND-Ra A-"
+   ]
+  },
+  {
+   "isin": "INE06E507587",
+   "issuer": "HELLA INFRA MARKET LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 125.0,
+   "coupon": 11.0,
+   "tenure_years": 2.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 425,
+   "ratings": [
+    "Acuit\u00e9 A-"
+   ]
+  },
+  {
+   "isin": "INE0CHB07016",
+   "issuer": "TVS INDUSTRIAL & LOGISTICS PARKS PRIVATE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 150.0,
+   "coupon": 10.1,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "Corporate",
+   "spread_bps": 319,
+   "ratings": [
+    "CARE RATINGS LIMITED AA-"
+   ]
+  },
+  {
+   "isin": "INE0BUS07CY1",
+   "issuer": "INDEL MONEY  LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 200.0,
+   "coupon": 10.5,
+   "tenure_years": 3.0,
+   "band": "A band (A+/A/A-)",
+   "segment": "Corporate",
+   "spread_bps": 359,
+   "ratings": [
+    "IND-Ra A-"
+   ]
+  },
+  {
+   "isin": "INE507T07237",
+   "issuer": "SUMMIT DIGITEL INFRASTRUCTURE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 320.0,
+   "coupon": 8.35,
+   "tenure_years": 5.0,
+   "band": "AAA",
+   "segment": "Corporate",
+   "spread_bps": 121,
+   "ratings": [
+    "ICRA AAA",
+    "CRISIL AAA"
+   ]
+  },
+  {
+   "isin": "INE342T07767",
+   "issuer": "NAVI FINSERV LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 325.0,
+   "coupon": 10.0,
+   "tenure_years": 2.4,
+   "band": "A band (A+/A/A-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 325,
+   "ratings": [
+    "CareEdge A+"
+   ]
+  },
+  {
+   "isin": "INE957N07914",
+   "issuer": "HERO FINCORP LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 800.0,
+   "coupon": 9.4,
+   "tenure_years": 1.2,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 263,
+   "ratings": [
+    "ICRA LIMITED AA+"
+   ]
+  },
+  {
+   "isin": "INE660A07SH7",
+   "issuer": "SUNDARAM FINANCE LIMITED",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 800.0,
+   "coupon": 8.7,
+   "tenure_years": 3.0,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 179,
+   "ratings": [
+    "ICRA AAA"
+   ]
+  },
+  {
+   "isin": "INE115A07RP7",
+   "issuer": "LIC HOUSING FINANCE LTD",
+   "allotment_date": "2026-12-23",
+   "amount_cr": 1030.0,
+   "coupon": 8.73,
+   "tenure_years": 2.5,
+   "band": "AAA",
+   "segment": "NBFC/HFC",
+   "spread_bps": 198,
+   "ratings": [
+    "CRISIL AAA"
+   ]
+  },
+  {
    "isin": "INE0LWH07195",
    "issuer": "CSA INVESTMENTS PRIVATE LIMITED",
    "allotment_date": "2026-12-22",

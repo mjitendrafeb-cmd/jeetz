@@ -289,7 +289,7 @@
  },
  "edelweiss financial services": {
   "segment": "Corporate",
-  "updated": "2026-10-03"
+  "updated": "2026-12-24"
  },
  "edenic buildcon": {
   "segment": "Corporate",
@@ -417,7 +417,7 @@
  },
  "hella infra market": {
   "segment": "Corporate",
-  "updated": "2026-10-13"
+  "updated": "2026-12-24"
  },
  "hella infra market retail": {
   "segment": "Corporate",
@@ -425,7 +425,7 @@
  },
  "hero fincorp": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-15"
+  "updated": "2026-12-24"
  },
  "himatsingka seide": {
   "segment": "Corporate",
@@ -469,7 +469,11 @@
  },
  "incred wealth and investment services": {
   "segment": "Corporate",
-  "updated": "2026-09-30"
+  "updated": "2026-12-24"
+ },
+ "indel money": {
+  "segment": "Corporate",
+  "updated": "2026-12-24"
  },
  "indiafirst life insurance": {
   "segment": "NBFC/HFC",
@@ -601,7 +605,7 @@
  },
  "lic housing finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-11-30"
+  "updated": "2026-12-24"
  },
  "lokhandwala kataria construction": {
   "segment": "Corporate",
@@ -721,7 +725,7 @@
  },
  "navi finserv": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-01"
+  "updated": "2026-12-24"
  },
  "ncc urban homes": {
   "segment": "Corporate",
@@ -985,7 +989,11 @@
  },
  "summit digitel infrastructure": {
   "segment": "Corporate",
-  "updated": "2026-10-03"
+  "updated": "2026-12-24"
+ },
+ "sundaram finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-24"
  },
  "sundaram home finance": {
   "segment": "NBFC/HFC",
@@ -1042,6 +1050,10 @@
  "tvs credit services": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-22"
+ },
+ "tvs industrial & logistics parks": {
+  "segment": "Corporate",
+  "updated": "2026-12-24"
  },
  "ufin financial services": {
   "segment": "Corporate",
