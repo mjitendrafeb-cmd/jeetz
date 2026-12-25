@@ -233,7 +233,7 @@
  },
  "csa investments": {
   "segment": "Corporate",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  "cube highways trust": {
   "segment": "Corporate",
@@ -479,6 +479,10 @@
   "segment": "NBFC/HFC",
   "updated": "2026-12-23"
  },
+ "indian bank": {
+  "segment": "Bank/FI",
+  "updated": "2026-12-25"
+ },
  "indian railway finance": {
   "segment": "PSU",
   "updated": "2026-10-01"
@@ -657,7 +661,7 @@
  },
  "mas financial services": {
   "segment": "Corporate",
-  "updated": "2026-09-25"
+  "updated": "2026-12-25"
  },
  "monedo financial services": {
   "segment": "Corporate",
@@ -817,7 +821,7 @@
  },
  "poonawalla fincorp": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-17"
+  "updated": "2026-12-25"
  },
  "powai lake residential": {
   "segment": "Corporate",
@@ -838,6 +842,10 @@
  "praveen capital": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-17"
+ },
+ "prayatn sanstha": {
+  "segment": "Corporate",
+  "updated": "2026-12-25"
  },
  "progfin": {
   "segment": "Corporate",
@@ -909,7 +917,7 @@
  },
  "sammaan capital": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-15"
+  "updated": "2026-12-25"
  },
  "satin finserv": {
   "segment": "NBFC/HFC",
