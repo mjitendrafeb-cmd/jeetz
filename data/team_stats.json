@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "fetched": 1876,
-  "delivered_pool": 118,
-  "junk": 1078,
-  "geo": 21,
-  "stale": 152,
-  "dup": 307,
-  "sections": {
-   "S1": 85,
-   "S2": 20,
-   "S3": 13
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 1,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 28,
-   "Watchlist (Google)": 949,
-   "BSE Financials": 0,
-   "Telegram": 58,
-   "Web Scraper": 371,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Samsung Electronics Announces Third Quarter 2026 Results",
-    "Paytm profit jumps to Rs 225 crore as revenue rises 28 per cent",
-    "Ashok Leyland Q2FY27 Results: Revenue up 39% YoY to \u20b913,364 crore",
-    "RVNL\u2019s Q2 FY27 profit rose 8.3% year over year, while revenue fell 8.2%",
-    "Youth Congress workers staged a protest outside Meta's office in Madhapur, Hyderabad, over alleged restriction",
-    "SP Apparels has approved a 1:5 stock split, converting each \u20b910 share into five \u20b92 shares without changing the",
-    "#MintMarket | Stock market prediction: Sumeet Bagadia believes that Dalal Street bias has improved following t",
-    "Vincent van Gogh's 1890 painting Ch\u00e2taigniers en fleurs (Chestnut Trees in Blossom) has fetched $190.4 million",
-    "India's wealthiest philanthropists donated \u20b911,554 crore during FY26, marking an 11% increase from last year",
-    "Tamil Nadu's investment agency, Guidance, has been at the centre of a controversy over allegations that former",
-    "Take-Two Interactive Software\u2019s Grand Theft Auto 6 (GTA 6) has officially become the fastest-selling entertain",
-    "#BudgetWithMint | Budget expectations 2027: Trade unions have pushed the Centre to raise gratuity for retirees",
-    "Students at private schools and universities in Dubai are set for a five-day break next month as the UAE marks",
-    "#MintMarkets | Missed 50% rally in Samvardhana Motherson",
-    "Cyclone Akvan: Odisha Revenue and Disaster Management Minister Suresh Pujari announced that the districts of M",
-    "Cyclone Akvan has disrupted travel in eastern India, with over 70 trains cancelled and 29 rescheduled.",
-    "Foreign medical graduates will now receive around \u20b930,000 a month, at par with Indian-trained medical graduate",
-    "\u20b9300 ride costs \u20b9800: How Delhi-NCR taxi strike is pushing up Ola, Uber and Rapido fares",
-    "Chief Economic Adviser Dr V"
-   ],
-   "junk": [
-    "South Indian Bank Ltd is Rated Buy by MarketsMOJO",
-    "Algoquant Fintech Share Price Target 2027: Review",
-    "A.K.Capital Services Ltd is Rated Hold by MarketsMOJO",
-    "AK Capital Services Ltd 52 Week High Streak: Key Takeaways",
-    "Arohan Financial Services secures Sebi approval to launch IPO",
-    "Arohan Financial Services, Pristine Logistics Get Sebi Nod To Advance Rs 600 Cr IPO Plans",
-    "Arohan Financial Services and Pristine Logistics get Sebi nod for IPOs",
-    "AU Small Finance Bank Ltd is Rated Hold",
-    "AU Small Finance Bank Share Price Target 2027",
-    "BAJAJ FINANCE LIMITED Option Chain - Live BAJAJ FINANCE LIMITED Option Chain Data, OI & Price",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Signalling Market Positioning Shift",
-    "He retired from Bank of Baroda before leave encashment up to \u20b925 lakh became tax-free. Yet ITAT allowed him th",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Bank of India Share Price - Live NSE: BANKINDIA Stock Price & Chart",
-    "Groww Share Price",
-    "Canara Bank Sees Significant Open Interest Surge Amid Bullish Market Positioning",
-    "Central Bank of India Share Price Target 2027, 2028 and 2030",
-    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
-    "DCB Bank Share Price - Live NSE: DCBBANK Stock Price & Chart"
-   ]
-  }
- },
- {
   "date": "2026-11-27",
   "fetched": 2286,
   "delivered_pool": 102,
@@ -2186,6 +2113,79 @@
     "Invesco Municipal Opportunity Trust (NYSE:VMO) Stock Price",
     "Invesco India Ultra Short Term Fund - Regular Plan - Growth",
     "Invesco India Short Term Fund - Regular Plan - Discretionary IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-25",
+  "fetched": 2373,
+  "delivered_pool": 142,
+  "junk": 1111,
+  "geo": 22,
+  "stale": 490,
+  "dup": 404,
+  "sections": {
+   "S1": 110,
+   "S2": 23,
+   "S3": 9
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 31,
+   "Watchlist (Google)": 1095,
+   "BSE Financials": 0,
+   "Telegram": 61,
+   "Web Scraper": 339,
+   "Rating Agencies": 0
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Anantam Highways Trust files presentation for Ambit InvIT Conference",
+    "Oriano Clean Energy achieves successful financial closure with a INR 232.55 crore debt raise from AIFL of its ",
+    "Balrampur Chini Mills profit falls 10% in Q1FY27; appoints Vartika Shukla",
+    "Balrampur Chini gets exchange nod for \u20b9450 Cr preferential issue",
+    "Mapping India\u2019s fintech key players",
+    "American Airlines Reports Record Quarterly Revenue",
+    "India's GDP grows 7.9% in Q2 FY27, nominal GDP expands 12.5%",
+    "India aims to expand trade with the US, Canada and EU through recent pacts, though ambitious targets will depe",
+    "Switzerland led the 2025 ranking of per-capita investment in physical gold bars and coins at 2.75 grams, follo",
+    "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities will head into the coming we",
+    "Why do some smaller Indian cities offer better-paying jobs than the country's biggest metros",
+    "Gold\u2019s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30",
+    "Nifty 50 index is in 25,450 to 25,900 band",
+    "Indian Oil\u2019s board is scheduled to consider an interim dividend for FY27 and announce a record date",
+    "Mint Premium | There is no such thing as a hangover cure, but some foods can help with dehydration and exhaust",
+    "#WATCH | Carlsberg India\u2019s \u20b93,673-crore IPO offers investors a fast-growing brewer, but its profits are laggin",
+    "NHAI has launched a structural health monitoring system for critical reinforced earth and reinforced soil wall",
+    "Wall Street Highlights: S&P 500, Nasdaq Fall On Chip Curbs As Nvidia Rating Is Cut",
+    "Silver surged nearly 150% in 2025 but has fallen around 34% in 2026 so far",
+    "Motilal Oswal recommends gradually accumulating gold and silver during price corrections, citing attractive bu"
+   ],
+   "junk": [
+    "HDFC Bank Ltd Share Price Today,, HDFCBANK Share Price NSE, BSE",
+    "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates",
+    "5Paisa Capital Share Price",
+    "ANANDRATHI Option Chain: Live NSE Option Chain Data, OI & Price",
+    "Buy AU Small Finance Bank; target of Rs 1111: Geojit Financial Services",
+    "AU Small Finance Bank offers peak FD rates at shorter tenures",
+    "Bank of India Share Price Today - Bank of India Stock Price Live NSE/BSE",
+    "Bhansali Engineering Share Price Target 2026 and Q2 Check",
+    "Groww Share Price",
+    "Groww Overnight Fund Regular Plan - Monthly IDCW Payout",
+    "Groww Gilt Fund - Regular Plan - Growth",
+    "Groww Dynamic Term Fund Regular Plan - Growth Growth",
+    "Canara Robeco Multi Cap Fund Regular Plan Growth",
+    "Canara Robeco Short Term Fund Regular Monthly - IDCW Payout",
+    "Canara Robeco Medium to Long Term Fund Regular Quarterly - IDCW Payout",
+    "Canara Robeco Banking and Financial Services Fund - Regular Plan - IDCW Payout",
+    "Canara Robeco Multi Asset Allocation Fund - Regular Plan - Growth",
+    "Edelweiss Nifty Next 50 Index Fund- Regular Plan IDCW - Payout",
+    "Edelweiss Multi Asset Allocation Fund- Regular Plan Growth",
+    "Edelweiss Equity Savings Fund - Regular Plan - IDCW Payout"
    ]
   }
  }
