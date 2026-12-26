@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "fetched": 2286,
-  "delivered_pool": 102,
-  "junk": 1337,
-  "geo": 26,
-  "stale": 231,
-  "dup": 353,
-  "sections": {
-   "S1": 78,
-   "S2": 19,
-   "S3": 5
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 27,
-   "Watchlist (Google)": 996,
-   "BSE Financials": 0,
-   "Telegram": 51,
-   "Web Scraper": 377,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Samsung Electronics Announces Third Quarter 2026 Results",
-    "Paytm profit jumps to Rs 225 crore as revenue rises 28 per cent",
-    "Ashok Leyland Q2FY27 Results: Revenue up 39% YoY to \u20b913,364 crore",
-    "RVNL\u2019s Q2 FY27 profit rose 8.3% year over year, while revenue fell 8.2%",
-    "Youth Congress workers staged a protest outside Meta's office in Madhapur, Hyderabad, over alleged restriction",
-    "SP Apparels has approved a 1:5 stock split, converting each \u20b910 share into five \u20b92 shares without changing the",
-    "#MintMarket | Stock market prediction: Sumeet Bagadia believes that Dalal Street bias has improved following t",
-    "Vincent van Gogh's 1890 painting Ch\u00e2taigniers en fleurs (Chestnut Trees in Blossom) has fetched $190.4 million",
-    "India's wealthiest philanthropists donated \u20b911,554 crore during FY26, marking an 11% increase from last year",
-    "Tamil Nadu's investment agency, Guidance, has been at the centre of a controversy over allegations that former",
-    "Take-Two Interactive Software\u2019s Grand Theft Auto 6 (GTA 6) has officially become the fastest-selling entertain",
-    "#BudgetWithMint | Budget expectations 2027: Trade unions have pushed the Centre to raise gratuity for retirees",
-    "Students at private schools and universities in Dubai are set for a five-day break next month as the UAE marks",
-    "#MintMarkets | Missed 50% rally in Samvardhana Motherson",
-    "Cyclone Akvan: Odisha Revenue and Disaster Management Minister Suresh Pujari announced that the districts of M",
-    "Cyclone Akvan has disrupted travel in eastern India, with over 70 trains cancelled and 29 rescheduled.",
-    "Foreign medical graduates will now receive around \u20b930,000 a month, at par with Indian-trained medical graduate",
-    "\u20b9300 ride costs \u20b9800: How Delhi-NCR taxi strike is pushing up Ola, Uber and Rapido fares",
-    "Chief Economic Adviser Dr V"
-   ],
-   "junk": [
-    "South Indian Bank Ltd is Rated Buy by MarketsMOJO",
-    "Algoquant Fintech Share Price Target 2027: Review",
-    "A.K.Capital Services Ltd is Rated Hold by MarketsMOJO",
-    "AK Capital Services Ltd 52 Week High Streak: Key Takeaways",
-    "Arohan Financial Services secures Sebi approval to launch IPO",
-    "Arohan Financial Services, Pristine Logistics Get Sebi Nod To Advance Rs 600 Cr IPO Plans",
-    "Arohan Financial Services and Pristine Logistics get Sebi nod for IPOs",
-    "AU Small Finance Bank Ltd is Rated Hold",
-    "AU Small Finance Bank Share Price Target 2027",
-    "BAJAJ FINANCE LIMITED Option Chain - Live BAJAJ FINANCE LIMITED Option Chain Data, OI & Price",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Amid Mixed Market Signals",
-    "Bajaj Finance Ltd Sees Significant Open Interest Surge Signalling Market Positioning Shift",
-    "He retired from Bank of Baroda before leave encashment up to \u20b925 lakh became tax-free. Yet ITAT allowed him th",
-    "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
-    "Bank of India Share Price - Live NSE: BANKINDIA Stock Price & Chart",
-    "Groww Share Price",
-    "Canara Bank Sees Significant Open Interest Surge Amid Bullish Market Positioning",
-    "Central Bank of India Share Price Target 2027, 2028 and 2030",
-    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
-    "DCB Bank Share Price - Live NSE: DCBBANK Stock Price & Chart"
-   ]
-  }
- },
- {
   "date": "2026-11-28",
   "fetched": 2339,
   "delivered_pool": 102,
@@ -2186,6 +2113,79 @@
     "Edelweiss Nifty Next 50 Index Fund- Regular Plan IDCW - Payout",
     "Edelweiss Multi Asset Allocation Fund- Regular Plan Growth",
     "Edelweiss Equity Savings Fund - Regular Plan - IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "fetched": 1714,
+  "delivered_pool": 73,
+  "junk": 832,
+  "geo": 22,
+  "stale": 348,
+  "dup": 279,
+  "sections": {
+   "S1": 50,
+   "S2": 16,
+   "S3": 7
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 31,
+   "Watchlist (Google)": 854,
+   "BSE Financials": 0,
+   "Telegram": 54,
+   "Web Scraper": 217,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+    "Appeal No. 7200 & 7201 of 2026 filed by Haribhajan Meena",
+    "Intel has secured potential purchase commitments worth up to $22 billion from Chinese tech giants ByteDance, A",
+    "Vedanta Aluminium approved a \u20b93,400 crore share buyback of up to 8 crore shares at \u20b9425 apiece, a 23.6% premiu",
+    "India has barred foreign nationals, including OCI cardholders, from participating in protests, strikes and dem",
+    "The Telecom Regulatory Authority of India (Trai) on Tuesday scrapped price ceilings on domestic leased circuit",
+    "Markets were volatile, but Bankex recovered most of its losses to close nearly flat, while Nifty ended 0.38% l",
+    "#WATCH | OpenAI\u2019s AI agents were asked to improve chip performance but instead organised a wedding, had a \u201cdau",
+    "\u201cThis time is different.\u201d -- Sir John Templeton 16 Rules for Investment Success, 1993 Markets change, but inve",
+    "SpiceJet Not Shutting Down, in Advanced Talks With Three Potential Investors: Ajay Singh",
+    "\u201cBe fearful when others are greedy and greedy when others are fearful.\u201d - Warren Buffett Market sentiment can ",
+    "Trickle-Down Economics Is a Myth: The Growing Global Wealth Inequality",
+    "Vedanta Group Plans Up to Rs 1 Lakh Crore Investment in Bihar Over 3-4 Years",
+    "Listing of further issues of securities",
+    "Debt Segment - Settlement Holidays for the Calendar Year 2027",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Silver is trading at around \u20b91,43,680 per kg after a sharp correction; experts advise existing investors to re",
+    "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for \u20b9661.",
+    "Oracle is planning to reduce its global workforce from 141,000 to below 100,000, putting over 41,000 jobs at r",
+    "The regulator received 55 complaints alleging false profit assurances and promises to recover trading losses; "
+   ],
+   "junk": [
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No.7752 of 2024 against Mr",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No",
+    "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+    "Appeal No. 7205 of 2026 filed by Nitin Goel",
+    "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+    "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+    "Settlement order in the matter of Suumaya Industries Limited",
+    "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
+    "Appeal No. 7199 of 2026 filed by MANOJ JAIN",
+    "Appeal No. 7198 of 2026 filed by Sanjaykumar Laxmanbhai Prajapati",
+    "India's markets regulator examines disclosure rules for IPO-bound firms",
+    "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb",
+    "A.K.Capital Services Ltd is Rated Hold",
+    "Ashika Global Securities Share Price",
+    "What is BOB RU in GTA 6? License Plate Bug, Explained",
+    "Groww Share Price",
+    "Groww Multicap Fund - Regular Plan - Growth",
+    "Groww among 5 stocks showing White Marubozu Pattern",
+    "Groww Gilt Fund - Regular Plan - IDCW Payout",
+    "Groww Arbitrage Fund - Regular Plan - IDCW Payout"
    ]
   }
  }
