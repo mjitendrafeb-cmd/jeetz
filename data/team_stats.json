@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "fetched": 2339,
-  "delivered_pool": 102,
-  "junk": 1295,
-  "geo": 33,
-  "stale": 349,
-  "dup": 367,
-  "sections": {
-   "S1": 71,
-   "S2": 16,
-   "S3": 15
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 0,
-   "Google News": 29,
-   "Watchlist (Google)": 834,
-   "BSE Financials": 0,
-   "Telegram": 45,
-   "Web Scraper": 192,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB",
-    "Jensen Huang\u2019s net worth was recorded at $144 billion by Forbes as of market close on Tuesday, up $33.9 billio",
-    "Read today's Mint e-paper here",
-    "FSSAI sanctions prosecution against Bisleri in fresh case; bacteria found in Bengal sample",
-    "S\u200bummary of financial markets from last week here..",
-    "SC Agrotech Explores Rs.60 Crore Strategic Collaboration",
-    "This week's IEM Money Multiplier Digital Magazine is published! Stock highlights have been emailed to all subs",
-    "Listing of further issues of securities",
-    "From Antarctica trips to $1,000 wellness stays, luxury is changing in India",
-    "Petrol and diesel prices today, November 25: Petrol and diesel prices have remained largely steady across majo",
-    "Trump administration is preparing fresh tariffs on China, India and several other economies over industrial su",
-    "JD Vance says Jensen Huang won't need a pardon as scrutiny of Nvidia scandal builds in Washington",
-    "Indian Institute of Technology (IIT) Bombay has begun replacing ceiling fans and fan rods in hostel rooms with",
-    "The Municipal Corporation of Gurugram (MCG) has declared all public places within its jurisdiction as no-smoki",
-    "Indian-origin billionaire venture capitalist Neil Mehta and his wife, Jash, have pledged approximately $6 mill",
-    "No stay for Tata Trusts: HC lets Tata Sons board meet, casting vote intact",
-    "#MintMarkets | 830% jump in five years",
-    "How could the AI boom impact gold prices",
-    "\u201cBeware of little expenses; a small leak will sink a great ship.\u201d - Benjamin Franklin The Way to Wealth, 1758 ",
-    "Mukesh Ambani\u2019s next big bets for Reliance"
-   ],
-   "junk": [
-    "South Indian Bank Ltd is Rated Buy by MarketsMOJO",
-    "Algoquant Fintech Share Price Target 2027: Review",
-    "Bank Of Baroda Upgraded to Buy by MarketsMOJO on Strong Fundamentals and Technicals",
-    "Bank of Baroda Technical Momentum Shifts Signal Mildly Bullish Outlook",
-    "Canara Bank Share Price Target 2026 Forecast",
-    "Central Bank of India Share Price Target 2027, 2028 and 2030",
-    "ESAF Small Finance Bank Share Price Target 2026 Forecast",
-    "Hindalco Industries - HDFC Bank among 5 stocks showing White Marubozu pattern",
-    "IFCI Ltd. Downgraded to Strong Sell Amid Mixed Financials and Bearish Technicals",
-    "IREDA Share Price Target 2026 Forecast",
-    "IndusInd Bank Ltd. is Rated Hold by MarketsMOJO",
-    "IndusInd Bank - HDFC Bank among 5 stocks showing White Marubozu pattern",
-    "DIPR Represents J&K At 57th International Film Festival In Goa",
-    "Jana Small Finance Bank Ltd Forms Death Cross Signalling Bearish Trend",
-    "Kodagu artist Ganesh Rai receives Karnataka award",
-    "Laxmi India Finance Ltd is Rated Strong Sell",
-    "Stocks Under F&O Ban: Manappuram Finance",
-    "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
-    "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
-    "Mantra Capital Limited Downgraded to Strong Sell Amid Technical and Fundamental Concerns"
-   ]
-  }
- },
- {
   "date": "2026-11-29",
   "fetched": 2194,
   "delivered_pool": 154,
@@ -2186,6 +2113,79 @@
     "Groww among 5 stocks showing White Marubozu Pattern",
     "Groww Gilt Fund - Regular Plan - IDCW Payout",
     "Groww Arbitrage Fund - Regular Plan - IDCW Payout"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "fetched": 1679,
+  "delivered_pool": 97,
+  "junk": 647,
+  "geo": 14,
+  "stale": 383,
+  "dup": 390,
+  "sections": {
+   "S1": 69,
+   "S2": 20,
+   "S3": 8
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 22,
+   "Watchlist (Google)": 567,
+   "BSE Financials": 0,
+   "Telegram": 25,
+   "Web Scraper": 147,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+    "Silver is trading at around \u20b91,43,680 per kg after a sharp correction; experts advise existing investors to re",
+    "Larsen & Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures for \u20b9661.",
+    "Oracle is planning to reduce its global workforce from 141,000 to below 100,000, putting over 41,000 jobs at r",
+    "The regulator received 55 complaints alleging false profit assurances and promises to recover trading losses; ",
+    "AI-driven trading is turning Asia into a Wall Street profit hub, with hedge-fund revenues projected to reach $",
+    "TCS will meet on January 12, 2027, to review its Q3FY27 results and consider a third interim dividend",
+    "#MintLongStory | With legacy giants crowding into dark stores, young brands are finding that getting listed is",
+    "Shalimar Paints denied social media claims of Enforcement Directorate raids, calling them false and baseless",
+    "Indian stock markets will close on 10 weekdays in 2027 for national and religious holidays, according to BSE",
+    "FC notes - CY26 market review Wednesday, 23 December 2026 2026 \u2013 What worked, and what did not The 2026th year",
+    "Seven Years in Jail After Acquittal: Supreme Court Awards \u20b930 Lakh to Devilal Gond",
+    "\u201cThis time is different.\u201d -- Sir John Templeton 16 Rules for Investment Success, 1993 Markets change, but inve",
+    "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flight",
+    "Listing of further issues of securities",
+    "Settlement calendar for January 2027 - Debt Segment",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "How much does Nvidia pay? Software engineers can earn up to \u20b94 crore, while VP of legal salary reaches \u20b96 cror",
+    "#MintMarkets | Stock market prediction: The Indian stock market is likely to open in red as GIFT Nifty hints a",
+    "Reserve Money and Money Supply for the fortnight ended on December 15, 2026"
+   ],
+   "junk": [
+    "Exemption Order in the matter of Naga Dhunseri Group Limited",
+    "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+    "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No.7752 of 2024 against Mr",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No",
+    "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+    "Notice of Attachment of Bank Accounts and Demat Accounts with AP No",
+    "Appeal No. 7205 of 2026 filed by Nitin Goel",
+    "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+    "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+    "5paisa Capital Ltd. Market Cap \u2013 BSE:5PAISA",
+    "5Paisa Capital Ltd Forms Death Cross Signalling Potential Bearish Trend",
+    "Young athletes excel in State Championship as AU Bano Champion 5th district-level tournament concludes wi",
+    "Bajaj Finance Ltd Sees Significant Open Interest Surge Indicating Shifts in Market Positioning",
+    "Groww Share Price",
+    "Groww Multicap Fund - Regular Plan - Growth",
+    "Canara Robeco Ultra Short to Short Term Fund Regular Weekly - IDCW Payout",
+    "Canara Robeco Consumption Fund Regular - IDCW Payout",
+    "Capital Small Finance Bank Ltd Downgraded to Sell Amid Technical Weakness and Underperformance",
+    "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action"
    ]
   }
  }
