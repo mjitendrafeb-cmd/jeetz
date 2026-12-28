@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "fetched": 2194,
-  "delivered_pool": 154,
-  "junk": 738,
-  "geo": 35,
-  "stale": 486,
-  "dup": 614,
-  "sections": {
-   "S1": 110,
-   "S2": 25,
-   "S3": 19
-  },
-  "mails": 0,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 26,
-   "Watchlist (Google)": 705,
-   "BSE Financials": 0,
-   "Telegram": 41,
-   "Web Scraper": 174,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Petrol and diesel prices today, November 25: Petrol and diesel prices have remained largely steady across majo",
-    "Read today's Mint e-paper here",
-    "Trump administration is preparing fresh tariffs on China, India and several other economies over industrial su",
-    "Nvidia co-founder Jensen Huang's multibillion-dollar fortune is not entirely under his individual control",
-    "Indian Institute of Technology (IIT) Bombay has begun replacing ceiling fans and fan rods in hostel rooms with",
-    "The Municipal Corporation of Gurugram (MCG) has declared all public places within its jurisdiction as no-smoki",
-    "Indian-origin billionaire venture capitalist Neil Mehta and his wife, Jash, have pledged approximately $6 mill",
-    "No stay for Tata Trusts: HC lets Tata Sons board meet, casting vote intact",
-    "#MintMarkets | 830% jump in five years",
-    "How could the AI boom impact gold prices",
-    "\u201cBeware of little expenses; a small leak will sink a great ship.\u201d - Benjamin Franklin The Way to Wealth, 1758 ",
-    "SC Agrotech Explores Rs.60 Crore Strategic Collaboration",
-    "Mukesh Ambani\u2019s next big bets for Reliance",
-    "LiveMint Editor Prashant V",
-    "Trump's willingness to discuss the idea represents an opening for negotiations, but it remains unclear whether",
-    "Air India and its low-cost subsidiary Air India Express are set to work more closely under a new structure cal",
-    "JioStar is reportedly planning to cut around 150 jobs across marketing, production and other teams as part of ",
-    "In Puttamma vs Shyla, a widow and her six daughters filed a case seeking their share of the ancestral property",
-    "#MintMarkets | Indian stock markets ended on a strong positive note today, with both benchmark indices witness",
-    "Two unsecured databases exposed over 3.5 billion records, including passwords, session tokens and 840 million "
-   ],
-   "junk": [
-    "Algoquant Fintech Share Price Target 2027: Review",
-    "EPL Limited (NSE:EPL): Has It Fully Redeemed Its Rs 60 Crore Commercial Paper?",
-    "Bank of India vs Union Bank live score, H2H and lineups",
-    "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price",
-    "IRFC Share Price",
-    "December F&O Series: Two new stocks enter the segment; IREDA, IEX to exit",
-    "Jana Small Finance Bank Ltd Forms Death Cross Signalling Bearish Trend",
-    "Kodagu artist Ganesh Rai receives Karnataka award",
-    "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
-    "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
-    "Buy Piramal Finance; target of Rs 2470: Motilal Oswal",
-    "Buy Piramal Finance Ltd For Target Rs.2,470 by Motilal Oswal Financial Services Ltd",
-    "Buy Piramal Finance; target of Rs 2470: Motilal Oswal",
-    "Piramal Finance Ltd. Share Price Today: Fundamental View",
-    "PFC Option Chain: Live NSE Option Chain Data, OI & Price",
-    "PNB Option Chain: Live NSE Option Chain Data, OI & Price",
-    "Punjab & Sind Bank Technical Momentum Shifts Amid Mixed Market Signals",
-    "Broad-Based Technical Strength Lifts SG Finserve Ltd to 52-Week High of Rs 875.1",
-    "TATACAP Share Price Today - Tata Capital on NSE/BSE",
-    "#MintMarket | The Indian equity benchmarks, Sensex and Nifty 50, are likely to open higher on Wednesday, 25 No"
-   ]
-  }
- },
- {
   "date": "2026-11-30",
   "fetched": 3401,
   "delivered_pool": 214,
@@ -2185,6 +2112,79 @@
     "Canara Robeco Ultra Short to Short Term Fund Regular Weekly - IDCW Payout",
     "Canara Robeco Consumption Fund Regular - IDCW Payout",
     "Capital Small Finance Bank Ltd Downgraded to Sell Amid Technical Weakness and Underperformance",
+    "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "fetched": 1755,
+  "delivered_pool": 196,
+  "junk": 547,
+  "geo": 9,
+  "stale": 28,
+  "dup": 718,
+  "sections": {
+   "S1": 157,
+   "S2": 25,
+   "S3": 14
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 28,
+   "Watchlist (Google)": 1258,
+   "BSE Financials": 20,
+   "Telegram": 81,
+   "Web Scraper": 170,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+    "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit ",
+    "Axel Polymers Yearly Results, Financial summary, Axel Polymers Yearly Earnings",
+    "Paisalo Digital Strengthens Funding Profile as Cost of Borrowings Declines 261 bps Since FY22",
+    "NLC India Raises \u20b9900 Crore Through Issuance of Commercial Papers to Support Working Capital Needs",
+    "Indian Auto Loan ABS Delinquencies Fall To 0.4%: Fitch Ratings",
+    "Changes at the Top: Key appointments over the past one year",
+    "Don't administer oath to 5 MLAs nominated by LG: Karra urges J&K Assembly speaker",
+    "Dr Darakhshan inaugurates multiple developmental projects at Dargah Hazratbal",
+    "Anganwadi worker who took part in protest at Freedom Park dies in Karnataka",
+    "What Will Marketing Run on in 2028?",
+    "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing.",
+    "Ladakh has signed an MoU to transfer 1.5 acres of defence land at Thoise for a new civil airport terminal, pav",
+    "GMDC shares rose 7.5% to \u20b9462 on Thursday, lifting the stock 7% for the holiday-shortened week and ending a th",
+    "#MintPremium | Google and Meta continue to grow in India, but e-commerce and quick-commerce platforms are gain",
+    "BJP Rajya Sabha MP Raghav Chadha on Tuesday raised concerns in Parliament over hidden fees and steep charges b",
+    "FC notes - CY26 market review Wednesday, 23 December 2026 2026 \u2013 What worked, and what did not The 2026th year",
+    "Seven Years in Jail After Acquittal: Supreme Court Awards \u20b930 Lakh to Devilal Gond",
+    "Listing of further issues of securities",
+    "Suspension of trading in T-Bills and State Government Bonds - On account of redemption"
+   ],
+   "junk": [
+    "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+    "Completion of Recovery Certificate No",
+    "Notice of Attachment of Bank Accounts and Demat Accounts with AP No",
+    "Exemption Order in the matter of Naga Dhunseri Group Limited",
+    "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+    "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No.7752 of 2024 against Mr",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No",
+    "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+    "Notice of Attachment of Bank Accounts and Demat Accounts with AP No",
+    "Appeal No. 7205 of 2026 filed by Nitin Goel",
+    "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+    "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+    "5Paisa Capital Ltd Technical Momentum Shifts Amid Bearish Signals",
+    "Young athletes excel in State Championship as AU Bano Champion 5th district-level tournament concludes wi",
+    "Bajaj Finance - Eternal among 3 stocks flashing White Marubozu pattern",
+    "Bob's Discount Furniture, Inc. Market Cap \u2013 NYSE:BOBS",
+    "Groww Aggressive Hybrid Fund-Regular Plan - Growth",
+    "Central Bank of India Gives \u20b91.6 Lakh to BTC Relief Fund",
     "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action"
    ]
   }
