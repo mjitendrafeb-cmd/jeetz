@@ -205,7 +205,7 @@
  },
  "cholamandalam investment and finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-02"
+  "updated": "2026-12-28"
  },
  "cl educate": {
   "segment": "Corporate",
@@ -246,6 +246,10 @@
  "dar credit & capital": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-11"
+ },
+ "dashrath gold art": {
+  "segment": "Corporate",
+  "updated": "2026-12-28"
  },
  "delhi international airport": {
   "segment": "Corporate",
@@ -594,6 +598,10 @@
  "l&t finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-10-13"
+ },
+ "lal bahadur shastri shiksha samiti": {
+  "segment": "Corporate",
+  "updated": "2026-12-28"
  },
  "larsen and toubro": {
   "segment": "Corporate",

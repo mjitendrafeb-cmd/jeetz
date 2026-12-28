@@ -1,6 +1,45 @@
 {
  "records": [
   {
+   "isin": "INS345012012",
+   "issuer": "LAL BAHADUR SHASTRI SHIKSHA SAMITI",
+   "allotment_date": "2026-12-26",
+   "amount_cr": 0.0,
+   "coupon": null,
+   "tenure_years": 1.0,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": null,
+   "ratings": []
+  },
+  {
+   "isin": "INE2B0608018",
+   "issuer": "DASHRATH GOLD ART PRIVATE LIMITED",
+   "allotment_date": "2026-12-26",
+   "amount_cr": 45.0,
+   "coupon": 1.1,
+   "tenure_years": 5.0,
+   "band": "Not rated / available",
+   "segment": "Corporate",
+   "spread_bps": -605,
+   "ratings": []
+  },
+  {
+   "isin": "INE121A08QB5",
+   "issuer": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED",
+   "allotment_date": "2026-12-26",
+   "amount_cr": 2000.0,
+   "coupon": 8.3,
+   "tenure_years": 3.0,
+   "band": "AA band (AA+/AA/AA-)",
+   "segment": "NBFC/HFC",
+   "spread_bps": 136,
+   "ratings": [
+    "CareEdge AA+",
+    "ICRA AA+"
+   ]
+  },
+  {
    "isin": "INE0LWH07203",
    "issuer": "CSA INVESTMENTS PRIVATE LIMITED",
    "allotment_date": "2026-12-24",
