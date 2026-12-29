@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "fetched": 3401,
-  "delivered_pool": 214,
-  "junk": 1801,
-  "geo": 22,
-  "stale": 44,
-  "dup": 1047,
-  "sections": {
-   "S1": 150,
-   "S2": 34,
-   "S3": 30
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 0,
-   "Watchlist (Google)": 934,
-   "BSE Financials": 20,
-   "Telegram": 87,
-   "Web Scraper": 885,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Release Order \u2013 Unickon Securities Pvt",
-    "Zee Business. . Why are MCX, BSE and NSE witnessing strong action",
-    "How interest rate changes affect debt funds: Short- vs long-duration funds",
-    "Bajaj Dominar 400 Update: TFT Display and TPMS Listed Online",
-    "29th Annual Tiger Run Returns Dec. 5",
-    "Opinion",
-    "SberBank introduces Indian languages for online transfers",
-    "Tata Nifty Capital Markets Index Fund Delivers 22.64% in 1 Year: Should Investors Consider This Fund?",
-    "#WATCH | Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in ",
-    "FSSAI sanctions prosecution against Bisleri in fresh case; bacteria found in Bengal sample",
-    "The Supreme Court has directed the food regulator to ensure the implementation of front-of-package nutrition l",
-    "MCX gold has fallen nearly \u20b922,000 per 10 grams in a month, easing costs for wedding-season buyers",
-    "Bhushan Thakare arrived in Mumbai with \u20b924 and, after a decade of trying, won \u20b91 crore on Kaun Banega Crorepat",
-    "#MintMarkets | Indian stock markets opened on a positive note, with both benchmark indices trading in the gree",
-    "D Gukesh's rise to the top of world chess has brought him significant financial rewards alongside sporting rec",
-    "From Byju\u2019s to BluSmart and Dunzo, there are enough examples of ventures once considered too big to fail event",
-    "An investigation found that Nvidia is selling some of its most advanced artificial intelligence (AI) chips to ",
-    "Please note : We post article links from the internet which may discuss stocks at times",
-    "Medi-assist BB opens from 27 Nov-3 Dec",
-    "\u201cA part of all you earn is yours to keep.\u201d - George S"
-   ],
-   "junk": [
-    "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
-    "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
-    "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
-    "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Init",
-    "Completion of Recovery Certificate No",
-    "Completion of Recovery Certificate No",
-    "Notices of Attachment of Bank accounts with AP No",
-    "Notices of Attachment of Bank accounts with AP No",
-    "Notices of Attachment of Bank accounts with AP No",
-    "Adjudication Order in the matter of Intelligent Money Managers Private Limited",
-    "SEBI Issues Warning on IPO Grey Market Premium (GMP); Cautions Investors Against Unregulated Trading",
-    "Grey market premium is akin to betting, SEBI seeks to choke revenue incentives for such platforms",
-    "HDFC Bank, ICICI Bank shares trade at a discount to global peers despite rally: Jefferies",
-    "8 \u2018Buy\u2019 stock recommendations by Jefferies with 22% to 51% upside potential",
-    "5Paisa Capital Ltd is Rated Sell by MarketsMOJO",
-    "Stock Of The Day Buy Axis Bank Futures: SL 1380 Tgt 1415, 1430, 1445 After correction Axis bank near strong su",
-    "Cricket Association of Nepal President Chatur Bahadur Chand Discusses NPL, ICC Recognition, and Future of Nepa",
-    "Cricket Association of Nepal President Chatur Bahadur Chand Discusses NPL, ICC Recognition, and Future of Nepa",
-    "Bajaj Finance Share Price Target 2027: 9.9% Upside, Bull Rs 1,504",
-    "Bajaj Finance Ltd Technical Momentum Shifts Amid Mixed Indicator Signals"
-   ]
-  }
- },
- {
   "date": "2026-12-01",
   "fetched": 1358,
   "delivered_pool": 146,
@@ -2186,6 +2113,79 @@
     "Groww Aggressive Hybrid Fund-Regular Plan - Growth",
     "Central Bank of India Gives \u20b91.6 Lakh to BTC Relief Fund",
     "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "fetched": 1809,
+  "delivered_pool": 121,
+  "junk": 679,
+  "geo": 9,
+  "stale": 482,
+  "dup": 350,
+  "sections": {
+   "S1": 90,
+   "S2": 22,
+   "S3": 9
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 22,
+   "Watchlist (Google)": 756,
+   "BSE Financials": 0,
+   "Telegram": 49,
+   "Web Scraper": 657,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "#MintMarkets | The Indian stock market will remain closed today, Friday, December 25, in observance of Christm",
+    "India is set to account for nearly 25% of global IPO listings in 2026, with fundraising hitting record levels",
+    "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing.",
+    "Ladakh has signed an MoU to transfer 1.5 acres of defence land at Thoise for a new civil airport terminal, pav",
+    "GMDC shares rose 7.5% to \u20b9462 on Thursday, lifting the stock 7% for the holiday-shortened week and ending a th",
+    "#MintPremium | Google and Meta continue to grow in India, but e-commerce and quick-commerce platforms are gain",
+    "BJP Rajya Sabha MP Raghav Chadha on Tuesday raised concerns in Parliament over hidden fees and steep charges b",
+    "FC notes - CY26 market review Wednesday, 23 December 2026 2026 \u2013 What worked, and what did not The 2026th year",
+    "Seven Years in Jail After Acquittal: Supreme Court Awards \u20b930 Lakh to Devilal Gond",
+    "Listing of further issues of securities",
+    "Suspension of trading in T-Bills and State Government Bonds - On account of redemption",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+    "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or",
+    "Big Short investor Michael Burry is buying Broadcom, betting the chipmaker will gain as Nvidia's dominance in ",
+    "AI disruption and falling IT stocks have dented the fortunes of Shiv Nadar, Azim Premji and Narayana Murthy, w",
+    "Sterlite Technologies received $108 million in optical connectivity orders from different companies, with deli",
+    "The \u20b92,000 crore-plus IPO will see KKR and Ontario Teachers' Pension Plan affiliates sell 14% of their holding",
+    "Best IT stock to buy in 2027: Experts believe tradition IT stocks are expected to attract bulls' attention aft",
+    "Crisil ESG Ratings & Analytics"
+   ],
+   "junk": [
+    "5Paisa Capital Ltd Forms Death Cross Signalling Potential Bearish Trend",
+    "5Paisa Capital Ltd Technical Momentum Shifts Amid Bearish Signals",
+    "Bajaj Finance - Eternal among 3 stocks flashing White Marubozu pattern",
+    "Bajaj Finance Ltd Sees Significant Open Interest Surge Indicating Shifts in Market Positioning",
+    "Bob's Discount Furniture, Inc. Market Cap \u2013 NYSE:BOBS",
+    "Groww Aggressive Hybrid Fund-Regular Plan - Growth",
+    "Central Bank of India Gives \u20b91.6 Lakh to BTC Relief Fund",
+    "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action",
+    "IFCI Ltd. is Rated Strong Sell",
+    "Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent",
+    "L&T Finance Ltd. Share Price Today - L&T Finance Ltd. Stock Price Live NSE/BSE",
+    "LIC MF Value Fund - Regular Plan - IDCW - Payout",
+    "RBL Bank Share Price Today, RBL Bank Stock Price Live NSE/BSE Updates",
+    "Svatantra Microfin Ltd Share Price Today NSE/BSE Charts",
+    "SVATANTRA MICROFIN LTD Share Price",
+    "JM Financial projects 31% upside for Tata Capital despite flat listing",
+    "Tata Capital Share Price Target: Nuvama, JM Financial View",
+    "Live The South Indian Bank Limited (SOUTHBANK/INR) Technical Analysis",
+    "What Is Sible Network? Inside the Free $SIB Mining App Building an AI Ecosystem - Hokanews",
+    "Veritas Finance Ltd. Share Price Today - Veritas Finance Ltd. Stock Price Live NSE/BSE"
    ]
   }
  }
