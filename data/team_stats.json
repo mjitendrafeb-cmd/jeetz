@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "fetched": 1358,
-  "delivered_pool": 146,
-  "junk": 518,
-  "geo": 18,
-  "stale": 377,
-  "dup": 165,
-  "sections": {
-   "S1": 108,
-   "S2": 19,
-   "S3": 19
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 25,
-   "Watchlist (Google)": 765,
-   "BSE Financials": 0,
-   "Telegram": 45,
-   "Web Scraper": 871,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector ",
-    "A video shared by Delhi University Students' Union president Yash Dabas showed a grieving passenger pleading w",
-    "SAP is reportedly considering cutting around 10,000 jobs, or 9% of its workforce, as it restructures for the A",
-    "Swiggy's quick commerce arm Instamart is set to lay off around 340 employees as part of a restructuring exerci",
-    "Gold and silver prices rose in early domestic trading on Friday amid a strong dollar and bets on tighter Fed p",
-    "#MintMarkets | Indian benchmark equity indices opened in the red today",
-    "#WATCH | Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in ",
-    "FSSAI vs Bisleri: Through a social media post, FSSAI informed that it has sanctioned prosecution against Bisle",
-    "The Supreme Court has directed the food regulator to ensure the implementation of front-of-package nutrition l",
-    "MCX gold has fallen nearly \u20b922,000 per 10 grams in a month, easing costs for wedding-season buyers",
-    "Another 3 stocks from our high performance suggestions despite crazy market",
-    "\u201cA part of all you earn is yours to keep.\u201d - George S",
-    "Listing of further issues of Magson Retail and Distribution Limited and Veekayem Fashion and Apparels Limited",
-    "Listing of ZCZP Instruments of Friends Union for Energising Lives (FUEL)",
-    "Mukesh Ambani\u2019s next big bets for Reliance",
-    "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
-    "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market ",
-    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
-    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
-    "Microsoft has not set a release date for Windows 12, focusing instead on improving Windows 11 and proving that"
-   ],
-   "junk": [
-    "Why Floating-Rate Securitised Credit Differentiates the VanEck Australian RMBS ETF (ASX:RMBS)?",
-    "Bajaj Finance Share Price Target 2027: 9.9% Upside, Bull Rs 1,504",
-    "Bajaj Finance - HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. See fu",
-    "Bank of Baroda Option Chain",
-    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Momentum",
-    "Bank Of India Sees Sharp Open Interest Surge Signalling Bullish Market Positioning",
-    "HDFC Group stocks: How are HDFC Bank, HDB Financial, AMC and Life Insurance shares performing?",
-    "Indian Bank is Rated Hold by MarketsMOJO",
-    "IL&FS Investment Managers Downgraded to Strong Sell Amid Technical and Fundamental Weakness",
-    "Radisson Blu takes over Pahalgam resort as group strengthens Kashmir presence",
-    "Stocks Under F&O Ban: Manappuram Finance, and Others",
-    "Manappuram Finance Downgraded to Hold Amid Valuation Concerns Despite Strong Financials",
-    "Manappuram Finance Ltd Forms Death Cross Signalling Bearish Trend",
-    "SG Finserve Ltd Technical Momentum Shifts Amid Volatile Price Action",
-    "SG Finserve Ltd Opens 7% Lower as Technicals Signal Continued Downside Pressure",
-    "Shriram Finance Sees Significant Open Interest Surge Amid Mixed Price Action",
-    "Tata Capital Ltd Upgraded to Hold by MarketsMOJO on Improving Technicals and Financials",
-    "Tata Capital Ltd Technical Momentum Shifts to Sideways; Hold Rating Affirmed",
-    "Sharjah Islamic Bank Wins MMA SMARTIES MENA Award for AI-Powered SIB Millionaire Campaign",
-    "Trustedge Capital Limited Share Price"
-   ]
-  }
- },
- {
   "date": "2026-12-02",
   "fetched": 1210,
   "delivered_pool": 97,
@@ -2186,6 +2113,79 @@
     "Live The South Indian Bank Limited (SOUTHBANK/INR) Technical Analysis",
     "What Is Sible Network? Inside the Free $SIB Mining App Building an AI Ecosystem - Hokanews",
     "Veritas Finance Ltd. Share Price Today - Veritas Finance Ltd. Stock Price Live NSE/BSE"
+   ]
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "fetched": 1546,
+  "delivered_pool": 93,
+  "junk": 633,
+  "geo": 7,
+  "stale": 323,
+  "dup": 317,
+  "sections": {
+   "S1": 66,
+   "S2": 18,
+   "S3": 9
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 20,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 21,
+   "Watchlist (Google)": 989,
+   "BSE Financials": 0,
+   "Telegram": 54,
+   "Web Scraper": 977,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "High dividend paying stock: Maharashtra Scooters name has been changed, with effective from October",
+    "Canada's immigration crackdown is putting thousands of Indian nationals under the spotlight, with the latest C",
+    "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard o",
+    "#MintMarkets | US markets: AI stocks have experienced heightened volatility in December as investors reassess ",
+    "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Ghaziabad has approved a \u20b9920 crore trackless electric tram project, with a 24-km network planned across four ",
+    "Realme's proposed shift from super agents to regular distributors has triggered a row with Indian partners",
+    "8th Pay Commission: Centre clarifies whether pensioners will get revised pension; here's what retirees should ",
+    "Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will b",
+    "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazo",
+    "More than 100 drivers staged a protest at Bengaluru's Freedom Park, demanding a ban on bike taxis and withdraw",
+    "The Doom Loop \u2013 Why the World Economic Order Is Spiraling into Disorder",
+    "Kolte Patil appoints Hrishikesh Parandekar as CEO to drive growth",
+    "<a href=\"",
+    "Oriano Clean Energy achieves successful financial closure with a INR 232.55 crore debt raise from AIFL of its ",
+    "Mapping India\u2019s fintech key players",
+    "Sales growth of listed private companies accelerates to 21.9 pc in Q2 FY27: RBI",
+    "3 NBFCs Penalized, Total Fine Rs12 Lakh",
+    "Read today's Mint e-paper here"
+   ],
+   "junk": [
+    "Bank of Baroda Wins Runner-up Award at AMFI Partners in Excellence Awards 2026",
+    "Capital Small Finance Bank Ltd Falls 3.44%: Technical Weakness and Underperformance Weigh",
+    "Edelweiss Nifty Alpha Low Volatility 30 Index Fund - Regular Plan - IDCW Payout",
+    "L&T Finance Share Price today with market cap and ratios",
+    "NuEnergy Holdings Bhd Market Cap \u2013 MYX:NHB",
+    "South United Bangalore U21 vs PFC Kerala U21 live score, H2H and lineups",
+    "Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading",
+    "Tata Capital Ltd Upgraded to Hold as Technicals Improve Amid Strong Financials",
+    "Anthropic is testing whether \"speed limits\" on recursive self-improvement (RSI) can serve both as a safety gua",
+    "",
+    "",
+    "",
+    "",
+    "\ud83e\udd1d The deal you missed was two tables away.",
+    "After gold\u2019s sharp 2026 sell-off, analysts expect prices to recover in 2027, with a Financial Times survey\u2019s m",
+    "RR Kabel shares have fallen nearly 39% in three months amid copper-price volatility and dealer destocking",
+    "",
+    "",
+    "",
+    "Dream bigger, work harder, stay consistent"
    ]
   }
  }
