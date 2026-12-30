@@ -53,7 +53,7 @@
  },
  "akme fintrade ()": {
   "segment": "Corporate",
-  "updated": "2026-09-11"
+  "updated": "2026-12-30"
  },
  "akshar skyline": {
   "segment": "Corporate",
@@ -273,7 +273,7 @@
  },
  "dvara kshetriya gramin financial services": {
   "segment": "Corporate",
-  "updated": "2026-10-01"
+  "updated": "2026-12-30"
  },
  "earlysalary services": {
   "segment": "Corporate",
@@ -343,6 +343,10 @@
   "segment": "Corporate",
   "updated": "2026-09-11"
  },
+ "gama business solutions": {
+  "segment": "Corporate",
+  "updated": "2026-12-30"
+ },
  "genus banas smart metering spv": {
   "segment": "Corporate",
   "updated": "2026-10-10"
@@ -375,6 +379,10 @@
   "segment": "Corporate",
   "updated": "2026-09-10"
  },
+ "godrej finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-30"
+ },
  "godrej housing finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-09-25"
@@ -393,7 +401,7 @@
  },
  "greaves finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-30"
+  "updated": "2026-12-30"
  },
  "greenko ap01 irep": {
   "segment": "Corporate",
@@ -467,9 +475,13 @@
   "segment": "NBFC/HFC",
   "updated": "2026-12-23"
  },
+ "ikf finance": {
+  "segment": "NBFC/HFC",
+  "updated": "2026-12-30"
+ },
  "incred financial services": {
   "segment": "Corporate",
-  "updated": "2026-10-15"
+  "updated": "2026-12-30"
  },
  "incred wealth and investment services": {
   "segment": "Corporate",
@@ -551,6 +563,10 @@
   "segment": "NBFC/HFC",
   "updated": "2026-10-01"
  },
+ "kalpataru properties (thane)": {
+  "segment": "Corporate",
+  "updated": "2026-12-30"
+ },
  "kashipur sitarganj highways": {
   "segment": "Corporate",
   "updated": "2026-12-01"
@@ -597,7 +613,7 @@
  },
  "l&t finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-13"
+  "updated": "2026-12-30"
  },
  "lal bahadur shastri shiksha samiti": {
   "segment": "Corporate",
@@ -641,7 +657,7 @@
  },
  "mahindra and mahindra financial services": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-30"
+  "updated": "2026-12-30"
  },
  "manba finance": {
   "segment": "NBFC/HFC",
@@ -665,7 +681,7 @@
  },
  "marwadi shares and finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-07"
+  "updated": "2026-12-30"
  },
  "mas financial services": {
   "segment": "Corporate",
@@ -889,7 +905,7 @@
  },
  "regency fincorp": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-10"
+  "updated": "2026-12-30"
  },
  "reliance industries": {
   "segment": "Corporate",
@@ -1002,6 +1018,10 @@
  "square yards technology": {
   "segment": "Corporate",
   "updated": "2026-09-16"
+ },
+ "state bank of": {
+  "segment": "PSU",
+  "updated": "2026-12-30"
  },
  "summit digitel infrastructure": {
   "segment": "Corporate",
