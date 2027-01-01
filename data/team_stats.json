@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "fetched": 1671,
-  "delivered_pool": 379,
-  "junk": 630,
-  "geo": 16,
-  "stale": 200,
-  "dup": 220,
-  "sections": {
-   "S1": 342,
-   "S2": 22,
-   "S3": 15
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 26,
-   "Watchlist (Google)": 1026,
-   "BSE Financials": 0,
-   "Telegram": 54,
-   "Web Scraper": 969,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "India ranked first among 39 countries in self-reported exercise frequency, with 73% saying they exercised ofte",
-    "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have jus",
-    "Best 3 jewellery stocks to buy: According to Sugandha Sachdeva, Founder of SS WealthStreet, the Indian jewelle",
-    "India\u2019s dairy sector is facing tightening supplies of butter, ghee, and fresh cream\u2014with shortages hitting Amu",
-    "As India\u2019s investment landscape evolves and more retail investors participate in capital markets, the next cha",
-    "#MintMarket | Stock market prediction: The expected trading range for the Nifty 50 index in the upcoming sessi",
-    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
-    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
-    "\u201cTime is your friend; impulse is your enemy.\u201d - John C",
-    "5 recent Money Multiplier stocks",
-    "Mukesh Ambani\u2019s next big bets for Reliance",
-    "Tax Cut Hopes, US Midterms May Fuel India\u2019s Nascent Stock Rebound",
-    "Brokerage calls November 23: Bharat Forge, Polycab, Ajax",
-    "NIIF Reports Sustainability Progress In FY26 With 38% Capital Allocated To Green Transition Sectors",
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Result review Tata Power Futures Mix results Revenue and PAT slightly better But, weak operational performance",
-    "Sagar Agarvwal Of Beams On Fintech Investment Trends, MSME Lending And Growth Opportunities In 2027",
-    "Mapping India\u2019s fintech key players halo",
-    "Prosus India Portfolio: PharmEasy Yield Low Returns, More IPOs Expected",
-    "Swiggy's Instamart is laying off at least 340 employees as part of a business restructuring exercise amid grow"
-   ],
-   "junk": [
-    "Axis Bank And Equitas Small Finance Bank Revised FD Rates, Check Rates For Seniors",
-    "Bank Of India Sees Significant Open Interest Surge Amid Bullish Derivatives Activity",
-    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
-    "ESAF Small Finance Bank Ltd Sees Technical Momentum Shift Amid Mixed Market Signals",
-    "Edelweiss Greater China Equity Offshore Fund - Direct Plan - Growth",
-    "Edelweiss US Value Equity Offshore Fund - Direct Plan - Growth",
-    "The South Indian Bank - Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-    "Indostar Capital Finance Ltd is Rated Strong Sell",
-    "Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth",
-    "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
-    "Karnataka bank holidays 2027: Government releases general and restricted holiday lists",
-    "LTF Share Price Today - L&T Finance on NSE/BSE",
-    "L&T Finance Ltd is Rated Hold by MarketsMOJO",
-    "Manappuram Finance Ltd is Rated Hold",
-    "F&O Strategy: Bull call spread on SBI Life Insurance",
-    "Sharjah Islamic Bank Wins MMA SMARTIES MENA Award for AI-Powered SIB Millionaire Campaign",
-    "( | Toyota Innova Hycross Facelift launched: Country Head shares top reasons to buy",
-    "",
-    "\ud83c\uddee\ud83c\uddf3 Indian equities: Disbelievers questioned YET again",
-    "IPO Corner: Swara Baby Products Limited"
-   ]
-  }
- },
- {
   "date": "2026-12-04",
   "fetched": 1696,
   "delivered_pool": 121,
@@ -2186,6 +2113,79 @@
     "SG Finserve Ltd is Rated Hold by MarketsMOJO",
     "SBIN Share Price Today - State Bank of India on NSE/BSE",
     "Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading"
+   ]
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "fetched": 4590,
+  "delivered_pool": 110,
+  "junk": 3486,
+  "geo": 19,
+  "stale": 430,
+  "dup": 372,
+  "sections": {
+   "S1": 88,
+   "S2": 11,
+   "S3": 11
+  },
+  "mails": 47,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 1,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 28,
+   "Watchlist (Google)": 952,
+   "BSE Financials": 0,
+   "Telegram": 47,
+   "Web Scraper": 403,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "Kolte Patil appoints Hrishikesh Parandekar as CEO to drive growth",
+    "<a href=\"",
+    "Oriano Clean Energy achieves successful financial closure with a INR 232.55 crore debt raise from AIFL of its ",
+    "Mapping India\u2019s fintech key players",
+    "Sales growth of listed private companies accelerates to 21.9 pc in Q2 FY27: RBI",
+    "3 NBFCs Penalized, Total Fine Rs12 Lakh",
+    "Read today's Mint e-paper here",
+    "Ghaziabad has approved a \u20b9920 crore trackless electric tram project, with a 24-km network planned across four ",
+    "Realme's proposed shift from super agents to regular distributors has triggered a row with Indian partners",
+    "8th Pay Commission salary hike: Level 10 employees may get \u20b935,000 HRA; check fitment factor calculations and ",
+    "Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will b",
+    "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazo",
+    "More than 100 drivers staged a protest at Bengaluru's Freedom Park, demanding a ban on bike taxis and withdraw",
+    "High dividend paying stock: Maharashtra Scooters name has been changed, with effective from October",
+    "Canada's immigration crackdown is putting thousands of Indian nationals under the spotlight, with the latest C",
+    "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard o",
+    "#MintMarkets | US markets: AI stocks have experienced heightened volatility in December as investors reassess ",
+    "The Doom Loop \u2013 Why the World Economic Order Is Spiraling into Disorder",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit "
+   ],
+   "junk": [
+    "Ashika Global Securities Share Price",
+    "AU SFB Raises FCNR Deposit Rates To 7.40% And NRE FD Rates To 7.60%",
+    "Bajaj Finance - Eternal among 3 stocks flashing White Marubozu pattern",
+    "Bank of Baroda Wins Runner-up Award at AMFI Partners in Excellence Awards 2026",
+    "Five Banks Revise FD Rates, Including Bank Of India And Yes Bank: Senior Citizens Can Earn Up To 8 Per Cent",
+    "Bharti AXA Life- True Wealth (0P0000S2JW.BO) stock price, news, quote and history",
+    "Groww Share Price",
+    "Central Bank of India vs Iron Born Stats, Live Score & Lineups (Dec 27)",
+    "Edelweiss Nifty Alpha Low Volatility 30 Index Fund - Regular Plan - IDCW Payout",
+    "Edelweiss Fin Serv Share Price",
+    "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price",
+    "HDFC BANK LTD Option Chain - Live HDFC BANK LTD Option Chain Data, OI & Price",
+    "HUDCO Share Price",
+    "ICICI BANK LTD. Option Chain - Live ICICI BANK LTD. Option Chain Data, OI & Price",
+    "IDBI Bank Share Price",
+    "IFCI Share Price",
+    "South Indian Bank Share Price Target 2027, 2028, 2029, 2030: Profit Up 21% and Revenue Up 12% in Q2 FY27",
+    "Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent",
+    "IOB Share Price Today: Live Stock Price, Target & Dividend",
+    "Local News & Alerts: This liquor hack is going to get the party started everywhere Reaction to iob hairstudio "
    ]
   }
  }
