@@ -67,6 +67,10 @@
   "segment": "Corporate",
   "updated": "2026-10-16"
  },
+ "alpha alternatives ventures": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
+ },
  "alphagrep securities": {
   "segment": "Corporate",
   "updated": "2026-11-25"
@@ -149,7 +153,7 @@
  },
  "best capital services": {
   "segment": "NBFC/HFC",
-  "updated": "2026-09-15"
+  "updated": "2027-01-01"
  },
  "best finance": {
   "segment": "NBFC/HFC",
@@ -421,7 +425,7 @@
  },
  "hdb financial services": {
   "segment": "NBFC/HFC",
-  "updated": "2026-11-25"
+  "updated": "2027-01-01"
  },
  "hedge finance": {
   "segment": "NBFC/HFC",
@@ -453,7 +457,7 @@
  },
  "housing and urban development": {
   "segment": "PSU",
-  "updated": "2026-10-01"
+  "updated": "2027-01-01"
  },
  "ibl finance": {
   "segment": "NBFC/HFC",
@@ -469,7 +473,7 @@
  },
  "iifl finance": {
   "segment": "NBFC/HFC",
-  "updated": "2026-12-22"
+  "updated": "2027-01-01"
  },
  "iifl samasta finance": {
   "segment": "NBFC/HFC",
@@ -501,7 +505,7 @@
  },
  "indian railway finance": {
   "segment": "PSU",
-  "updated": "2026-10-01"
+  "updated": "2027-01-01"
  },
  "indian renewable energy development agency": {
   "segment": "PSU",
@@ -575,6 +579,10 @@
   "segment": "NBFC/HFC",
   "updated": "2026-12-21"
  },
+ "keystone realtors": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
+ },
  "kilitch healthcare": {
   "segment": "Corporate",
   "updated": "2026-08-31"
@@ -634,6 +642,10 @@
  "lic housing finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-12-24"
+ },
+ "lodha developers": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
  },
  "lokhandwala kataria construction": {
   "segment": "Corporate",
@@ -787,6 +799,14 @@
   "segment": "NBFC/HFC",
   "updated": "2026-12-22"
  },
+ "omaxe heritage": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
+ },
+ "omaxe world street": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
+ },
  "onward solar power": {
   "segment": "Corporate",
   "updated": "2026-09-23"
@@ -853,7 +873,7 @@
  },
  "power finance": {
   "segment": "PSU",
-  "updated": "2026-12-22"
+  "updated": "2027-01-01"
  },
  "power grid of": {
   "segment": "PSU",
@@ -893,7 +913,7 @@
  },
  "rec": {
   "segment": "PSU",
-  "updated": "2026-10-01"
+  "updated": "2027-01-01"
  },
  "reform arc": {
   "segment": "Corporate",
@@ -1011,6 +1031,10 @@
   "segment": "Corporate",
   "updated": "2026-10-01"
  },
+ "spandana sphoorty financial": {
+  "segment": "Corporate",
+  "updated": "2027-01-01"
+ },
  "speel finance": {
   "segment": "NBFC/HFC",
   "updated": "2026-11-26"
@@ -1081,7 +1105,7 @@
  },
  "trust investment advisors": {
   "segment": "Corporate",
-  "updated": "2026-09-18"
+  "updated": "2027-01-01"
  },
  "tvs credit services": {
   "segment": "NBFC/HFC",
@@ -1097,7 +1121,7 @@
  },
  "ugro capital": {
   "segment": "NBFC/HFC",
-  "updated": "2026-10-01"
+  "updated": "2027-01-01"
  },
  "unifinz capital": {
   "segment": "NBFC/HFC",
