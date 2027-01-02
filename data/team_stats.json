@@ -1,78 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "fetched": 1696,
-  "delivered_pool": 121,
-  "junk": 767,
-  "geo": 24,
-  "stale": 232,
-  "dup": 309,
-  "sections": {
-   "S1": 96,
-   "S2": 16,
-   "S3": 9
-  },
-  "mails": 47,
-  "failed": [],
-  "source_summary": {
-   "RBI RSS": 20,
-   "RBI Enforcement": 0,
-   "SEBI RSS": 20,
-   "Google News": 26,
-   "Watchlist (Google)": 1047,
-   "BSE Financials": 0,
-   "Telegram": 50,
-   "Web Scraper": 379,
-   "Rating Agencies": 0
-  },
-  "dropped_samples": {
-   "relevance": [
-    "Tax Cut Hopes, US Midterms May Fuel India\u2019s Nascent Stock Rebound",
-    "Brokerage calls November 23: Bharat Forge, Polycab, Ajax",
-    "NIIF Reports Sustainability Progress In FY26 With 38% Capital Allocated To Green Transition Sectors",
-    "Physicswallah Q2 Results: Net profit doubles to Rs 146 crore; revenue rises 18%",
-    "Result review Tata Power Futures Mix results Revenue and PAT slightly better But, weak operational performance",
-    "Sagar Agarvwal Of Beams On Fintech Investment Trends, MSME Lending And Growth Opportunities In 2027",
-    "Mapping India\u2019s fintech key players halo",
-    "Prosus India Portfolio: PharmEasy Yield Low Returns, More IPOs Expected",
-    "India ranked first among 39 countries in self-reported exercise frequency, with 73% saying they exercised ofte",
-    "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have jus",
-    "Best 3 jewellery stocks to buy: According to Sugandha Sachdeva, Founder of SS WealthStreet, the Indian jewelle",
-    "India\u2019s dairy sector is facing tightening supplies of butter, ghee, and fresh cream\u2014with shortages hitting Amu",
-    "As India\u2019s investment landscape evolves and more retail investors participate in capital markets, the next cha",
-    "#MintMarket | Stock market prediction: The expected trading range for the Nifty 50 index in the upcoming sessi",
-    "According to market experts, NSE's long-term investment proposition is supported by its strong competitive pos",
-    "The Union Cabinet on Friday approved a proposal to increase the strength of the Lok Sabha by 50% across all st",
-    "Swiggy's Instamart is laying off at least 340 employees as part of a business restructuring exercise amid grow",
-    "Microsoft has not set a release date for Windows 12, focusing instead on improving Windows 11 and proving that",
-    "India has reclaimed the top spot among emerging market economies, overtaking Vietnam in October",
-    "The proposed 50% Lok Sabha expansion aims to preserve each state's share of parliamentary seats"
-   ],
-   "junk": [
-    "Axis Bank And Equitas Small Finance Bank Revised FD Rates, Check Rates For Seniors",
-    "Groww overtakes Zerodha as largest broker by number of active F&O traders",
-    "Groww Share Price",
-    "Central Bank of India Technical Momentum Shifts Amid Mixed Market Signals",
-    "Cholamandalam Investment & Finance Company Ltd is Rated Buy",
-    "DAR CREDIT & CAPITAL LTD Share Price",
-    "ESAF Small Finance Bank Ltd Sees Technical Momentum Shift Amid Mixed Market Signals",
-    "Edelweiss US Value Equity Offshore Fund - Direct Plan - Growth",
-    "FEDBANK FINANCIAL SER L Share Price",
-    "Quant-Funda : Buy between Rs.310-330 Greaves Cotton Ltd For Target Rs.376 - Geojit Investments Ltd",
-    "Indian Bank is Rated Hold by MarketsMOJO",
-    "IRFC Share Price",
-    "IREDA Share Price",
-    "Indostar Capital Finance Ltd is Rated Strong Sell",
-    "IL&FS Investment Managers Downgraded to Strong Sell Amid Technical and Fundamental Weakness",
-    "The rise of bitcoin and why it matters now",
-    "Invesco India - Invesco Pan European Equity Fund of Fund - Direct Plan - Growth",
-    "JioBlackRock Balanced Advantage Fund - Regular Plan Portfolio",
-    "Karnataka bank holidays 2027: Government releases general and restricted holiday lists",
-    "LTF Share Price Today - L&T Finance on NSE/BSE"
-   ]
-  }
- },
- {
   "date": "2026-12-05",
   "fetched": 1715,
   "delivered_pool": 109,
@@ -2186,6 +2113,79 @@
     "Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent",
     "IOB Share Price Today: Live Stock Price, Target & Dividend",
     "Local News & Alerts: This liquor hack is going to get the party started everywhere Reaction to iob hairstudio "
+   ]
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "fetched": 3869,
+  "delivered_pool": 111,
+  "junk": 2858,
+  "geo": 17,
+  "stale": 315,
+  "dup": 414,
+  "sections": {
+   "S1": 83,
+   "S2": 16,
+   "S3": 12
+  },
+  "mails": 0,
+  "failed": [],
+  "source_summary": {
+   "RBI RSS": 4,
+   "RBI Enforcement": 0,
+   "SEBI RSS": 20,
+   "Google News": 29,
+   "Watchlist (Google)": 947,
+   "BSE Financials": 0,
+   "Telegram": 49,
+   "Web Scraper": 203,
+   "Rating Agencies": 2
+  },
+  "dropped_samples": {
+   "relevance": [
+    "General Remittance Advice against: M.L",
+    "India introduced a new Income-tax Act, GST compliance reforms and FAST-DS 2026 in a year of major tax changes",
+    "Nvidia shares were flat on December 29 and are down about 24% in 2026, putting their three-year winning streak",
+    "Tata Group\u2019s combined market value fell by about \u20b93.02 lakh crore in 2026, with TCS accounting for 88% of the ",
+    "#MintPremium | The legislation provides a technology neutral framework for high-speed rail and other emerging ",
+    "NHAI is expanding its Multi-Lane Free Flow (MLFF) barrier-free tolling system across national highways, with n",
+    "Crystal Ball 2027 \u2014 Consensus Takeaway",
+    "American Arrogance Knows No Bounds: Canadians Demand Removal of US Ambassador",
+    "\u201cThe stock market is a device for transferring money from the impatient to the patient.\u201d -- Warren Buffett Fre",
+    "India Auctions 204 Mineral Blocks in 2026, Steps Up Critical Mineral Exploration and Processing",
+    "Listing of further issues of securities",
+    "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+    "Crisil ESG Ratings & Analytics",
+    "SRTT gets partial relief; two life trustees must give up role",
+    "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+    "Bansal Wire sales volume rises 6.7% to 3.63 lakh MT in nine months of FY27",
+    "War-driven shocks, Gen Z unrest, the contentious delimitation bill, AI challenges and long-awaited statistical",
+    "US markets will observe 10 full-day holidays in 2027, with an early close on November 26",
+    "#MintPremium | Mandatory SIM binding will link messaging accounts in India to an active registered SIM, aiming",
+    "Please note : We post article links from the internet which may discuss stocks at times"
+   ],
+   "junk": [
+    "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+    "Completion of Recovery Certificate No",
+    "Notice of Attachment of Bank Accounts and Demat Accounts with AP No",
+    "Exemption Order in the matter of Naga Dhunseri Group Limited",
+    "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+    "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No.7752 of 2024 against Mr",
+    "SEBI Order for Compliance \u2013 Completion Order for Recovery Certificate No",
+    "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
+    "5Paisa Capital Ltd Downgraded to Sell Amid Mixed Fundamentals and Technical Weakness",
+    "Bajaj Finance Ltd Sees Significant Open Interest Surge Amidst Market Positioning Shift",
+    "Groww Gold ETF FOF(G)-Direct Plan",
+    "Cholamandalam Investment & Finance Sees Significant Open Interest Surge Amid Mixed Market Signals",
+    "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Market Signals",
+    "Cholamandalam Investment & Finance Sees Significant Open Interest Surge Amid Mixed Price Action",
+    "Cholamandalam Investment & Finance Sees Sharp Open Interest Surge Amid Mixed Price Action",
+    "Cholamandalam Investment Sees Sharp Open Interest Surge Amid Mixed Market Signals",
+    "Bitcoin fell to $47,644 after US strikes on Cub...",
+    "Pharma Was 2026's Best Sector, Up 35%. Now Geojit Says It Has Never Been Pricier",
+    "Another Tariff Hike Coming? Geojit Expects Jio, Airtel To Raise Rates By 12-15%"
    ]
   }
  }
